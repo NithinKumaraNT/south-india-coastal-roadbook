@@ -1,0 +1,4443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0A2230">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>South India Coastal Roadbook, 5-Day Winter Loop</title>
+  <style>
+    /* Self-hosted variable woff2 fonts (zero third-party CDN requests) */
+    @font-face {
+      font-family: "Newsreader";
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url("fonts/newsreader-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url("fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    :root {
+      /* Cool granite, Kanyakumari dawn slate, temple brass, banana leaf, Varkala laterite */
+      --bg-ground: #F2F5F6;
+      --bg-surface: #FFFFFF;
+      --bg-recessed: #E7EEF0;
+      --ink-primary: #0F1E26;
+      --ink-secondary: #384B57;
+      --brand-teal: #113548;
+      --brand-teal-deep: #0A2230;
+      --brand-teal-soft: #E5EFF4;
+      --accent-brass-ink: #7D4D03;
+      --accent-brass-line: #A66B0C;
+      --accent-brass-light: #F3D48B;
+      --accent-brass-soft: #FBF4E4;
+      --accent-leaf: #18513B;
+      --accent-leaf-soft: #EAF4EF;
+      --accent-laterite: #8C2F1E;
+      --accent-laterite-soft: #FCEFEA;
+      --rule: #D0DCE1;
+      --rule-strong: #A6BAC4;
+      --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max-w: 1180px;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --nav-h: 3.85rem;
+    }
+
+    /* OLED Night Drive Theme for Dawn and Low-Light Cabin Driving */
+    html[data-theme="night"] {
+      color-scheme: dark;
+      --bg-ground: #081218;
+      --bg-surface: #0F1D26;
+      --bg-recessed: #162834;
+      --ink-primary: #EDF3F7;
+      --ink-secondary: #B2C6D2;
+      --brand-teal: #8ECAE6;
+      --brand-teal-deep: #061016;
+      --brand-teal-soft: #152B39;
+      --accent-brass-ink: #F3D48B;
+      --accent-brass-line: #E0A83B;
+      --accent-brass-light: #F3D48B;
+      --accent-brass-soft: #221B0D;
+      --accent-leaf: #7FD3AE;
+      --accent-leaf-soft: #102A21;
+      --accent-laterite: #F49E8E;
+      --accent-laterite-soft: #2B1512;
+      --rule: #213744;
+      --rule-strong: #39586B;
+    }
+
+    html[data-theme="night"] .action-link,
+    html[data-theme="night"] .day-tab.is-active,
+    html[data-theme="night"] .chapter-nav-btn-primary,
+    html[data-theme="night"] .companion-btn-primary {
+      background-color: #8ECAE6;
+      border-color: #8ECAE6;
+      color: #06131B;
+    }
+
+    html[data-theme="night"] .action-link:hover,
+    html[data-theme="night"] .chapter-nav-btn-primary:hover,
+    html[data-theme="night"] .companion-btn-primary:hover {
+      background-color: #F3D48B;
+      border-color: #F3D48B;
+      color: #06131B;
+    }
+
+    html[data-theme="night"] .action-link-secondary,
+    html[data-theme="night"] .print-btn-light {
+      background-color: #0F1D26;
+      color: #8ECAE6;
+      border-color: #39586B;
+    }
+
+    html[data-theme="night"] .action-link-secondary:hover,
+    html[data-theme="night"] .print-btn-light:hover,
+    html[data-theme="night"] .maps-pill:hover,
+    html[data-theme="night"] .record-portal-link:hover {
+      background-color: #8ECAE6;
+      border-color: #8ECAE6;
+      color: #06131B;
+    }
+
+    html[data-theme="night"] thead th,
+    html[data-theme="night"] .expense-ledger-head,
+    html[data-theme="night"] .map-frame,
+    html[data-theme="night"] .calc-panel {
+      background-color: #0D2330;
+      color: #EDF3F7;
+    }
+
+    html[data-theme="night"] .booking-strip {
+      border-bottom-color: #3F3116;
+    }
+
+    html[data-theme="night"] .day-controls-rail::after {
+      background: linear-gradient(90deg, rgba(8, 18, 24, 0) 0%, #081218 88%);
+    }
+
+    html[data-theme="night"] .check-item input[type="checkbox"]:checked {
+      background-color: #7FD3AE;
+      border-color: #7FD3AE;
+      color: #06131B;
+    }
+
+    /* Highway Companion Bar (Live Clock, Meal Rhythm Timer, Cabin Mode, Offline Status) */
+    .companion-strip {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--rule);
+      padding-block: 1rem;
+    }
+
+    .companion-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+      align-items: stretch;
+    }
+
+    .companion-card {
+      background-color: var(--bg-ground);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1.05rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .companion-card.is-due {
+      background-color: var(--accent-laterite-soft);
+      border-color: var(--accent-laterite);
+    }
+
+    .companion-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .companion-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--brand-teal);
+      margin: 0;
+    }
+
+    .companion-card.is-due .companion-title {
+      color: var(--accent-laterite);
+    }
+
+    .companion-readout {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      line-height: 1.22;
+      margin: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .companion-meta {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.42;
+    }
+
+    .companion-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .companion-date-input {
+      min-height: 48px;
+      padding: 0.45rem 0.7rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .companion-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .companion-btn:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .companion-btn-primary {
+      background-color: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .companion-btn-primary:hover {
+      background-color: var(--accent-brass-ink);
+      border-color: var(--accent-brass-ink);
+      color: #FFFFFF;
+    }
+
+    .companion-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.16rem 0.52rem;
+      border-radius: 4px;
+      background-color: var(--accent-leaf-soft);
+      color: var(--accent-leaf);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .companion-badge.is-offline {
+      background-color: var(--accent-brass-soft);
+      color: var(--accent-brass-ink);
+    }
+
+    .companion-badge.is-alert {
+      background-color: var(--accent-laterite-soft);
+      color: var(--accent-laterite);
+    }
+
+    /* Up-next highlight on timeline item during active trip dates */
+    .timeline-item.is-up-next {
+      background-color: var(--accent-brass-soft);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.8rem;
+      margin-left: -0.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .up-next-tag {
+      display: inline-block;
+      margin-left: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-brass-ink);
+    }
+
+    /* Subtle offline hint on external links when signal drops */
+    body.is-offline .maps-pill::after,
+    body.is-offline .action-link::after,
+    body.is-offline .record-portal-link::after {
+      content: " (needs signal)";
+      font-weight: 500;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 960px) {
+      .companion-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 17px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink-primary);
+      background-color: var(--bg-ground);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--brand-teal);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent-brass-ink);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent-brass-line);
+      outline-offset: 2px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3.8vw, 2.75rem);
+    }
+
+    /* Top Header */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(10, 34, 48, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .site-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      min-height: var(--nav-h);
+    }
+
+    .brand-title {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+      color: #FFFFFF;
+      text-decoration: none;
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-title:hover {
+      color: var(--accent-brass-light);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.88);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      white-space: nowrap;
+      padding-block: 0.5rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="location"] {
+      color: var(--accent-brass-light);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header-checklist-pill {
+      display: none;
+    }
+
+    .print-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: transparent;
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      min-height: 48px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .print-btn:hover {
+      background-color: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+
+    .print-btn-light {
+      border-color: var(--rule-strong);
+      color: var(--brand-teal);
+      background-color: var(--bg-surface);
+    }
+
+    .print-btn-light:hover {
+      background-color: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    /* Mobile Bottom Thumb Dock (Hidden on desktop) */
+    .mobile-dock {
+      display: none;
+    }
+
+    /* Editorial Dawn Hero */
+    .hero {
+      position: relative;
+      background-color: var(--brand-teal-deep);
+      color: #FFFFFF;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 68% 44%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          96deg,
+          rgba(10, 34, 48, 0.94) 0%,
+          rgba(10, 34, 48, 0.84) 38%,
+          rgba(10, 34, 48, 0.24) 64%,
+          rgba(10, 34, 48, 0.04) 100%
+        ),
+        linear-gradient(
+          180deg,
+          rgba(10, 34, 48, 0.12) 0%,
+          rgba(10, 34, 48, 0.68) 100%
+        );
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      min-height: clamp(500px, 72vh, 690px);
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .hero-content {
+      padding-block: clamp(2.75rem, 6.5vw, 4.75rem) clamp(2.25rem, 5vw, 3.6rem);
+      max-width: 39rem;
+    }
+
+    .hero-dates {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--accent-brass-light);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 5vw, 3.65rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.15rem 0;
+      color: #FFFFFF;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      line-height: 1.62;
+      color: rgba(255, 255, 255, 0.93);
+      margin: 0 0 1.85rem 0;
+      max-width: 55ch;
+    }
+
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.1rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .hero-fact-value {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.42rem;
+      font-weight: 500;
+      color: #FFFFFF;
+      line-height: 1.18;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-fact-label {
+      display: block;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.84);
+      margin-top: 0.22rem;
+      line-height: 1.35;
+    }
+
+    /* Priority Booking Strip */
+    .booking-strip {
+      background-color: var(--accent-brass-soft);
+      border-bottom: 1px solid #E4CE9C;
+      padding-block: 1.15rem;
+    }
+
+    .booking-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .booking-strip-text {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--ink-primary);
+      max-width: 56ch;
+    }
+
+    .booking-strip-text strong {
+      color: var(--accent-brass-ink);
+    }
+
+    .booking-strip-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .action-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 48px;
+      padding: 0.6rem 1.05rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+      border: 1.5px solid var(--brand-teal);
+      transition: background-color 140ms ease, border-color 140ms ease, transform 100ms ease;
+    }
+
+    .action-link:hover {
+      background-color: var(--brand-teal-deep);
+      border-color: var(--brand-teal-deep);
+      color: #FFFFFF;
+    }
+
+    .action-link:active {
+      transform: scale(0.985);
+    }
+
+    .action-link-secondary {
+      background-color: var(--bg-surface);
+      color: var(--brand-teal);
+      border-color: var(--brand-teal);
+    }
+
+    .action-link-secondary:hover {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    /* Section Architecture */
+    .section-block {
+      padding-block: clamp(2.8rem, 5.5vw, 4.8rem);
+      border-bottom: 1px solid var(--rule);
+      scroll-margin-top: calc(var(--nav-h) + 0.75rem);
+    }
+
+    .section-block-white {
+      background-color: var(--bg-surface);
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--brand-teal);
+      margin: 0 0 0.75rem 0;
+    }
+
+    .section-intro {
+      color: var(--ink-secondary);
+      margin: 0 0 2.1rem 0;
+      max-width: 66ch;
+      font-size: 1rem;
+    }
+
+    .section-intro-tight {
+      margin-bottom: 0;
+    }
+
+    /* Route Map & Logic Spread */
+    .route-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+      gap: clamp(1.85rem, 4.5vw, 3.75rem);
+      align-items: start;
+    }
+
+    .map-frame {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .map-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+      gap: 0.5rem 0.75rem;
+    }
+
+    .map-title {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      margin: 0;
+      color: #FFFFFF;
+    }
+
+    .map-status-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .map-active-label {
+      font-size: 0.88rem;
+      color: var(--accent-brass-light);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .map-reset-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(243, 212, 139, 0.55);
+      background-color: rgba(243, 212, 139, 0.14);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .map-reset-btn[hidden] {
+      display: none;
+    }
+
+    .map-reset-btn:hover {
+      background-color: var(--accent-brass-light);
+      color: var(--brand-teal-deep);
+    }
+
+    .route-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .map-leg-group {
+      cursor: pointer;
+      outline: none;
+    }
+
+    .map-leg-group:focus-visible .map-leg-line {
+      stroke: #FFFFFF;
+      stroke-width: 6.5;
+    }
+
+    .map-leg-hit {
+      fill: none;
+      stroke: transparent;
+      stroke-width: 54;
+      stroke-linecap: butt;
+      stroke-linejoin: round;
+    }
+
+    .map-leg-line {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.28);
+      stroke-width: 3.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: stroke 160ms ease, stroke-width 160ms ease;
+    }
+
+    .map-leg-group.is-active .map-leg-line {
+      stroke: #F4BE4F;
+      stroke-width: 5.5;
+    }
+
+    .map-flow {
+      fill: rgba(255, 255, 255, 0.34);
+      transition: fill 160ms ease;
+    }
+
+    .map-leg-group.is-active .map-flow {
+      fill: #F4BE4F;
+    }
+
+    .map-node {
+      fill: #FFFFFF;
+      stroke: var(--brand-teal);
+      stroke-width: 2.5;
+      transition: fill 160ms ease, r 160ms ease;
+    }
+
+    .map-node.is-active {
+      fill: #F4BE4F;
+    }
+
+    .map-label {
+      fill: rgba(255, 255, 255, 0.88);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .map-label.is-strong {
+      fill: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .map-caption {
+      margin: 0.75rem 0 0 0;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.84);
+      line-height: 1.45;
+    }
+
+    .optimization-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .optimization-list li {
+      padding-block: 1.15rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    .optimization-list li:last-child {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .opt-heading {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 500;
+      color: var(--brand-teal);
+      margin: 0 0 0.4rem 0;
+      line-height: 1.25;
+    }
+
+    .opt-body {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    /* Sticky Horizontal Snap Day Filter */
+    .day-controls-wrap {
+      position: sticky;
+      top: var(--nav-h);
+      z-index: 25;
+      background-color: rgba(242, 245, 246, 0.96);
+      backdrop-filter: blur(8px);
+      padding-block: 0.75rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .day-controls-rail {
+      position: relative;
+    }
+
+    .day-controls-rail::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 2px;
+      width: 2.5rem;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(242, 245, 246, 0) 0%, var(--bg-ground) 92%);
+      transition: opacity 150ms ease;
+    }
+
+    .day-controls-rail.is-end::after {
+      opacity: 0;
+    }
+
+    .day-controls {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-right: 1.5rem;
+      padding-bottom: 2px;
+    }
+
+    .day-controls::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-tab {
+      appearance: none;
+      scroll-snap-align: start;
+      flex: 0 0 auto;
+      min-height: 48px;
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.6rem 1.05rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease;
+    }
+
+    .day-tab:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .day-tab:active {
+      transform: scale(0.98);
+    }
+
+    .day-tab.is-active {
+      background-color: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    /* Day Editorial Spreads */
+    .day-chapter {
+      padding-block: 2.35rem;
+      border-bottom: 1px solid var(--rule);
+      scroll-margin-top: calc(var(--nav-h) + 5rem);
+    }
+
+    .day-chapter:first-of-type {
+      padding-top: 0;
+    }
+
+    .day-chapter:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .day-chapter.is-hidden {
+      display: none;
+    }
+
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.8rem 1.5rem;
+      margin-bottom: 1.6rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .day-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .day-index-chip {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 0.22rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--brand-teal-soft);
+      color: var(--brand-teal);
+      font-size: 0.86rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .day-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+      font-weight: 500;
+      color: var(--brand-teal);
+      margin: 0;
+      line-height: 1.18;
+    }
+
+    .day-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.15rem;
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .day-meta strong {
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    .day-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.14fr) minmax(0, 0.86fr);
+      gap: clamp(1.5rem, 4vw, 3.2rem);
+      align-items: start;
+    }
+
+    .day-grid-reverse {
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+    }
+
+    /* Timeline Rail with Semantic Color-Coded Time Badges */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 2px solid var(--rule-strong);
+      padding-left: 1.35rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 1.45rem;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -1.76rem;
+      top: 0.42rem;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background-color: var(--brand-teal);
+      border: 2px solid var(--bg-ground);
+    }
+
+    .timeline-item.is-darshan::before {
+      background-color: var(--accent-brass-line);
+    }
+
+    .timeline-item.is-meal::before {
+      background-color: var(--accent-leaf);
+    }
+
+    .timeline-time {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.16rem 0.6rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--brand-teal);
+      background-color: var(--brand-teal-soft);
+      margin-bottom: 0.45rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timeline-item.is-darshan .timeline-time {
+      color: var(--accent-brass-ink);
+      background-color: var(--accent-brass-soft);
+    }
+
+    .timeline-item.is-meal .timeline-time {
+      color: var(--accent-leaf);
+      background-color: var(--accent-leaf-soft);
+    }
+
+    .timeline-text {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--ink-primary);
+      max-width: 60ch;
+    }
+
+    .maps-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+      min-height: 48px;
+      padding: 0.55rem 0.95rem;
+      border: 1.5px solid var(--rule-strong);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--brand-teal);
+      text-decoration: none;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease;
+    }
+
+    .maps-pill svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .maps-pill:hover {
+      border-color: var(--brand-teal);
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .maps-pill:active {
+      transform: scale(0.985);
+    }
+
+    .day-figure {
+      margin: 0;
+    }
+
+    .day-figure img {
+      width: 100%;
+      border-radius: var(--radius-md);
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      background-color: var(--bg-recessed);
+    }
+
+    .day-figcaption {
+      margin-top: 0.6rem;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      line-height: 1.48;
+    }
+
+    .day-note {
+      margin-top: 1.15rem;
+      padding: 1rem 1.1rem;
+      background-color: var(--bg-surface);
+      border-left: 3px solid var(--accent-brass-line);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.93rem;
+      color: var(--ink-primary);
+    }
+
+    .day-chapter-nav {
+      display: none;
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .day-chapter-nav.is-visible {
+      display: flex;
+    }
+
+    .chapter-nav-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.55rem 1.05rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--brand-teal);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chapter-nav-btn:hover {
+      border-color: var(--brand-teal);
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .chapter-nav-btn-primary {
+      background-color: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .chapter-nav-btn-primary:hover {
+      background-color: var(--brand-teal-deep);
+    }
+
+    /* Tables & Structured Editorial Ledgers */
+    .table-wrap {
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-surface);
+      overflow: hidden;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.94rem;
+    }
+
+    thead th {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 0.9rem 1rem;
+    }
+
+    tbody td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .wait-highlight {
+      font-weight: 700;
+      color: var(--accent-brass-ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .table-link {
+      font-weight: 600;
+    }
+
+    /* Mobile-first Darshan & Stay Comparison Cards (Shown <= 767px) */
+    .mobile-records {
+      display: none;
+    }
+
+    .darshan-record {
+      padding: 1.15rem 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .darshan-record:last-child {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .record-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .record-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--brand-teal);
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .record-badge {
+      flex-shrink: 0;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent-brass-soft);
+      color: var(--accent-brass-ink);
+      font-size: 0.86rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .record-badge-teal {
+      background-color: var(--brand-teal-soft);
+      color: var(--brand-teal);
+    }
+
+    .darshan-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .compare-box {
+      padding: 0.65rem 0.75rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-ground);
+      border: 1px solid var(--rule);
+    }
+
+    .compare-box-slot {
+      background-color: var(--accent-leaf-soft);
+      border-color: #C7E0D3;
+    }
+
+    .compare-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 0.2rem;
+    }
+
+    .compare-box-slot .compare-label {
+      color: var(--accent-leaf);
+    }
+
+    .compare-value {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .record-rules {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+    }
+
+    .record-portal-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      margin-top: 0.65rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--brand-teal);
+      background-color: var(--bg-surface);
+      color: var(--brand-teal);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .record-portal-link:hover {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    /* Darshan Disruption Variables (2-Tier Severity) */
+    .variables-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.42rem, 2.5vw, 1.75rem);
+      font-weight: 500;
+      color: var(--brand-teal);
+      margin: 2.75rem 0 0.55rem 0;
+    }
+
+    .variables-intro {
+      margin: 0 0 1.5rem 0;
+      color: var(--ink-secondary);
+      font-size: 0.98rem;
+      max-width: 66ch;
+    }
+
+    .variables-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem 2.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .variable-item {
+      padding-block: 1rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    .variable-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .variable-name {
+      font-weight: 700;
+      color: var(--ink-primary);
+      font-size: 0.98rem;
+    }
+
+    .variable-impact {
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 0.18rem 0.58rem;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .variable-impact-high {
+      color: var(--accent-laterite);
+      background-color: var(--accent-laterite-soft);
+    }
+
+    .variable-impact-med {
+      color: var(--accent-brass-ink);
+      background-color: var(--accent-brass-soft);
+    }
+
+    .variable-desc {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Low-Glycemic Vegetarian Dining Spread */
+    .dining-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(1.85rem, 4.5vw, 3.5rem);
+      align-items: start;
+    }
+
+    .dining-photo {
+      border-radius: var(--radius-md);
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background-color: var(--bg-recessed);
+    }
+
+    .care-callout {
+      margin-top: 1.35rem;
+      padding: 1.2rem 1.25rem;
+      background-color: var(--accent-leaf-soft);
+      border-left: 3px solid var(--accent-leaf);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .care-callout h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--accent-leaf);
+      margin: 0 0 0.85rem 0;
+    }
+
+    .care-groups {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .care-groups li {
+      font-size: 0.94rem;
+      color: var(--ink-primary);
+    }
+
+    .care-group-title {
+      display: block;
+      font-weight: 700;
+      color: var(--accent-leaf);
+      font-size: 0.9rem;
+      margin-bottom: 0.12rem;
+    }
+
+    .restaurant-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .restaurant-list li {
+      padding-block: 0.95rem;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 9.25rem minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+
+    .restaurant-list li:last-child {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .rest-city {
+      font-weight: 700;
+      color: var(--brand-teal);
+      font-size: 0.94rem;
+    }
+
+    .rest-places {
+      font-size: 0.96rem;
+      color: var(--ink-primary);
+    }
+
+    .dining-rules {
+      margin-top: 1.65rem;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .dining-rule-box {
+      padding-top: 0.95rem;
+      border-top: 2.5px solid var(--accent-leaf);
+    }
+
+    .dining-rule-box.is-avoid {
+      border-top-color: var(--accent-laterite);
+    }
+
+    .dining-rule-box h4 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin: 0 0 0.45rem 0;
+    }
+
+    .dining-rule-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    /* MakeMyTrip Filter Spec Chips */
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin: -1.15rem 0 1.75rem 0;
+      list-style: none;
+      padding: 0;
+    }
+
+    .filter-chip-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-right: 0.25rem;
+    }
+
+    .filter-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.3rem 0.72rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule);
+      color: var(--brand-teal);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .stay-hotels {
+      margin: 0 0 0.45rem 0;
+      font-size: 0.95rem;
+      color: var(--ink-primary);
+    }
+
+    .stay-note {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Live Budget Planner & Compact Expense Ledger */
+    .budget-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+      gap: clamp(1.75rem, 4.5vw, 3.25rem);
+      align-items: start;
+      margin-top: 2.25rem;
+    }
+
+    .expense-ledger {
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-surface);
+      overflow: hidden;
+    }
+
+    .expense-ledger-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 1.1rem;
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .expense-rows {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .expense-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 0.25rem 1rem;
+      align-items: baseline;
+      padding: 0.95rem 1.1rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .expense-row:last-child {
+      border-bottom: none;
+    }
+
+    .expense-name {
+      font-weight: 600;
+      color: var(--ink-primary);
+      font-size: 0.96rem;
+    }
+
+    .expense-amount {
+      font-weight: 700;
+      color: var(--brand-teal);
+      font-size: 1.02rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .expense-basis {
+      grid-column: 1 / -1;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .calc-panel {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+    }
+
+    .calc-panel h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
+      margin: 0 0 1.25rem 0;
+      color: #FFFFFF;
+    }
+
+    .calc-control {
+      margin-bottom: 1.35rem;
+    }
+
+    .calc-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      font-size: 0.92rem;
+      margin-bottom: 0.55rem;
+      color: rgba(255, 255, 255, 0.94);
+    }
+
+    .calc-label-row strong {
+      color: var(--accent-brass-light);
+      font-size: 1.02rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .slider-stepper-row {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .stepper-btn {
+      appearance: none;
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(255, 255, 255, 0.36);
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 120ms ease, transform 100ms ease;
+    }
+
+    .stepper-btn:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .stepper-btn:active {
+      transform: scale(0.94);
+    }
+
+    .calc-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 48px;
+      background: transparent;
+      cursor: pointer;
+      margin: 0;
+    }
+
+    .calc-range::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .calc-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 28px;
+      height: 28px;
+      margin-top: -11px;
+      border-radius: 50%;
+      background-color: #F4BE4F;
+      border: 3px solid var(--brand-teal-deep);
+    }
+
+    .calc-range::-moz-range-track {
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .calc-range::-moz-range-thumb {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: #F4BE4F;
+      border: 3px solid var(--brand-teal-deep);
+    }
+
+    .calc-group-label {
+      display: block;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.94);
+      margin-bottom: 0.55rem;
+    }
+
+    .fuel-toggle {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+
+    .fuel-btn {
+      min-height: 48px;
+      appearance: none;
+      border: 1.5px solid rgba(255, 255, 255, 0.36);
+      background: transparent;
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.5rem 0.65rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+    }
+
+    .fuel-btn.is-active {
+      background-color: #F4BE4F;
+      border-color: #F4BE4F;
+      color: var(--brand-teal-deep);
+    }
+
+    .dayuse-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.93rem;
+      min-height: 48px;
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.94);
+    }
+
+    .dayuse-toggle input {
+      width: 22px;
+      height: 22px;
+      accent-color: #F4BE4F;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Proportional Budget Split Bar */
+    .budget-split-wrap {
+      margin-top: 1.25rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .budget-split-bar {
+      display: flex;
+      height: 10px;
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      background-color: rgba(255, 255, 255, 0.14);
+      gap: 2px;
+    }
+
+    .split-seg {
+      height: 100%;
+      transition: flex-grow 180ms ease;
+    }
+
+    .split-lodging { background-color: #F4BE4F; }
+    .split-food { background-color: #69C39D; }
+    .split-fuel { background-color: #7DB9D8; }
+    .split-fixed { background-color: rgba(255, 255, 255, 0.56); }
+
+    .split-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.9rem;
+      margin-top: 0.6rem;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .split-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .split-swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    .calc-totals {
+      margin-top: 1.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .calc-total-num {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 500;
+      color: var(--accent-brass-light);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .calc-total-label {
+      display: block;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 0.2rem;
+    }
+
+    /* Checklist with Progress Bar & Custom Tactile Checkboxes */
+    .checklist-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.9rem 1.25rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .checklist-meta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .checklist-status {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent-leaf);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .reset-checklist-btn {
+      appearance: none;
+      min-height: 48px;
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reset-checklist-btn[hidden] {
+      display: none;
+    }
+
+    .reset-checklist-btn:hover {
+      border-color: var(--accent-laterite);
+      color: var(--accent-laterite);
+    }
+
+    .checklist-progress-track {
+      height: 8px;
+      width: 100%;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-recessed);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+
+    .checklist-progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent-leaf);
+      border-radius: var(--radius-pill);
+      transition: width 220ms ease;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.35rem 2.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      min-height: 54px;
+      padding-block: 0.75rem;
+      border-bottom: 1px solid var(--rule);
+      cursor: pointer;
+      font-size: 0.96rem;
+    }
+
+    .check-item input[type="checkbox"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      margin: 0.1rem 0 0 0;
+      border: 2px solid var(--rule-strong);
+      border-radius: 6px;
+      background-color: var(--bg-surface);
+      flex-shrink: 0;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .check-item input[type="checkbox"]::after {
+      content: "";
+      width: 12px;
+      height: 7px;
+      border-left: 2.5px solid #FFFFFF;
+      border-bottom: 2.5px solid #FFFFFF;
+      transform: rotate(-45deg) translate(1px, -1px) scale(0);
+      transition: transform 140ms ease;
+    }
+
+    .check-item input[type="checkbox"]:checked {
+      background-color: var(--accent-leaf);
+      border-color: var(--accent-leaf);
+    }
+
+    .check-item input[type="checkbox"]:checked::after {
+      transform: rotate(-45deg) translate(1px, -1px) scale(1);
+    }
+
+    .check-item.is-done span {
+      text-decoration: line-through;
+      color: var(--ink-secondary);
+    }
+
+    .checklist-utility-row {
+      margin-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .checklist-utility-note {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding-block: 2.25rem;
+      background-color: var(--brand-teal-deep);
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.9rem;
+    }
+
+    .site-footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+    }
+
+    /* Tablet Breakpoint */
+    @media (max-width: 960px) {
+      .site-nav-inner {
+        gap: 0.5rem;
+      }
+
+      .brand-title {
+        font-size: 1.04rem;
+      }
+
+      .nav-links {
+        gap: 0.68rem;
+      }
+
+      .nav-links a {
+        font-size: 0.85rem;
+      }
+
+      .print-btn {
+        font-size: 0.82rem;
+        padding: 0.45rem 0.72rem;
+      }
+
+      .route-spread,
+      .day-grid,
+      .day-grid-reverse,
+      .dining-spread,
+      .budget-grid,
+      .variables-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .day-grid-reverse .day-media-col {
+        order: -1;
+      }
+
+      .hero-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* Google Pixel 9 (412 x 915 CSS px) and Mobile */
+    @media (max-width: 767px) {
+      /* Preserve 17px root font size for 55+ highway readability */
+      body {
+        padding-bottom: calc(4.75rem + env(safe-area-inset-bottom));
+      }
+
+      /* Make top header static on mobile so only day filter sticks */
+      .site-nav {
+        position: static;
+        background-color: var(--brand-teal-deep);
+        backdrop-filter: none;
+      }
+
+      .nav-links,
+      .nav-print-desktop {
+        display: none;
+      }
+
+      .header-checklist-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        min-height: 48px;
+        padding: 0.45rem 0.9rem;
+        border-radius: var(--radius-pill);
+        border: 1px solid rgba(243, 212, 139, 0.5);
+        background-color: rgba(243, 212, 139, 0.14);
+        color: #FFFFFF;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .header-checklist-pill:hover {
+        background-color: var(--accent-brass-light);
+        color: var(--brand-teal-deep);
+      }
+
+      /* Clear scenic dawn frame flowing seamlessly into high-contrast editorial slab */
+      .hero-media {
+        position: relative;
+        aspect-ratio: 16 / 10;
+      }
+
+      .hero-image {
+        object-position: 72% 40%;
+      }
+
+      .hero-scrim {
+        background: linear-gradient(
+          180deg,
+          rgba(10, 34, 48, 0.08) 0%,
+          rgba(10, 34, 48, 0.16) 56%,
+          rgba(10, 34, 48, 1) 100%
+        );
+      }
+
+      .hero-inner {
+        min-height: 0;
+        display: block;
+      }
+
+      .hero-content {
+        padding-block: 0.85rem 2.15rem;
+      }
+
+      .hero h1 {
+        font-size: 2.12rem;
+      }
+
+      .booking-strip-actions {
+        width: 100%;
+      }
+
+      .booking-strip-actions .action-link {
+        flex: 1 1 100%;
+      }
+
+      .section-block {
+        scroll-margin-top: 0.75rem;
+      }
+
+      .day-chapter {
+        scroll-margin-top: 5.25rem;
+      }
+
+      /* Single sticky control at top: 0 with safe-area padding */
+      .day-controls-wrap {
+        top: 0;
+        padding-top: max(0.65rem, env(safe-area-inset-top));
+        padding-bottom: 0.65rem;
+        margin-inline: -1rem;
+        padding-inline: 1rem;
+      }
+
+      .map-frame {
+        padding: 1rem 0.75rem;
+      }
+
+      .maps-pill {
+        width: 100%;
+      }
+
+      .day-chapter-nav .chapter-nav-btn {
+        flex: 1 1 45%;
+      }
+
+      /* Replace desktop tables with scannable mobile editorial records */
+      .desktop-table-wrap {
+        display: none;
+      }
+
+      .mobile-records {
+        display: block;
+      }
+
+      .restaurant-list li {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+
+      .dining-rules,
+      .checklist-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Place live budget calculator directly above compact expense ledger on mobile */
+      .budget-grid .calc-panel {
+        order: -1;
+      }
+
+      .calc-panel {
+        padding: 1.25rem 1.1rem;
+      }
+
+      .expense-ledger-head,
+      .expense-row {
+        padding-inline: 1rem;
+      }
+
+      /* Tactile Pixel 9 bottom dock with Material You active pill */
+      .mobile-dock {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background-color: var(--brand-teal-deep);
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        padding-top: 0.3rem;
+        padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+      }
+
+      .mobile-dock a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.18rem;
+        min-height: 56px;
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        font-size: 0.765rem;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
+      .dock-icon-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 28px;
+        border-radius: var(--radius-pill);
+        transition: background-color 160ms ease, color 160ms ease;
+      }
+
+      .mobile-dock a.is-current {
+        color: var(--accent-brass-light);
+      }
+
+      .mobile-dock a.is-current .dock-icon-pill {
+        background-color: rgba(243, 212, 139, 0.2);
+      }
+
+      .mobile-dock svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.85;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .site-nav-inner {
+        gap: 0.5rem;
+      }
+
+      .brand-title {
+        font-size: 1.04rem;
+      }
+
+      .header-checklist-pill {
+        padding: 0.45rem 0.72rem;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+    /* Ink-Saving Glovebox Print Stylesheet */
+    @media print {
+      .site-nav,
+      .mobile-dock,
+      .companion-strip,
+      .booking-strip-actions,
+      .day-controls-wrap,
+      .day-chapter-nav,
+      .print-btn,
+      .maps-pill,
+      .record-portal-link,
+      .map-active-label,
+      .map-reset-btn,
+      .calc-control,
+      .dayuse-toggle,
+      .budget-split-wrap,
+      .reset-checklist-btn,
+      .checklist-utility-row {
+        display: none !important;
+      }
+
+      body {
+        padding-bottom: 0 !important;
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        font-size: 11pt;
+      }
+
+      html[data-theme="night"] {
+        --bg-ground: #FFFFFF;
+        --bg-surface: #FFFFFF;
+        --bg-recessed: #EDF2F4;
+        --ink-primary: #111111;
+        --ink-secondary: #333333;
+        --brand-teal: #113548;
+        --accent-brass-ink: #111111;
+        --accent-leaf: #111111;
+        --accent-laterite: #111111;
+        --rule: #B8C4CC;
+      }
+
+      .desktop-table-wrap {
+        display: block !important;
+      }
+
+      .mobile-records {
+        display: none !important;
+      }
+
+      .day-chapter.is-hidden {
+        display: block !important;
+      }
+
+      .hero {
+        background: #FFFFFF;
+        color: #111111;
+        border-bottom: 2px solid #113548;
+      }
+
+      .hero-media {
+        display: none;
+      }
+
+      .hero-inner {
+        min-height: 0;
+      }
+
+      .hero-content {
+        padding-block: 1rem;
+        color: #111111;
+      }
+
+      .hero h1,
+      .hero-lead,
+      .hero-fact-value,
+      .hero-fact-label,
+      .hero-dates {
+        color: #111111;
+      }
+
+      .hero-facts {
+        border-top-color: #B8C4CC;
+      }
+
+      .section-block {
+        padding-block: 1.15rem;
+      }
+
+      .map-frame,
+      .calc-panel {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        border: 1px solid #99ABB5;
+      }
+
+      .calc-panel h3 {
+        margin-bottom: 0.5rem;
+      }
+
+      .calc-totals {
+        margin-top: 0.5rem;
+        padding-top: 0.5rem;
+        border-top: none;
+      }
+
+      .map-title,
+      .map-active-label,
+      .map-caption,
+      .calc-panel h3,
+      .calc-total-num,
+      .calc-total-label {
+        color: #111111 !important;
+      }
+
+      .map-label,
+      .map-label.is-strong {
+        fill: #111111 !important;
+      }
+
+      .map-leg-line,
+      .map-leg-group.is-active .map-leg-line {
+        stroke: #113548 !important;
+      }
+
+      .map-flow,
+      .map-leg-group.is-active .map-flow {
+        fill: #113548 !important;
+      }
+
+      thead th,
+      .expense-ledger-head {
+        background: #EDF2F4 !important;
+        color: #111111 !important;
+        border-bottom: 1.5px solid #113548;
+      }
+
+      .site-footer {
+        background: #FFFFFF;
+        color: #222222;
+        border-top: 1px solid #99ABB5;
+      }
+
+      .day-chapter,
+      .variable-item,
+      .care-callout,
+      .expense-row,
+      tbody tr {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container site-nav-inner">
+      <a class="brand-title" href="#top">South India Roadbook</a>
+      <nav aria-label="Primary sections">
+        <ul class="nav-links">
+          <li><a href="#route" data-desktop-nav="route">Route</a></li>
+          <li><a href="#itinerary" data-desktop-nav="itinerary">Itinerary</a></li>
+          <li><a href="#darshan" data-desktop-nav="darshan">Darshan</a></li>
+          <li><a href="#dining" data-desktop-nav="dining">Dining</a></li>
+          <li><a href="#stays" data-desktop-nav="stays">Budget</a></li>
+          <li><a href="#checklist" data-desktop-nav="checklist">Checklist</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="header-checklist-pill" href="#checklist" id="mobile-checklist-pill">Checklist 0/11</a>
+        <button type="button" class="print-btn nav-print-desktop" onclick="window.print()">Print roadbook</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Trip overview">
+      <div class="hero-media">
+        <img
+          class="hero-image"
+          src="images/hero-kanyakumari-dawn.jpg"
+          width="1600"
+          height="900"
+          alt="Sunrise over Vivekananda Rock Memorial and Thiruvalluvar Statue at Kanyakumari"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-dates">5-day winter loop from Bengaluru</span>
+          <h1>Temples, backwaters, and heritage across five calm days</h1>
+          <p class="hero-lead">
+            A 1,785 km evergreen coastal roadbook for four travelers combining four iconic South Indian temples with Madurai's Mahal light show, the fully AC Keeladi Museum, Kanyakumari's 77 m Glass Bridge, Padmanabhapuram Wooden Palace, an Alappuzha shikara cruise, and Channapatna crafts.
+          </p>
+          <div class="hero-facts">
+            <div>
+              <span class="hero-fact-value">5 days</span>
+              <span class="hero-fact-label">4 overnight stops</span>
+            </div>
+            <div>
+              <span class="hero-fact-value">1,785 km</span>
+              <span class="hero-fact-label">4 temples plus 7 sights</span>
+            </div>
+            <div>
+              <span class="hero-fact-value">₹4,000</span>
+              <span class="hero-fact-label">Target nightly hotel</span>
+            </div>
+            <div>
+              <span class="hero-fact-value">4 travelers</span>
+              <span class="hero-fact-label">Senior-paced loop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-strip" aria-label="Priority bookings">
+      <div class="container booking-strip-inner">
+        <p class="booking-strip-text">
+          <strong>Book three items early</strong> during late-December winter peak week and Sabarimala pilgrimage season: Padmanabhaswamy, the 8:00 AM Kanyakumari Glass Bridge ferry, and the Day 4 Alappuzha shikara boat.
+        </p>
+        <div class="booking-strip-actions">
+          <a class="action-link" href="https://booking.sreepadmanabhaswamytemple.org/" target="_blank" rel="noopener noreferrer">Book Padmanabhaswamy (Day 3, 5 PM)</a>
+          <a class="action-link action-link-secondary" href="https://kanniyakumari.nic.in" target="_blank" rel="noopener noreferrer">Book Kanyakumari Ferry (Day 3, 8 AM)</a>
+          <a class="action-link action-link-secondary" href="https://hrce.tn.gov.in/hrcehome/index.php" target="_blank" rel="noopener noreferrer">TN HR&amp;CE Portal</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="companion-strip" aria-label="Offline highway companion tools">
+      <div class="container companion-grid">
+        <div class="companion-card" id="live-trip-card">
+          <div>
+            <div class="companion-head">
+              <h2 class="companion-title">Live trip clock</h2>
+              <span class="companion-badge" id="trip-day-badge">Local only</span>
+            </div>
+            <p class="companion-readout" id="trip-live-headline" aria-live="polite">Optional start date</p>
+            <p class="companion-meta" id="trip-live-detail">Pick a Day 1 date below (stored only on this device) to auto-focus today's leg and next slot.</p>
+          </div>
+          <div class="companion-actions">
+            <input type="date" id="trip-start-input" class="companion-date-input" aria-label="Optional Day 1 start date saved locally">
+            <button type="button" class="companion-btn companion-btn-primary" id="jump-today-btn">Open Day 1</button>
+            <button type="button" class="companion-btn" id="clear-start-btn" hidden>Clear</button>
+          </div>
+        </div>
+
+        <div class="companion-card" id="meal-timer-card">
+          <div>
+            <div class="companion-head">
+              <h2 class="companion-title">3.5-hour meal and snack timer</h2>
+              <span class="companion-badge" id="meal-timer-badge">3.5 hr rhythm</span>
+            </div>
+            <p class="companion-readout" id="meal-timer-readout" aria-live="polite">Not started</p>
+            <p class="companion-meta" id="meal-timer-detail">Tap after each meal or cabin snack to track the next 3.5-hour window for steady energy.</p>
+          </div>
+          <div class="companion-actions">
+            <button type="button" class="companion-btn companion-btn-primary" id="log-meal-btn">Log meal now</button>
+            <button type="button" class="companion-btn" id="clear-meal-btn" hidden>Clear</button>
+          </div>
+        </div>
+
+        <div class="companion-card" id="cabin-mode-card">
+          <div>
+            <div class="companion-head">
+              <h2 class="companion-title">Cabin display and signal</h2>
+              <span class="companion-badge" id="signal-badge">Online</span>
+            </div>
+            <p class="companion-readout" id="cabin-mode-readout">Daylight mode</p>
+            <p class="companion-meta" id="device-status-note" aria-live="polite">Switch to OLED Night Drive for 5:15 AM starts or low battery.</p>
+          </div>
+          <div class="companion-actions">
+            <button type="button" class="companion-btn" id="theme-toggle-btn" aria-pressed="false">Switch to Night drive</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="route" class="section-block section-block-white">
+      <div class="container">
+        <h2 class="section-heading">Balanced coastal classic route</h2>
+        <p class="section-intro">
+          Every day pairs one core temple or highway leg with senior-friendly cultural, backwater, and museum stops while avoiding weekly-off and public-holiday museum closures.
+        </p>
+
+        <div class="route-spread">
+          <div class="map-frame">
+            <div class="map-header">
+              <h3 class="map-title">Clockwise loop map</h3>
+              <div class="map-status-wrap">
+                <span class="map-active-label" id="map-leg-status" aria-live="polite">All 5 days</span>
+                <button type="button" class="map-reset-btn" id="map-reset-btn" hidden>Show all 5 days</button>
+              </div>
+            </div>
+            <svg class="route-svg" viewBox="0 0 420 470" role="img" aria-label="Clockwise South India loop connecting Bangalore, Adhiyaman Kottai Dharmapuri, Madurai, Kanyakumari, Trivandrum, Varkala, Coimbatore North Highway, and Kallahalli Mandya">
+              <!-- Recognizable Southern India peninsula coastline -->
+              <path
+                d="M 88 26 L 106 88 L 116 154 L 122 222 L 130 288 L 142 342 L 164 394 L 204 438 L 224 438 L 266 402 L 298 352 L 320 296 L 336 226 L 346 152 L 348 86 L 340 26 Z"
+                fill="rgba(255,255,255,0.06)"
+                stroke="rgba(255,255,255,0.18)"
+                stroke-width="1.2"
+              />
+              <!-- Subtle latitude ticks -->
+              <line x1="20" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
+              <line x1="20" y1="240" x2="400" y2="240" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
+              <line x1="20" y1="360" x2="400" y2="360" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
+
+              <!-- Day 1, Bangalore to Adhiyaman Kottai to Madurai -->
+              <g class="map-leg-group is-active" data-day="1" role="button" tabindex="0" aria-label="Filter Day 1, Bangalore to Madurai, 440 km">
+                <path class="map-leg-hit" d="M 216 62 L 258 130 L 248 294"/>
+                <path class="map-leg-line" d="M 216 62 L 258 130 L 248 294"/>
+                <polygon class="map-flow" points="253,218 247,204 260,205"/>
+              </g>
+
+              <!-- Day 2, Madurai to Kanyakumari -->
+              <g class="map-leg-group is-active" data-day="2" role="button" tabindex="0" aria-label="Filter Day 2, Madurai to Kanyakumari, 245 km">
+                <path class="map-leg-hit" d="M 248 294 L 214 424"/>
+                <path class="map-leg-line" d="M 248 294 L 214 424"/>
+                <polygon class="map-flow" points="228,366 225,351 238,354"/>
+              </g>
+
+              <!-- Day 3, Kanyakumari to Trivandrum to Varkala -->
+              <g class="map-leg-group is-active" data-day="3" role="button" tabindex="0" aria-label="Filter Day 3, Kanyakumari to Trivandrum and Varkala, 145 km">
+                <path class="map-leg-hit" d="M 214 424 L 166 388 L 142 336"/>
+                <path class="map-leg-line" d="M 214 424 L 166 388 L 142 336"/>
+                <polygon class="map-flow" points="184,401 198,404 190,414"/>
+              </g>
+
+              <!-- Day 4, Varkala to Coimbatore North -->
+              <g class="map-leg-group is-active" data-day="4" role="button" tabindex="0" aria-label="Filter Day 4, Varkala to Coimbatore North, 380 km">
+                <path class="map-leg-hit" d="M 142 336 Q 124 270 174 212"/>
+                <path class="map-leg-line" d="M 142 336 Q 124 270 174 212"/>
+                <polygon class="map-flow" points="146,258 136,271 149,274"/>
+              </g>
+
+              <!-- Day 5, Coimbatore North to Kallahalli to Bangalore -->
+              <g class="map-leg-group is-active" data-day="5" role="button" tabindex="0" aria-label="Filter Day 5, Coimbatore North to Kallahalli and Bangalore, 405 km">
+                <path class="map-leg-hit" d="M 174 212 L 166 118 L 216 62"/>
+                <path class="map-leg-line" d="M 174 212 L 166 118 L 216 62"/>
+                <polygon class="map-flow" points="169,158 163,172 176,171"/>
+              </g>
+
+              <!-- Route Nodes -->
+              <circle class="map-node is-active" data-days="1,5" cx="216" cy="62" r="7.5"/>
+              <circle class="map-node is-active" data-days="1" cx="258" cy="130" r="6"/>
+              <circle class="map-node is-active" data-days="1,2" cx="248" cy="294" r="6.5"/>
+              <circle class="map-node is-active" data-days="2,3" cx="214" cy="424" r="6.5"/>
+              <circle class="map-node is-active" data-days="3" cx="166" cy="388" r="6"/>
+              <circle class="map-node is-active" data-days="3,4" cx="142" cy="336" r="6.5"/>
+              <circle class="map-node is-active" data-days="4,5" cx="174" cy="212" r="6.5"/>
+              <circle class="map-node is-active" data-days="5" cx="166" cy="118" r="6"/>
+
+              <!-- Crisp Legible Labels (15px primary / 13.5px secondary) -->
+              <text class="map-label is-strong" x="232" y="58">Bengaluru</text>
+              <text class="map-label" x="232" y="75">Day 1 start / Day 5 finish</text>
+
+              <text class="map-label is-strong" x="274" y="128">Adhiyaman Kottai</text>
+              <text class="map-label" x="274" y="145">Day 1, Dharmapuri</text>
+
+              <text class="map-label is-strong" x="264" y="292">Madurai</text>
+              <text class="map-label" x="264" y="309">Night 1 (Day 1)</text>
+
+              <text class="map-label is-strong" x="230" y="422">Kanyakumari</text>
+              <text class="map-label" x="230" y="439">Night 2 (Day 2)</text>
+
+              <text class="map-label is-strong" text-anchor="end" x="150" y="388">Trivandrum</text>
+              <text class="map-label" text-anchor="end" x="150" y="405">Day 3, 5 PM slot</text>
+
+              <text class="map-label is-strong" text-anchor="end" x="126" y="334">Varkala</text>
+              <text class="map-label" text-anchor="end" x="126" y="351">Night 3 (Day 3)</text>
+
+              <text class="map-label is-strong" text-anchor="end" x="158" y="208">Coimbatore North</text>
+              <text class="map-label" text-anchor="end" x="158" y="225">Night 4, highway</text>
+
+              <text class="map-label is-strong" text-anchor="end" x="150" y="114">Kallahalli, Mandya</text>
+              <text class="map-label" text-anchor="end" x="150" y="131">Day 5, Bhu Varaha</text>
+            </svg>
+            <p class="map-caption">
+              Tap any route segment on the map or choose a day below to isolate that leg in the schedule.
+            </p>
+          </div>
+
+          <ul class="optimization-list">
+            <li>
+              <h3 class="opt-heading">Madurai heritage evening and Wednesday AC Keeladi Museum</h3>
+              <p class="opt-body">
+                Keeladi Museum closes every Tuesday, so Day 1 (Tuesday) finishes with the seated 6:45 PM Thirumalai Nayakkar Mahal Light and Sound Show. Day 2 (Wednesday) opens with 5:15 AM Meenakshi darshan followed by fully AC Keeladi galleries at 10:00 AM.
+              </p>
+            </li>
+            <li>
+              <h3 class="opt-heading">First 8:00 AM Glass Bridge ferry and Padmanabhapuram Palace</h3>
+              <p class="opt-body">
+                Taking the first 8:00 AM ferry to Vivekananda Rock and the 77 m Sea Glass Bridge avoids 2 to 4 hour midday lines and reaches Padmanabhapuram Wooden Palace (closed Mondays and major public holidays) cleanly before its 12:30 PM lunch close.
+              </p>
+            </li>
+            <li>
+              <h3 class="opt-heading">Calm morning Kappil road and Alappuzha cushioned shikara</h3>
+              <p class="opt-body">
+                Skipping steep Varkala cliff stairs for the flat Kappil Lake coastal road leads straight into a pre-booked 2-hour shaded Alappuzha shikara cruise (open daily year-round) before the highway run to Coimbatore North.
+              </p>
+            </li>
+            <li>
+              <h3 class="opt-heading">Dhimbam Ghat, Kallahalli darshan, and Channapatna coffee break</h3>
+              <p class="opt-body">
+                Leaving Coimbatore North at 7:00 AM crosses Dhimbam Ghat smoothly for 11:30 AM Bhu Varaha Swamy darshan, optional shaded gardens at Daria Daulat Bagh, and wooden toys plus filter coffee at Channapatna / Kamat Lokaruchi, returning to Bengaluru by 5:30 PM.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerary" class="section-block">
+      <div class="container">
+        <h2 class="section-heading">Five day roadbook</h2>
+        <p class="section-intro">
+          Select a day to isolate that leg on your phone, and tap any Maps button to launch turn-by-turn navigation directly.
+        </p>
+
+        <div class="day-controls-wrap">
+          <div class="day-controls-rail" id="day-controls-rail">
+            <div class="day-controls" id="day-controls" role="group" aria-label="Filter itinerary by day">
+              <button type="button" class="day-tab is-active" data-filter="all" aria-pressed="true">All 5 days</button>
+              <button type="button" class="day-tab" data-filter="1" aria-pressed="false">Day 1 (Tue)</button>
+              <button type="button" class="day-tab" data-filter="2" aria-pressed="false">Day 2 (Wed)</button>
+              <button type="button" class="day-tab" data-filter="3" aria-pressed="false">Day 3 (Thu)</button>
+              <button type="button" class="day-tab" data-filter="4" aria-pressed="false">Day 4 (Fri)</button>
+              <button type="button" class="day-tab" data-filter="5" aria-pressed="false">Day 5 (Sat)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DAY 1 -->
+        <article class="day-chapter" data-day="1">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-index-chip">Day 1, Tuesday</span>
+              <h3 class="day-title">Bengaluru to Dharmapuri and Madurai</h3>
+            </div>
+            <div class="day-meta">
+              <span><strong>440 km</strong> (7.5 to 8 hr)</span>
+              <span>Overnight in <strong>Madurai</strong></span>
+            </div>
+          </div>
+          <div class="day-grid">
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item">
+                  <span class="timeline-time">5:30 AM, Departure</span>
+                  <p class="timeline-text">Depart Bengaluru to beat Outer Ring Road and Hosur toll congestion. Keep roasted chana, almonds, and an apple in the cabin.</p>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:15 AM, Breakfast</span>
+                  <p class="timeline-text">Adyar Ananda Bhavan (A2B) on NH44 near Krishnagiri for steamed idli, sambar, unsweetened filter coffee, and spotless restrooms.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Adyar+Ananda+Bhavan+Krishnagiri+NH44" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open A2B Krishnagiri in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-darshan">
+                  <span class="timeline-time">8:45 AM to 9:45 AM, Darshan</span>
+                  <p class="timeline-text">Dakshina Kashi Kalabhairava Temple at Adhiyaman Kottai (right off NH44, 7 km south of Dharmapuri). Weekday morning timing avoids full-moon (Pournami) and Sunday crowds, keeping realistic wait to <strong>30 to 50 minutes</strong>.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Dakshina+Kashi+Kalabhairava+Temple+Adhiyaman+Kottai" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Kalabhairava Temple in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">1:00 PM, Lunch</span>
+                  <p class="timeline-text">Smooth four-lane NH44 drive via Salem and Namakkal. Stop near Karur or Dindigul for a limited-rice vegetarian lunch with sambar, vegetable poriyal, and buttermilk.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">3:30 PM, Check-in and rest</span>
+                  <p class="timeline-text">Check in to the Madurai hotel and rest for two hours. If travelers feel refreshed, Kalaignar Centenary Library nearby offers a free, fully air-conditioned 45-minute comfort stop with elevators and spotless washrooms.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">6:45 PM to 7:35 PM, Mahal Light and Sound Show</span>
+                  <p class="timeline-text">Seated 50-minute English courtyard show at Thirumalai Nayakkar Mahal (2 km from Meenakshi Temple, ₹50 per adult in cash, zero stairs). Carry mosquito repellent and use hotel washrooms beforehand.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Thirumalai+Nayakkar+Mahal+Madurai" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Thirumalai Nayakkar Mahal in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:45 PM, Dinner</span>
+                  <p class="timeline-text">Early dinner at Sri Sabareesh Restaurant or Murugan Idli Shop, then early sleep ahead of tomorrow's dawn darshan.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sri+Sabareesh+Restaurant+Madurai" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Sri Sabareesh in Maps</span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+            <div class="day-media-col">
+              <figure class="day-figure">
+                <img src="images/day1-madurai-meenakshi.jpg" width="1200" height="800" alt="Carved colorful gopuram of Arulmigu Meenakshi Amman Temple in Madurai" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Arulmigu Meenakshi Amman Temple, Madurai. Resting on Day 1 evening sets up a calm 5:15 AM darshan on cool granite floors.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="day-chapter-nav" data-chapter-nav="1">
+            <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="2">Next, Day 2 (Wed)</button>
+          </div>
+        </article>
+
+        <!-- DAY 2 -->
+        <article class="day-chapter" data-day="2">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-index-chip">Day 2, Wednesday</span>
+              <h3 class="day-title">Madurai to Kanyakumari</h3>
+            </div>
+            <div class="day-meta">
+              <span><strong>265 km</strong> (4.5 hr)</span>
+              <span>Overnight in <strong>Kanyakumari</strong></span>
+            </div>
+          </div>
+          <div class="day-grid day-grid-reverse">
+            <div class="day-media-col">
+              <figure class="day-figure">
+                <img src="images/day2-kanyakumari-glass-bridge.jpg" width="1200" height="800" alt="Arched 77-meter Kanyakumari Sea Glass Bridge spanning turquoise ocean between Vivekananda Rock Memorial and Thiruvalluvar Statue" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Kanyakumari 77 m Sea Glass Bridge linking Vivekananda Rock and Thiruvalluvar Statue. Enjoy seafront sunset on Day 2 evening, then take the first 8:00 AM ferry tomorrow.</figcaption>
+              </figure>
+              <div class="day-note">
+                Keeladi Museum is closed every Tuesday and open Wednesday through Monday. Visiting at 10:00 AM gives senior travelers fully air-conditioned Sangam galleries, ramps, and modern washrooms.
+              </div>
+            </div>
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item is-darshan">
+                  <span class="timeline-time">5:15 AM to 6:30 AM, Darshan</span>
+                  <p class="timeline-text">Meenakshi Amman Temple (Mandatory Temple 2) via the ₹100 special darshan queue. Realistic late-December total including locker and security is <strong>45 to 60 minutes</strong> (compared to 1.5 to 3 hours in the free line). Ask gate staff for wheelchair help if needed.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Meenakshi+Amman+Temple+Madurai" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Meenakshi Temple in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:30 AM, Breakfast and rest</span>
+                  <p class="timeline-text">Unrushed breakfast and checkout at your hotel before heading southeast to Keeladi.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">10:00 AM to 11:30 AM, Keeladi Museum</span>
+                  <p class="timeline-text">Explore the fully air-conditioned Keeladi Heritage Museum and its 4.5-acre Open-Air Museum showcasing preserved Sangam-era brick structures (₹15 per adult, flat wheelchair-friendly ramps, spotless restrooms).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Keeladi+Museum+Sivaganga+Madurai" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Keeladi Museum in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">1:00 PM, Lunch and Muppandal Wind Farm</span>
+                  <p class="timeline-text">Vegetarian highway lunch near Tirunelveli, followed by a scenic AC-cabin drive past India's largest onshore wind farm across the Aralvaimozhi pass into Kanyakumari by 3:45 PM.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">5:00 PM to 6:15 PM, Gandhi Mandapam and sunset</span>
+                  <p class="timeline-text">Brief flat shaded visit to Gandhi Memorial Mandapam (free entry), then settle into a seated spot along the seafront promenade for the 6:02 PM Arabian Sea sunset.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Gandhi+Memorial+Mandapam+Kanyakumari" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Gandhi Mandapam in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:00 PM, Dinner</span>
+                  <p class="timeline-text">Relaxed vegetarian dinner at Saravana Bhavan or Hotel Gowri Sankar (no extra evening temple queue tonight).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Hotel+Saravana+Bhavan+Kanyakumari" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Saravana Bhavan in Maps</span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="day-chapter-nav" data-chapter-nav="2">
+            <button type="button" class="chapter-nav-btn" data-jump="1">Day 1</button>
+            <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="3">Next, Day 3 (Thu)</button>
+          </div>
+        </article>
+
+        <!-- DAY 3 -->
+        <article class="day-chapter" data-day="3">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-index-chip">Day 3, Thursday</span>
+              <h3 class="day-title">Kanyakumari to Trivandrum and Varkala</h3>
+            </div>
+            <div class="day-meta">
+              <span><strong>155 km</strong> (4.25 hr)</span>
+              <span>Overnight in <strong>Varkala</strong></span>
+            </div>
+          </div>
+          <div class="day-grid">
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item">
+                  <span class="timeline-time">6:10 AM to 6:35 AM, Sunrise</span>
+                  <p class="timeline-text">Sunrise (around 6:22 AM in winter) from the hotel terrace or Triveni Sangam, plus a light low-glycemic snack and unsweetened tea.</p>
+                </li>
+                <li class="timeline-item is-darshan">
+                  <span class="timeline-time">7:15 AM to 9:45 AM, Ferry and 77 m Glass Bridge</span>
+                  <p class="timeline-text">Reach Poompuhar Ferry Terminal for the first 8:00 AM boat with pre-booked Special Entry tickets (around ₹300 per adult, includes the 77 m Sea Glass Bridge linking Vivekananda Rock and Thiruvalluvar Statue). Realistic peak-season round trip is <strong>90 to 120 minutes</strong>. Senior travelers can skip the upper Thiruvalluvar pedestal steps. Check sea status online at 7:00 AM.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Poompuhar+Shipping+Corporation+Ferry+Service+Kanyakumari" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Ferry Terminal in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">9:45 AM, Breakfast and checkout</span>
+                  <p class="timeline-text">Full vegetarian breakfast and checkout by 10:40 AM. Pack thick cotton socks plus mundu or dhoti and saree or set-mundu on top of luggage.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">11:15 AM to 12:15 PM, Padmanabhapuram Wooden Palace</span>
+                  <p class="timeline-text">Asia's largest carved wooden palace (5 minutes off NH66 at Thuckalay, closed Mondays and major public holidays, strict 12:30 PM lunch close, ₹50 per adult). Entry is barefoot, so wear thick cotton socks and keep senior travelers comfortably on the cool ground-level halls and courtyards rather than climbing the narrow upper stairs.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Padmanabhapuram+Palace+Thuckalay" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Padmanabhapuram Palace in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">2:00 PM to 3:45 PM, Trivandrum lunch and rest</span>
+                  <p class="timeline-text">Lunch at Ariya Nivaas (Thampanoor) or Mother's Veg Plaza, followed by a 2-hour day-use room (around ₹900) near Thampanoor or East Fort so travelers can rest and change cleanly into traditional temple attire.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Ariya+Nivaas+Thampanoor+Thiruvananthapuram" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Ariya Nivaas in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-darshan">
+                  <span class="timeline-time">4:00 PM to 5:45 PM, Darshan</span>
+                  <p class="timeline-text">Arrive at Sree Padmanabhaswamy Temple (Mandatory Temple 3, East Fort) one hour ahead of reopening to clear cloakroom and security before the <strong>5:00 PM to 6:15 PM</strong> pre-booked special slot. Realistic Sabarimala-week total is <strong>60 to 90 minutes</strong> (versus 3 to 5 hours in the free queue).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sree+Padmanabhaswamy+Temple+East+Fort+Thiruvananthapuram" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Padmanabhaswamy in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">6:00 PM to 7:30 PM, Varkala arrival</span>
+                  <p class="timeline-text">Drive 50 km to Varkala, check in, and eat a light vegetarian dinner at Ariya Bhavan (Varkala town) or your resort kitchen.</p>
+                </li>
+              </ol>
+            </div>
+            <div class="day-media-col">
+              <figure class="day-figure">
+                <img src="images/day3-padmanabhapuram-palace.jpg" width="1200" height="800" alt="Carved dark teakwood courtyard pillars and polished black floors of Padmanabhapuram Wooden Palace" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Padmanabhapuram Wooden Palace, Thuckalay. Naturally cool carved-wood ground-level halls right off NH66 (closed Mondays and public holidays).</figcaption>
+              </figure>
+              <figure class="day-figure">
+                <img src="images/day3-padmanabhaswamy.jpg" width="1200" height="800" alt="Sree Padmanabhaswamy Temple golden gopuram reflected in Padmatheertham pond" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Sree Padmanabhaswamy Temple. Entry requires mundu or dhoti with bare torso or angavastram for men, saree or set-mundu for women, original photo ID, and zero electronics.</figcaption>
+              </figure>
+              <div class="day-note">
+                Keep original government photo IDs in an accessible cabin pouch all day because both the Kanyakumari ferry jetty and Padmanabhaswamy East Fort security check physical IDs.
+              </div>
+            </div>
+          </div>
+          <div class="day-chapter-nav" data-chapter-nav="3">
+            <button type="button" class="chapter-nav-btn" data-jump="2">Day 2</button>
+            <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="4">Next, Day 4 (Fri)</button>
+          </div>
+        </article>
+
+        <!-- DAY 4 -->
+        <article class="day-chapter" data-day="4">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-index-chip">Day 4, Friday</span>
+              <h3 class="day-title">Varkala and Alappuzha Backwaters to Coimbatore North</h3>
+            </div>
+            <div class="day-meta">
+              <span><strong>385 km</strong> (8 to 8.5 hr split)</span>
+              <span>Overnight in <strong>Coimbatore North</strong></span>
+            </div>
+          </div>
+          <div class="day-grid day-grid-reverse">
+            <div class="day-media-col">
+              <figure class="day-figure">
+                <img src="images/day4-alappuzha-shikara.jpg" width="1200" height="800" alt="Traditional covered wooden shikara boat with cushioned seats gliding down a palm-lined Alappuzha backwater canal" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Alappuzha Cushioned Shikara Cruise (open daily year-round). Two shaded hours along quiet village canals with reclining seats.</figcaption>
+              </figure>
+              <div class="day-note">
+                Shikara boats do not have onboard toilets. Use organized Punnamada Jetty restrooms before boarding, cap the cruise at 1.5 to 2 hours, and ask your boatman to include a lakeside resort restroom stop if needed.
+              </div>
+            </div>
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item">
+                  <span class="timeline-time">6:30 AM to 7:30 AM, Kappil Lake coastal road</span>
+                  <p class="timeline-text">Skip the steep Varkala cliff stairs for a flat, serene morning drive 7 km north along Kappil Beach Road where the Arabian Sea and Kappil backwater lake run parallel.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Kappil+Beach+and+Backwaters+Varkala" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Kappil Lake Road in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:30 AM, Breakfast and departure</span>
+                  <p class="timeline-text">Low-glycemic South Indian breakfast (idli, puttu with kadala curry, or appam with veg stew) and depart north on NH66 by 8:00 AM.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">10:45 AM to 12:45 PM, Alappuzha Shikara Cruise</span>
+                  <p class="timeline-text">Pre-booked 2-hour private shaded cushioned shikara ride from Punnamada / Finishing Point Jetty (10 minutes off NH66, open daily including holidays, around ₹2,000 to ₹3,000 per boat).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Punnamada+Finishing+Point+Jetty+Alappuzha" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Punnamada Jetty in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">12:45 PM, Alappuzha lunch</span>
+                  <p class="timeline-text">Clean vegetarian lunch in Alappuzha before the afternoon highway leg.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">1:30 PM to 7:15 PM, Highway to Coimbatore North</span>
+                  <p class="timeline-text">Drive north via Kochi bypass (budgeting for Aroor to Thuravoor NH66 elevated-highway roadworks) onto four-lane NH544 (Thrissur, Palakkad, Walayar) and Coimbatore L&amp;T Bypass to your highway hotel near Saravanampatti or Annur Road.</p>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">7:45 PM, Dinner</span>
+                  <p class="timeline-text">Dinner at Sree Annapoorna Sree Gowri Shankar (Nava India or RS Puram) and full night's sleep.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sree+Annapoorna+Sree+Gowri+Shankar+Coimbatore" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Sree Annapoorna in Maps</span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="day-chapter-nav" data-chapter-nav="4">
+            <button type="button" class="chapter-nav-btn" data-jump="3">Day 3</button>
+            <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="5">Next, Day 5 (Sat)</button>
+          </div>
+        </article>
+
+        <!-- DAY 5 -->
+        <article class="day-chapter" data-day="5">
+          <div class="day-header">
+            <div class="day-title-group">
+              <span class="day-index-chip">Day 5, Saturday</span>
+              <h3 class="day-title">Coimbatore North to Kallahalli and Bengaluru</h3>
+            </div>
+            <div class="day-meta">
+              <span><strong>415 km</strong> (7.5 to 8 hr split)</span>
+              <span>Finish in <strong>Bengaluru</strong></span>
+            </div>
+          </div>
+          <div class="day-grid">
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">6:30 AM, Breakfast</span>
+                  <p class="timeline-text">Light low-glycemic breakfast before the ghat road. Depart at 7:00 AM via Annur and Sathyamangalam on NH948.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">8:00 AM, Dhimbam Ghat ascent</span>
+                  <p class="timeline-text">Cross Bannari forest checkpost into Dhimbam Ghat (cars permitted 6:00 AM to 9:00 PM, strict 20 to 30 km/h across 27 hairpin bends, no stopping or honking inside the tiger reserve). Stretch break at Hasanur after the ghat.</p>
+                </li>
+                <li class="timeline-item is-darshan">
+                  <span class="timeline-time">11:30 AM to 12:15 PM, Darshan</span>
+                  <p class="timeline-text">Route via Chamarajanagar, Mysuru Outer Ring Road, Srirangapatna, and Pandavapura straight to Sri Bhu Varaha Swamy Temple, Kallahalli (Mandatory Temple 4). Arriving at 11:30 AM gives a two-hour cushion before the 1:30 PM midday close (realistic wait <strong>30 to 45 minutes</strong>).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sri+Bhu+Varaha+Swamy+Temple+Kallahalli+Mandya" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Bhu Varaha Temple in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">12:30 PM, Lunch</span>
+                  <p class="timeline-text">Clean vegetarian lunch near Srirangapatna or Mandya.</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">1:45 PM to 2:25 PM, Daria Daulat Bagh (optional)</span>
+                  <p class="timeline-text">Calm 40-minute walk through the flat shaded Mughal lawns and teakwood murals of Tipu's Summer Palace in Srirangapatna (₹25 per adult, 10 minutes off highway, short stone steps to plinth).</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Daria+Daulat+Bagh+Srirangapatna" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Daria Daulat Bagh in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item is-meal">
+                  <span class="timeline-time">3:15 PM to 4:00 PM, Channapatna Toys and Coffee</span>
+                  <p class="timeline-text">Watch for the signed Channapatna exit off NH275 Expressway to visit flat wooden-toy showrooms (Saturday lathe demos) and Janapada Loka / Kamat Lokaruchi for ragi rotti, unsweetened filter coffee, and clean restrooms.</p>
+                  <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Janapada+Loka+Kamat+Lokaruchi+Ramanagara" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    <span>Open Janapada Loka in Maps</span>
+                  </a>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-time">4:00 PM to 5:30 PM, Return to Bengaluru</span>
+                  <p class="timeline-text">Finish on NH275 Expressway, NICE Road, and Hebbal Outer Ring Road, reaching Bengaluru around 5:30 PM before weekend evening traffic peaks.</p>
+                </li>
+              </ol>
+            </div>
+            <div class="day-media-col">
+              <figure class="day-figure">
+                <img src="images/day5-dhimbam-varaha.jpg" width="1200" height="800" alt="Misty morning sunlight across Western Ghats forest road and riverside Hoysala stone temple" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Dhimbam Ghat morning ascent to Sri Bhu Varaha Swamy Temple along the Hemavathi River in Kallahalli.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="day-chapter-nav" data-chapter-nav="5">
+            <button type="button" class="chapter-nav-btn" data-jump="4">Day 4</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="all">Show all 5 days</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="darshan" class="section-block section-block-white">
+      <div class="container">
+        <h2 class="section-heading">Peak-season darshan times</h2>
+        <p class="section-intro">
+          Wait times below reflect late-December winter peak week and Sabarimala pilgrimage spillover, including phone lockers, security checks, and return ferry queues.
+        </p>
+
+        <!-- Desktop Architectural Table -->
+        <div class="table-wrap desktop-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Temple or landmark</th>
+                <th>Peak-season free queue</th>
+                <th>Planned priority slot</th>
+                <th>Realistic total time</th>
+                <th>Booking and rules</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Dakshina Kashi Kalabhairava, Dharmapuri</strong></td>
+                <td class="tabular">30 to 50 min</td>
+                <td class="tabular">8:45 AM (Day 1, Tue)</td>
+                <td class="wait-highlight">30 to 50 min</td>
+                <td>Free entry, directly off NH44, flat courtyard</td>
+              </tr>
+              <tr>
+                <td><strong>Meenakshi Amman Temple, Madurai</strong></td>
+                <td class="tabular">1.5 to 3 hr (up to 5 hr)</td>
+                <td class="tabular">5:15 AM (Day 2, Wed), ₹100 special</td>
+                <td class="wait-highlight">45 to 60 min</td>
+                <td>Counter or <a class="table-link" href="https://hrce.tn.gov.in/hrcehome/index.php" target="_blank" rel="noopener noreferrer">TN HR&amp;CE</a>. Phones banned, wheelchairs at gate.</td>
+              </tr>
+              <tr>
+                <td><strong>Vivekananda Rock Ferry and 77 m Glass Bridge</strong></td>
+                <td class="tabular">2 to 4 hr</td>
+                <td class="tabular">First 8:00 AM boat (Day 3, Thu), around ₹300 Special Entry</td>
+                <td class="wait-highlight">90 to 120 min round trip</td>
+                <td>Book at <a class="table-link" href="https://kanniyakumari.nic.in" target="_blank" rel="noopener noreferrer">kanniyakumari.nic.in</a>. Original photo ID required.</td>
+              </tr>
+              <tr>
+                <td><strong>Sree Padmanabhaswamy, Trivandrum</strong></td>
+                <td class="tabular">3 to 5 hr</td>
+                <td class="tabular">5:00 PM slot, arrive 4:00 PM (Day 3, Thu)</td>
+                <td class="wait-highlight">60 to 90 min</td>
+                <td>Book ₹150+ special at <a class="table-link" href="https://booking.sreepadmanabhaswamytemple.org/" target="_blank" rel="noopener noreferrer">official portal</a>. Strict mundu or saree code, no electronics.</td>
+              </tr>
+              <tr>
+                <td><strong>Sri Bhu Varaha Swamy, Kallahalli</strong></td>
+                <td class="tabular">30 to 45 min</td>
+                <td class="tabular">11:30 AM (Day 5, Sat)</td>
+                <td class="wait-highlight">30 to 45 min</td>
+                <td>Free entry, closes 1:30 PM, calm riverside access</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Mobile Scannable Darshan Comparison Records (Pixel 9 <= 767px) -->
+        <div class="mobile-records" aria-label="Peak-season darshan comparison cards">
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Dakshina Kashi Kalabhairava, Dharmapuri</h3>
+              <span class="record-badge">30 to 50 min</span>
+            </div>
+            <div class="darshan-compare">
+              <div class="compare-box">
+                <span class="compare-label">Free queue</span>
+                <span class="compare-value">30 to 50 min</span>
+              </div>
+              <div class="compare-box compare-box-slot">
+                <span class="compare-label">Planned slot</span>
+                <span class="compare-value">8:45 AM, Day 1</span>
+              </div>
+            </div>
+            <p class="record-rules">Free entry, directly off NH44, flat courtyard.</p>
+          </div>
+
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Meenakshi Amman Temple, Madurai</h3>
+              <span class="record-badge">45 to 60 min</span>
+            </div>
+            <div class="darshan-compare">
+              <div class="compare-box">
+                <span class="compare-label">Free queue</span>
+                <span class="compare-value">1.5 to 3 hr (up to 5 hr)</span>
+              </div>
+              <div class="compare-box compare-box-slot">
+                <span class="compare-label">Planned slot</span>
+                <span class="compare-value">5:15 AM, ₹100 special</span>
+              </div>
+            </div>
+            <p class="record-rules">Counter or TN HR&amp;CE portal. Phones banned, wheelchairs at gate.</p>
+            <a class="record-portal-link" href="https://hrce.tn.gov.in/hrcehome/index.php" target="_blank" rel="noopener noreferrer">Open TN HR&amp;CE Portal</a>
+          </div>
+
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Vivekananda Rock Ferry and 77 m Glass Bridge</h3>
+              <span class="record-badge">90 to 120 min</span>
+            </div>
+            <div class="darshan-compare">
+              <div class="compare-box">
+                <span class="compare-label">Midday free queue</span>
+                <span class="compare-value">2 to 4 hr</span>
+              </div>
+              <div class="compare-box compare-box-slot">
+                <span class="compare-label">Planned slot</span>
+                <span class="compare-value">8:00 AM boat, around ₹300</span>
+              </div>
+            </div>
+            <p class="record-rules">Pre-booked Special Entry round trip including Glass Bridge. Original photo ID required.</p>
+            <a class="record-portal-link" href="https://kanniyakumari.nic.in" target="_blank" rel="noopener noreferrer">Open Kanyakumari Ferry Portal</a>
+          </div>
+
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Sree Padmanabhaswamy, Trivandrum</h3>
+              <span class="record-badge">60 to 90 min</span>
+            </div>
+            <div class="darshan-compare">
+              <div class="compare-box">
+                <span class="compare-label">Free queue</span>
+                <span class="compare-value">3 to 5 hr</span>
+              </div>
+              <div class="compare-box compare-box-slot">
+                <span class="compare-label">Planned slot</span>
+                <span class="compare-value">5:00 PM (arrive 4:00 PM)</span>
+              </div>
+            </div>
+            <p class="record-rules">Book ₹150+ special ticket online. Strict mundu or saree dress code, zero electronics.</p>
+            <a class="record-portal-link" href="https://booking.sreepadmanabhaswamytemple.org/" target="_blank" rel="noopener noreferrer">Open Padmanabhaswamy Portal</a>
+          </div>
+
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Sri Bhu Varaha Swamy, Kallahalli</h3>
+              <span class="record-badge">30 to 45 min</span>
+            </div>
+            <div class="darshan-compare">
+              <div class="compare-box">
+                <span class="compare-label">Free queue</span>
+                <span class="compare-value">30 to 45 min</span>
+              </div>
+              <div class="compare-box compare-box-slot">
+                <span class="compare-label">Planned slot</span>
+                <span class="compare-value">11:30 AM, Day 5</span>
+              </div>
+            </div>
+            <p class="record-rules">Free entry, closes 1:30 PM, calm riverside access.</p>
+          </div>
+        </div>
+
+        <h3 class="variables-heading">Variables that affect winter peak darshan times</h3>
+        <p class="variables-intro">
+          Beyond crowd volume, eight operational factors routinely add 30 minutes to 2 hours during winter peak season if unplanned. Each slot in this guide counters these specific delays.
+        </p>
+
+        <ul class="variables-grid">
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Sabarimala pilgrim bus convoys</span>
+              <span class="variable-impact variable-impact-high">+1 to 2 hr</span>
+            </div>
+            <p class="variable-desc">Ayyappa pilgrim buses arrive in waves throughout late December. Entering right at gate opening (5:15 AM Madurai, 7:15 AM jetty, 4:00 PM Trivandrum) puts travelers ahead of bus groups.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Sea swell ferry suspensions</span>
+              <span class="variable-impact variable-impact-high">Unpredictable halt</span>
+            </div>
+            <p class="variable-desc">Poompuhar Shipping Corporation pauses Kanyakumari boats without advance notice during high winds or swell. Check operational status online at 7:00 AM before leaving the hotel.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Online special quota sellouts</span>
+              <span class="variable-impact variable-impact-high">+60 to 90 min</span>
+            </div>
+            <p class="variable-desc">Online Christmas slots sell out days ahead. If an online quota shows zero, arrive at the physical ticket counter 45 minutes before the morning or evening window opens.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Margazhi festival and VIP holds</span>
+              <span class="variable-impact variable-impact-high">+20 to 60 min</span>
+            </div>
+            <p class="variable-desc">Full-moon Pournami, Arudra Darshanam, and Dhanurmasa processions halt inner corridors temporarily during December. Check the lunar calendar for your departure week and use dawn entry.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Locker and security lines</span>
+              <span class="variable-impact variable-impact-med">+25 to 45 min</span>
+            </div>
+            <p class="variable-desc">Phones, smartwatches, cameras, power banks, and leather belts are banned inside Meenakshi and Padmanabhaswamy. Lock extra devices in your car glovebox and check only one phone at the cloakroom.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Dress code rejections at gate</span>
+              <span class="variable-impact variable-impact-med">+30 to 45 min</span>
+            </div>
+            <p class="variable-desc">Padmanabhaswamy refuses trousers, shirts, leggings, and western tops. Changing beforehand at the hotel or day-use room prevents scrambling at outside rental stalls.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Scheduled pooja curtain pauses</span>
+              <span class="variable-impact variable-impact-med">+20 to 45 min</span>
+            </div>
+            <p class="variable-desc">Sanctums pause darshan during rituals even within open hours (Meenakshi Kalasandhi 10:30 AM, Maalai 4:30 PM, and Padmanabhaswamy Sreeveli breaks). Our slots enter immediately after reopening.</p>
+          </li>
+          <li class="variable-item">
+            <div class="variable-top">
+              <span class="variable-name">Granite heat and senior walking pace</span>
+              <span class="variable-impact variable-impact-med">+15 to 30 min</span>
+            </div>
+            <p class="variable-desc">Barefoot stone courtyards heat up sharply after 9:30 AM and slow down older travelers. Early morning slots, thin cotton socks where allowed, and gate wheelchairs protect pace and comfort.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dining" class="section-block">
+      <div class="container">
+        <h2 class="section-heading">Low-glycemic vegetarian dining and senior comfort</h2>
+        <p class="section-intro">
+          Every leg keeps a steady 3 to 4 hour meal rhythm at clean, established pure-vegetarian South Indian restaurants. Estimated food spend for four travelers across five days is <strong>₹11,200 to ₹13,500</strong>.
+        </p>
+
+        <div class="dining-spread">
+          <div>
+            <img
+              class="dining-photo"
+              src="images/low-gi-south-indian-thali.jpg"
+              width="1200"
+              height="900"
+              alt="South Indian low-glycemic vegetarian meal with steamed idlis, ragi dosa, vegetable sambar, beans poriyal, cucumber salad, buttermilk, and filter coffee"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="care-callout">
+              <h3>Cabin comfort kit for senior travelers</h3>
+              <ul class="care-groups">
+                <li>
+                  <span class="care-group-title">Cabin snacks</span>
+                  Keep roasted chana, almonds, roasted makhana, whole-wheat crackers, and quick-energy snacks inside the AC cabin for queue or traffic delays.
+                </li>
+                <li>
+                  <span class="care-group-title">Temperature-sensitive medication pouch</span>
+                  Store daily medications in an insulated cooling pouch inside the air-conditioned cabin, never inside the warm car trunk.
+                </li>
+                <li>
+                  <span class="care-group-title">Temple and palace foot care</span>
+                  Carry thick cotton socks for barefoot stone and wooden corridors where permitted, and ask gate staff for wheelchairs at Madurai.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <ul class="restaurant-list">
+              <li>
+                <span class="rest-city">NH44 Corridor</span>
+                <span class="rest-places">Adyar Ananda Bhavan (A2B) at Krishnagiri and Thoppur, Saravana Bhavan on Salem outskirts.</span>
+              </li>
+              <li>
+                <span class="rest-city">Madurai</span>
+                <span class="rest-places">Murugan Idli Shop (West Masi Street or Anna Nagar), Sri Sabareesh Restaurant (Town Hall or Bypass).</span>
+              </li>
+              <li>
+                <span class="rest-city">Kanyakumari</span>
+                <span class="rest-places">Saravana Bhavan (near Railway Station), Hotel Gowri Sankar.</span>
+              </li>
+              <li>
+                <span class="rest-city">Trivandrum</span>
+                <span class="rest-places">Ariya Nivaas (near Thampanoor), Mother's Veg Plaza (Statue or Vanchiyoor).</span>
+              </li>
+              <li>
+                <span class="rest-city">Varkala</span>
+                <span class="rest-places">Ariya Bhavan (Varkala town) or your resort dining room for plain traditional meals.</span>
+              </li>
+              <li>
+                <span class="rest-city">Coimbatore</span>
+                <span class="rest-places">Sree Annapoorna Sree Gowri Shankar (Nava India or RS Puram).</span>
+              </li>
+              <li>
+                <span class="rest-city">Mandya return</span>
+                <span class="rest-places">Clean vegetarian highway restaurants near Srirangapatna or Mandya before NH275.</span>
+              </li>
+            </ul>
+
+            <div class="dining-rules">
+              <div class="dining-rule-box">
+                <h4>Reliable low-glycemic orders</h4>
+                <p>Steamed idli with extra vegetable sambar, ragi dosa, pesarattu, puttu with kadala curry, chapati with dal and vegetable poriyal, half-rice South Indian meals with extra kootu, curd, buttermilk, and unsweetened filter coffee.</p>
+              </div>
+              <div class="dining-rule-box is-avoid">
+                <h4>Items to skip on the road</h4>
+                <p>White-rice pongal, deep-fried vadas, maida parottas, sweet payasam in Kerala sadya, Madurai jigarthanda, and packaged fruit juices.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stays" class="section-block section-block-white">
+      <div class="container">
+        <h2 class="section-heading">Lodging shortlist and live budget planner</h2>
+        <p class="section-intro">
+          All options stay under a <strong>₹4,000 per night</strong> target for four adults (two budget AC rooms or one four-bed suite or service apartment) with standard card discounts on booking portals.
+        </p>
+
+        <ul class="filter-chips" aria-label="Recommended hotel search filters">
+          <li class="filter-chip-label">Required filters</li>
+          <li class="filter-chip">Elevator or ground floor</li>
+          <li class="filter-chip">Free breakfast</li>
+          <li class="filter-chip">Parking</li>
+        </ul>
+
+        <!-- Desktop Stays Table -->
+        <div class="table-wrap desktop-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Night and city</th>
+                <th>Hotel shortlist (4 adults)</th>
+                <th>Nightly rate</th>
+                <th>Practical note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Night 1 (Day 1) Madurai</strong></td>
+                <td>Coral Shelters Service Apartments, Heritage Residency, Hotel Sabareesh Plaza, Hotel Park Plaza</td>
+                <td class="tabular"><strong>₹2,800 to ₹3,800</strong></td>
+                <td>Stay within 2 to 3 km of Meenakshi Temple for the 5:15 AM departure</td>
+              </tr>
+              <tr>
+                <td><strong>Night 2 (Day 2) Kanyakumari</strong></td>
+                <td>Hotel Sea View (standard), Hotel Tri Sea, Hotel Gowri Sankar</td>
+                <td class="tabular"><strong>₹3,000 to ₹4,000</strong></td>
+                <td>Pick sunrise terrace access and close proximity to the 8:00 AM jetty</td>
+              </tr>
+              <tr>
+                <td><strong>Night 3 (Day 3) Varkala</strong></td>
+                <td>Rachana's Black Beach Resort, Rajapark Beach Resort, Akhil Beach Resort</td>
+                <td class="tabular"><strong>₹3,000 to ₹4,000</strong></td>
+                <td>Avoid cliff-edge stays that require climbing stairs with luggage</td>
+              </tr>
+              <tr>
+                <td><strong>Night 4 (Day 4) Coimbatore North</strong></td>
+                <td>Treebo or FabHotel near Saravanampatti or Kalapatti, Hotel Nahar Manchester Inn, Hotel Gowtham</td>
+                <td class="tabular"><strong>₹2,600 to ₹3,600</strong></td>
+                <td>North highway side avoids city traffic and starts straight onto NH948</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Mobile Scannable Stay Records (Pixel 9 <= 767px) -->
+        <div class="mobile-records" aria-label="Hotel shortlist cards">
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Night 1 (Day 1), Madurai</h3>
+              <span class="record-badge record-badge-teal">₹2,800 to ₹3,800</span>
+            </div>
+            <p class="stay-hotels">Coral Shelters Service Apartments, Heritage Residency, Hotel Sabareesh Plaza, Hotel Park Plaza.</p>
+            <p class="stay-note">Stay within 2 to 3 km of Meenakshi Temple for the 5:15 AM departure.</p>
+          </div>
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Night 2 (Day 2), Kanyakumari</h3>
+              <span class="record-badge record-badge-teal">₹3,000 to ₹4,000</span>
+            </div>
+            <p class="stay-hotels">Hotel Sea View (standard), Hotel Tri Sea, Hotel Gowri Sankar.</p>
+            <p class="stay-note">Pick sunrise terrace access and close proximity to the 8:00 AM jetty.</p>
+          </div>
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Night 3 (Day 3), Varkala</h3>
+              <span class="record-badge record-badge-teal">₹3,000 to ₹4,000</span>
+            </div>
+            <p class="stay-hotels">Rachana's Black Beach Resort, Rajapark Beach Resort, Akhil Beach Resort.</p>
+            <p class="stay-note">Avoid cliff-edge stays that require climbing stairs with luggage.</p>
+          </div>
+          <div class="darshan-record">
+            <div class="record-top">
+              <h3 class="record-title">Night 4 (Day 4), Coimbatore North</h3>
+              <span class="record-badge record-badge-teal">₹2,600 to ₹3,600</span>
+            </div>
+            <p class="stay-hotels">Treebo or FabHotel near Saravanampatti or Kalapatti, Hotel Nahar Manchester Inn, Hotel Gowtham.</p>
+            <p class="stay-note">North highway side avoids city traffic and starts straight onto NH948.</p>
+          </div>
+        </div>
+
+        <div class="budget-grid">
+          <div class="expense-ledger" aria-label="Estimated trip expense breakdown">
+            <div class="expense-ledger-head">
+              <span>Expense category</span>
+              <span>Estimated cost</span>
+            </div>
+            <ul class="expense-rows">
+              <li class="expense-row">
+                <span class="expense-name">Lodging (4 nights and optional day-use)</span>
+                <span class="expense-amount" id="row-lodging">₹14,900</span>
+                <span class="expense-basis" id="row-lodging-basis">4 nights plus ₹900 Trivandrum day-use room</span>
+              </li>
+              <li class="expense-row">
+                <span class="expense-name">Food, water, and cabin snacks</span>
+                <span class="expense-amount" id="row-food">₹12,500</span>
+                <span class="expense-basis">4 adults across 5 days</span>
+              </li>
+              <li class="expense-row">
+                <span class="expense-name">Fuel (1,785 km round trip)</span>
+                <span class="expense-amount" id="row-fuel">₹11,900</span>
+                <span class="expense-basis" id="row-fuel-basis">Petrol at 15 km/L (around ₹100/L)</span>
+              </li>
+              <li class="expense-row">
+                <span class="expense-name">FASTag highway tolls</span>
+                <span class="expense-amount">₹3,000</span>
+                <span class="expense-basis">Typical car FASTag across clockwise loop</span>
+              </li>
+              <li class="expense-row">
+                <span class="expense-name">Darshan, ferry, shikara, and sights</span>
+                <span class="expense-amount">₹5,600</span>
+                <span class="expense-basis">Meenakshi ₹400, Glass Bridge ferry ₹1,200, Padmanabhaswamy ₹800, Alappuzha shikara ₹2,500, palaces and museums ₹700</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="calc-panel" aria-label="Interactive budget calculator">
+            <h3>Adjust your trip budget</h3>
+
+            <div class="calc-control">
+              <div class="calc-label-row">
+                <label for="hotel-slider">Average hotel per night (4 adults)</label>
+                <strong id="hotel-slider-val">₹3,500</strong>
+              </div>
+              <div class="slider-stepper-row">
+                <button type="button" class="stepper-btn" data-step-target="hotel-slider" data-step-delta="-100" aria-label="Decrease average hotel rate by ₹100">-</button>
+                <input id="hotel-slider" class="calc-range" type="range" min="2500" max="4000" step="100" value="3500">
+                <button type="button" class="stepper-btn" data-step-target="hotel-slider" data-step-delta="100" aria-label="Increase average hotel rate by ₹100">+</button>
+              </div>
+            </div>
+
+            <div class="calc-control">
+              <div class="calc-label-row">
+                <label for="food-slider">Daily food and snacks (4 adults)</label>
+                <strong id="food-slider-val">₹2,500</strong>
+              </div>
+              <div class="slider-stepper-row">
+                <button type="button" class="stepper-btn" data-step-target="food-slider" data-step-delta="-100" aria-label="Decrease daily food budget by ₹100">-</button>
+                <input id="food-slider" class="calc-range" type="range" min="2000" max="3200" step="100" value="2500">
+                <button type="button" class="stepper-btn" data-step-target="food-slider" data-step-delta="100" aria-label="Increase daily food budget by ₹100">+</button>
+              </div>
+            </div>
+
+            <div class="calc-control">
+              <span class="calc-group-label" id="fuel-group-label">Car fuel type (1,785 km)</span>
+              <div class="fuel-toggle" role="group" aria-labelledby="fuel-group-label">
+                <button type="button" class="fuel-btn is-active" data-fuel="petrol" aria-pressed="true">Petrol (around ₹11,900)</button>
+                <button type="button" class="fuel-btn" data-fuel="diesel" aria-pressed="false">Diesel (around ₹10,050)</button>
+              </div>
+            </div>
+
+            <label class="dayuse-toggle">
+              <input type="checkbox" id="dayuse-check" checked>
+              <span>Include 3-hour Trivandrum day-use room (₹900)</span>
+            </label>
+
+            <div class="budget-split-wrap" aria-hidden="true">
+              <div class="budget-split-bar">
+                <span class="split-seg split-lodging" id="seg-lodging"></span>
+                <span class="split-seg split-food" id="seg-food"></span>
+                <span class="split-seg split-fuel" id="seg-fuel"></span>
+                <span class="split-seg split-fixed" id="seg-fixed"></span>
+              </div>
+              <div class="split-legend">
+                <span class="split-legend-item"><span class="split-swatch split-lodging"></span>Lodging</span>
+                <span class="split-legend-item"><span class="split-swatch split-food"></span>Food</span>
+                <span class="split-legend-item"><span class="split-swatch split-fuel"></span>Fuel</span>
+                <span class="split-legend-item"><span class="split-swatch split-fixed"></span>Tolls and darshan</span>
+              </div>
+            </div>
+
+            <div class="calc-totals">
+              <div>
+                <span class="calc-total-num" id="calc-grand-total" aria-live="polite">₹47,900</span>
+                <span class="calc-total-label">Total for 4 travelers</span>
+              </div>
+              <div>
+                <span class="calc-total-num" id="calc-per-person" aria-live="polite">₹11,975</span>
+                <span class="calc-total-label">Estimated per person</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist" class="section-block">
+      <div class="container">
+        <div class="checklist-header">
+          <div>
+            <h2 class="section-heading">Pre-trip packing checklist</h2>
+            <p class="section-intro section-intro-tight">Saved strictly in this browser's local storage for offline reference on the highway.</p>
+          </div>
+          <div class="checklist-meta-actions">
+            <span class="checklist-status" id="checklist-status" aria-live="polite">0 of 11 completed</span>
+            <button type="button" class="reset-checklist-btn" id="reset-checklist-btn" hidden>Reset checks</button>
+          </div>
+        </div>
+
+        <div class="checklist-progress-track" aria-hidden="true">
+          <div class="checklist-progress-fill" id="checklist-progress-fill"></div>
+        </div>
+
+        <ul class="checklist-grid" id="checklist-items">
+          <li><label class="check-item"><input type="checkbox" data-id="padma"><span>Book Sree Padmanabhaswamy Day 3 (5:00 PM) special darshan slot (4 adults)</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="ferry"><span>Book Vivekananda Rock and 77 m Glass Bridge Day 3 (8:00 AM) Special Entry ferry</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="shikara"><span>Pre-book 2-hour Alappuzha Cushioned Shikara from Punnamada Jetty for Day 4 (10:45 AM)</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="hotels"><span>Confirm all 4 hotels (elevator or ground floor, parking, free breakfast)</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="dress"><span>Pack mundu or dhoti and saree or set-mundu for Padmanabhaswamy Temple</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="ids"><span>Pack original government photo IDs for all four travelers (required for ferry and temple)</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="meds"><span>Pack daily medications, temperature-sensitive cooling pouch, and quick-energy cabin snacks</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="snacks"><span>Stock cabin snacks (roasted chana, almonds, makhana, whole-wheat crackers, water)</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="socks"><span>Pack thick cotton socks (for Padmanabhapuram Palace and temples), mosquito repellent (Mahal show), and light shawls</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="fastag"><span>Recharge FASTag with at least ₹4,000 balance and check spare tire and wipers</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-id="offline"><span>Download offline Google Maps for Tamil Nadu, Kerala, and Southern Karnataka plus ticket PDFs</span></label></li>
+        </ul>
+
+        <div class="checklist-utility-row">
+          <p class="checklist-utility-note">Print a glovebox copy for the highway. The print layout expands all 5 days automatically.</p>
+          <button type="button" class="print-btn print-btn-light" onclick="window.print()">Print glovebox copy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer-inner">
+      <span>South India Coastal Roadbook, 5-day winter loop from Bengaluru</span>
+      <span>No analytics, cookies, or third-party font tracking. Saved state stays strictly on your device.</span>
+    </div>
+  </footer>
+
+  <!-- Thumb-zone Bottom Navigation for Google Pixel 9 and Mobile -->
+  <nav class="mobile-dock" aria-label="Quick mobile navigation">
+    <a href="#route" data-nav="route" class="is-current" aria-current="location">
+      <span class="dock-icon-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>
+      <span>Route</span>
+    </a>
+    <a href="#itinerary" data-nav="itinerary">
+      <span class="dock-icon-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      <span>Days</span>
+    </a>
+    <a href="#darshan" data-nav="darshan">
+      <span class="dock-icon-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg></span>
+      <span>Darshan</span>
+    </a>
+    <a href="#dining" data-nav="dining">
+      <span class="dock-icon-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+      <span>Dining</span>
+    </a>
+    <a href="#stays" data-nav="stays">
+      <span class="dock-icon-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+      <span>Budget</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      function scrollBehavior() {
+        return reducedMotionQuery.matches ? "auto" : "smooth";
+      }
+
+      function vibrateTap(pattern) {
+        if (reducedMotionQuery.matches) return;
+        try {
+          if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
+            navigator.vibrate(pattern || 12);
+          }
+        } catch (e) {}
+      }
+
+      // Day filter, SVG map sync, and chapter progression
+      const tabs = document.querySelectorAll(".day-tab");
+      const dayControls = document.getElementById("day-controls");
+      const dayControlsRail = document.getElementById("day-controls-rail");
+      const chapters = document.querySelectorAll(".day-chapter");
+      const chapterNavs = document.querySelectorAll(".day-chapter-nav");
+      const legGroups = document.querySelectorAll(".map-leg-group");
+      const nodes = document.querySelectorAll(".map-node");
+      const mapStatus = document.getElementById("map-leg-status");
+      const mapResetBtn = document.getElementById("map-reset-btn");
+      const itinerarySection = document.getElementById("itinerary");
+
+      const statusLabels = {
+        all: "All 5 days",
+        "1": "Day 1, Bengaluru to Madurai (440 km)",
+        "2": "Day 2, Madurai and Keeladi to Kanyakumari (265 km)",
+        "3": "Day 3, Kanyakumari, Padmanabhapuram, and Trivandrum (155 km)",
+        "4": "Day 4, Kappil and Alappuzha Shikara to Coimbatore North (385 km)",
+        "5": "Day 5, Coimbatore North, Kallahalli, and Channapatna to Bengaluru (415 km)"
+      };
+
+      function updateRailFade() {
+        if (!dayControls || !dayControlsRail) return;
+        const atEnd = dayControls.scrollLeft + dayControls.clientWidth >= dayControls.scrollWidth - 8;
+        dayControlsRail.classList.toggle("is-end", atEnd);
+      }
+
+      if (dayControls) {
+        dayControls.addEventListener("scroll", updateRailFade, { passive: true });
+        window.addEventListener("resize", updateRailFade, { passive: true });
+        updateRailFade();
+      }
+
+      function applyDayFilter(day, options) {
+        const opts = options || {};
+        tabs.forEach((btn) => {
+          const active = btn.dataset.filter === day;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+          if (active && opts.centerTab) {
+            btn.scrollIntoView({ behavior: scrollBehavior(), inline: "center", block: "nearest" });
+          }
+        });
+
+        chapters.forEach((chapter) => {
+          const show = day === "all" || chapter.dataset.day === day;
+          chapter.classList.toggle("is-hidden", !show);
+        });
+
+        chapterNavs.forEach((nav) => {
+          const showNav = day !== "all" && nav.dataset.chapterNav === day;
+          nav.classList.toggle("is-visible", showNav);
+        });
+
+        legGroups.forEach((group) => {
+          const active = day === "all" || group.dataset.day === day;
+          group.classList.toggle("is-active", active);
+        });
+
+        nodes.forEach((node) => {
+          const daysList = (node.dataset.days || "").split(",");
+          const active = day === "all" || daysList.includes(day);
+          node.classList.toggle("is-active", active);
+        });
+
+        mapStatus.textContent = statusLabels[day] || statusLabels.all;
+        mapResetBtn.hidden = day === "all";
+
+        if (opts.scrollToItinerary && itinerarySection) {
+          itinerarySection.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+        }
+      }
+
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          vibrateTap(12);
+          const rect = itinerarySection ? itinerarySection.getBoundingClientRect() : null;
+          const scrolledDeep = rect && rect.top < -80;
+          applyDayFilter(btn.dataset.filter, {
+            centerTab: true,
+            scrollToItinerary: Boolean(scrolledDeep)
+          });
+        });
+      });
+
+      document.querySelectorAll(".chapter-nav-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          vibrateTap(12);
+          applyDayFilter(btn.dataset.jump, { centerTab: true, scrollToItinerary: true });
+        });
+      });
+
+      legGroups.forEach((group) => {
+        const activateLeg = () => {
+          vibrateTap(12);
+          applyDayFilter(group.dataset.day, { centerTab: true, scrollToItinerary: true });
+        };
+        group.addEventListener("click", activateLeg);
+        group.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            activateLeg();
+          }
+        });
+      });
+
+      if (mapResetBtn) {
+        mapResetBtn.addEventListener("click", () => {
+          applyDayFilter("all", { centerTab: true, scrollToItinerary: false });
+        });
+      }
+
+      // Live budget calculator with steppers and split bar
+      const hotelSlider = document.getElementById("hotel-slider");
+      const hotelVal = document.getElementById("hotel-slider-val");
+      const foodSlider = document.getElementById("food-slider");
+      const foodVal = document.getElementById("food-slider-val");
+      const dayuseCheck = document.getElementById("dayuse-check");
+      const fuelButtons = document.querySelectorAll(".fuel-btn");
+      const stepperButtons = document.querySelectorAll(".stepper-btn");
+
+      const rowLodging = document.getElementById("row-lodging");
+      const rowLodgingBasis = document.getElementById("row-lodging-basis");
+      const rowFood = document.getElementById("row-food");
+      const rowFuel = document.getElementById("row-fuel");
+      const rowFuelBasis = document.getElementById("row-fuel-basis");
+      const calcGrand = document.getElementById("calc-grand-total");
+      const calcPerPerson = document.getElementById("calc-per-person");
+
+      const segLodging = document.getElementById("seg-lodging");
+      const segFood = document.getElementById("seg-food");
+      const segFuel = document.getElementById("seg-fuel");
+      const segFixed = document.getElementById("seg-fixed");
+
+      let fuelMode = "petrol";
+      const fixedTolls = 3000;
+      const fixedDarshan = 5600;
+
+      function formatINR(num) {
+        return "₹" + Math.round(num).toLocaleString("en-IN");
+      }
+
+      function updateBudget() {
+        const nightly = Number(hotelSlider.value);
+        const dailyFood = Number(foodSlider.value);
+        const dayuse = dayuseCheck.checked ? 900 : 0;
+        const lodgingTotal = nightly * 4 + dayuse;
+        const foodTotal = dailyFood * 5;
+        const fuelTotal = fuelMode === "petrol" ? 11900 : 10050;
+        const fixedTotal = fixedTolls + fixedDarshan;
+        const grand = lodgingTotal + foodTotal + fuelTotal + fixedTotal;
+
+        hotelVal.textContent = formatINR(nightly);
+        foodVal.textContent = formatINR(dailyFood);
+        rowLodging.textContent = formatINR(lodgingTotal);
+        rowLodgingBasis.textContent = dayuse > 0
+          ? "4 nights plus ₹900 Trivandrum day-use room"
+          : "4 nights at selected nightly rate";
+        rowFood.textContent = formatINR(foodTotal);
+        rowFuel.textContent = formatINR(fuelTotal);
+        rowFuelBasis.textContent = fuelMode === "petrol"
+          ? "Petrol at 15 km/L (around ₹100/L)"
+          : "Diesel at 16 km/L (around ₹90/L)";
+        calcGrand.textContent = formatINR(grand);
+        calcPerPerson.textContent = formatINR(grand / 4);
+
+        if (segLodging && segFood && segFuel && segFixed) {
+          segLodging.style.flexGrow = String(lodgingTotal);
+          segFood.style.flexGrow = String(foodTotal);
+          segFuel.style.flexGrow = String(fuelTotal);
+          segFixed.style.flexGrow = String(fixedTotal);
+        }
+      }
+
+      hotelSlider.addEventListener("input", updateBudget);
+      foodSlider.addEventListener("input", updateBudget);
+      dayuseCheck.addEventListener("change", updateBudget);
+
+      stepperButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          vibrateTap(12);
+          const target = document.getElementById(btn.dataset.stepTarget);
+          if (!target) return;
+          const delta = Number(btn.dataset.stepDelta || 0);
+          const min = Number(target.min);
+          const max = Number(target.max);
+          const next = Math.min(max, Math.max(min, Number(target.value) + delta));
+          target.value = String(next);
+          updateBudget();
+        });
+      });
+
+      fuelButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          vibrateTap(12);
+          fuelMode = btn.dataset.fuel;
+          fuelButtons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+          updateBudget();
+        });
+      });
+      updateBudget();
+
+      // Persistent packing checklist with progress bar and mobile header counter
+      const storageKey = "south-india-roadbook-checklist";
+      const boxes = document.querySelectorAll('#checklist-items input[type="checkbox"]');
+      const checklistStatus = document.getElementById("checklist-status");
+      const checklistFill = document.getElementById("checklist-progress-fill");
+      const resetChecklistBtn = document.getElementById("reset-checklist-btn");
+      const mobileChecklistPill = document.getElementById("mobile-checklist-pill");
+
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+      } catch (e) {
+        saved = {};
+      }
+
+      function persistChecklist() {
+        try {
+          localStorage.setItem(storageKey, JSON.stringify(saved));
+        } catch (e) {}
+      }
+
+      function syncChecklist() {
+        let done = 0;
+        boxes.forEach((box) => {
+          if (box.checked) done += 1;
+          box.closest(".check-item").classList.toggle("is-done", box.checked);
+        });
+        const total = boxes.length;
+        checklistStatus.textContent = done + " of " + total + " completed";
+        if (checklistFill) {
+          checklistFill.style.width = Math.round((done / total) * 100) + "%";
+        }
+        if (mobileChecklistPill) {
+          mobileChecklistPill.textContent = "Checklist " + done + "/" + total;
+        }
+        if (resetChecklistBtn) {
+          resetChecklistBtn.hidden = done === 0;
+        }
+      }
+
+      boxes.forEach((box) => {
+        if (saved[box.dataset.id]) box.checked = true;
+        box.addEventListener("change", () => {
+          vibrateTap(14);
+          saved[box.dataset.id] = box.checked;
+          persistChecklist();
+          syncChecklist();
+        });
+      });
+
+      if (resetChecklistBtn) {
+        resetChecklistBtn.addEventListener("click", () => {
+          saved = {};
+          boxes.forEach((box) => {
+            box.checked = false;
+          });
+          persistChecklist();
+          syncChecklist();
+        });
+      }
+      syncChecklist();
+
+      // Reliable scroll-position spy for Pixel 9 bottom dock and desktop nav
+      const dockLinks = document.querySelectorAll(".mobile-dock a");
+      const desktopNavLinks = document.querySelectorAll("[data-desktop-nav]");
+      const sectionIds = ["route", "itinerary", "darshan", "dining", "stays", "checklist"];
+      const sections = sectionIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      let ticking = false;
+
+      function updateActiveNavigation() {
+        ticking = false;
+        const viewportH = window.innerHeight || 915;
+        const probeY = Math.min(viewportH * 0.34, 280);
+        let activeId = sections[0] ? sections[0].id : "route";
+
+        const nearBottom = window.scrollY + viewportH >= document.documentElement.scrollHeight - 40;
+        if (nearBottom && sections.length > 0) {
+          activeId = sections[sections.length - 1].id;
+        } else {
+          for (let i = 0; i < sections.length; i += 1) {
+            const rect = sections[i].getBoundingClientRect();
+            if (rect.top <= probeY) {
+              activeId = sections[i].id;
+            }
+          }
+        }
+
+        desktopNavLinks.forEach((link) => {
+          const isCurrent = link.dataset.desktopNav === activeId;
+          if (isCurrent) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+
+        // On mobile dock (5 tabs: route, itinerary, darshan, dining, stays),
+        // clear dock active indicator when scrolled into #checklist
+        dockLinks.forEach((link) => {
+          const isCurrent = link.dataset.nav === activeId;
+          link.classList.toggle("is-current", isCurrent);
+          if (isCurrent) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      }
+
+      function onScrollSpy() {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateActiveNavigation);
+        }
+      }
+
+      window.addEventListener("scroll", onScrollSpy, { passive: true });
+      window.addEventListener("resize", onScrollSpy, { passive: true });
+      updateActiveNavigation();
+
+      // 1. Live Trip Clock and Auto-Focus (optional user-entered start date stored locally)
+      const startDateKey = "south-india-roadbook-start-date";
+      const tripDayBadge = document.getElementById("trip-day-badge");
+      const tripLiveHeadline = document.getElementById("trip-live-headline");
+      const tripLiveDetail = document.getElementById("trip-live-detail");
+      const tripStartInput = document.getElementById("trip-start-input");
+      const clearStartBtn = document.getElementById("clear-start-btn");
+      const jumpTodayBtn = document.getElementById("jump-today-btn");
+      let activeTripDayKey = "1";
+
+      function readStoredStartDate() {
+        try {
+          const val = localStorage.getItem(startDateKey) || "";
+          return /^\d{4}-\d{2}-\d{2}$/.test(val) ? val : "";
+        } catch (e) {
+          return "";
+        }
+      }
+
+      function writeStoredStartDate(val) {
+        try {
+          if (val) {
+            localStorage.setItem(startDateKey, val);
+          } else {
+            localStorage.removeItem(startDateKey);
+          }
+        } catch (e) {}
+      }
+
+      function parseMinutesFromTimeText(text) {
+        const match = (text || "").match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+        if (!match) return null;
+        let hour = Number(match[1]);
+        const minute = Number(match[2]);
+        const meridiem = match[3].toUpperCase();
+        if (meridiem === "PM" && hour !== 12) hour += 12;
+        if (meridiem === "AM" && hour === 12) hour = 0;
+        return hour * 60 + minute;
+      }
+
+      function clearUpcomingHighlights() {
+        document.querySelectorAll(".timeline-item.is-up-next").forEach((el) => {
+          el.classList.remove("is-up-next");
+          const tag = el.querySelector(".up-next-tag");
+          if (tag) tag.remove();
+        });
+      }
+
+      function highlightUpcomingEvent(dayKey, nowMinutes) {
+        clearUpcomingHighlights();
+        const chapter = document.querySelector('.day-chapter[data-day="' + dayKey + '"]');
+        if (!chapter) return null;
+        const items = Array.from(chapter.querySelectorAll(".timeline-item"));
+        let chosen = null;
+
+        for (let i = 0; i < items.length; i += 1) {
+          const badgeEl = items[i].querySelector(".timeline-time");
+          const startMin = parseMinutesFromTimeText(badgeEl ? badgeEl.textContent : "");
+          if (startMin !== null && startMin >= nowMinutes - 30) {
+            chosen = items[i];
+            break;
+          }
+        }
+        if (!chosen && items.length > 0) {
+          chosen = items[items.length - 1];
+        }
+        if (chosen) {
+          chosen.classList.add("is-up-next");
+          const badgeEl = chosen.querySelector(".timeline-time");
+          if (badgeEl) {
+            const tag = document.createElement("span");
+            tag.className = "up-next-tag";
+            tag.textContent = "Up next";
+            badgeEl.insertAdjacentElement("afterend", tag);
+            return badgeEl.textContent.trim();
+          }
+        }
+        return null;
+      }
+
+      function syncLiveTripClock(isInitialLoad) {
+        const stored = readStoredStartDate();
+        if (tripStartInput && tripStartInput.value !== stored) {
+          tripStartInput.value = stored;
+        }
+        if (clearStartBtn) {
+          clearStartBtn.hidden = !stored;
+        }
+
+        if (!stored) {
+          clearUpcomingHighlights();
+          activeTripDayKey = "1";
+          if (tripDayBadge) tripDayBadge.textContent = "Local only";
+          if (tripLiveHeadline) tripLiveHeadline.textContent = "Optional start date";
+          if (tripLiveDetail) {
+            tripLiveDetail.textContent = "Pick a Day 1 date below (stored only on this device) to auto-focus today's leg and next slot.";
+          }
+          if (jumpTodayBtn) jumpTodayBtn.textContent = "Open Day 1";
+          return;
+        }
+
+        const parts = stored.split("-").map(Number);
+        const now = new Date();
+        const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const tripStart = new Date(parts[0], parts[1] - 1, parts[2]);
+        const diffDays = Math.round((todayMidnight.getTime() - tripStart.getTime()) / 86400000);
+
+        if (diffDays >= 0 && diffDays <= 4) {
+          const dayNum = String(diffDays + 1);
+          activeTripDayKey = dayNum;
+          const nowMin = now.getHours() * 60 + now.getMinutes();
+          const nextSlot = highlightUpcomingEvent(dayNum, nowMin);
+          if (tripDayBadge) tripDayBadge.textContent = "Day " + dayNum + " of 5";
+          if (tripLiveHeadline) tripLiveHeadline.textContent = statusLabels[dayNum] || "Day " + dayNum;
+          if (tripLiveDetail) {
+            tripLiveDetail.textContent = nextSlot
+              ? "Next scheduled window on this leg is " + nextSlot + "."
+              : "Active trip day highlighted below.";
+          }
+          if (jumpTodayBtn) jumpTodayBtn.textContent = "Jump to Day " + dayNum;
+          if (isInitialLoad) {
+            applyDayFilter(dayNum, { centerTab: true, scrollToItinerary: false });
+          }
+        } else if (diffDays < 0) {
+          clearUpcomingHighlights();
+          const daysLeft = Math.abs(diffDays);
+          activeTripDayKey = "1";
+          if (tripDayBadge) tripDayBadge.textContent = daysLeft + (daysLeft === 1 ? " day left" : " days left");
+          if (tripLiveHeadline) tripLiveHeadline.textContent = "Starts " + stored;
+          if (tripLiveDetail) {
+            tripLiveDetail.textContent = "Auto-focuses the active day and next temple slot once your saved start date arrives.";
+          }
+          if (jumpTodayBtn) jumpTodayBtn.textContent = "Open Day 1";
+        } else {
+          clearUpcomingHighlights();
+          activeTripDayKey = "all";
+          if (tripDayBadge) tripDayBadge.textContent = "Completed";
+          if (tripLiveHeadline) tripLiveHeadline.textContent = "5-day loop finished";
+          if (tripLiveDetail) {
+            tripLiveDetail.textContent = "All five trip days remain available below for reference.";
+          }
+          if (jumpTodayBtn) jumpTodayBtn.textContent = "View all 5 days";
+        }
+      }
+
+      if (tripStartInput) {
+        tripStartInput.addEventListener("change", () => {
+          vibrateTap(12);
+          writeStoredStartDate(tripStartInput.value);
+          syncLiveTripClock(true);
+        });
+      }
+
+      if (clearStartBtn) {
+        clearStartBtn.addEventListener("click", () => {
+          vibrateTap(12);
+          writeStoredStartDate("");
+          syncLiveTripClock(false);
+        });
+      }
+
+      if (jumpTodayBtn) {
+        jumpTodayBtn.addEventListener("click", () => {
+          vibrateTap(12);
+          applyDayFilter(activeTripDayKey, { centerTab: true, scrollToItinerary: true });
+        });
+      }
+      syncLiveTripClock(true);
+      window.setInterval(() => syncLiveTripClock(false), 60000);
+
+      // 2. Persistent 3.5-Hour Meal and Snack Timer
+      const mealStorageKey = "south-india-roadbook-meal-timer";
+      const mealIntervalMs = 210 * 60 * 1000;
+      const mealCard = document.getElementById("meal-timer-card");
+      const mealBadge = document.getElementById("meal-timer-badge");
+      const mealReadout = document.getElementById("meal-timer-readout");
+      const mealDetail = document.getElementById("meal-timer-detail");
+      const logMealBtn = document.getElementById("log-meal-btn");
+      const clearMealBtn = document.getElementById("clear-meal-btn");
+
+      let mealDueNotified = false;
+
+      function readMealDeadline() {
+        try {
+          const raw = localStorage.getItem(mealStorageKey);
+          const parsed = Number(raw);
+          return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+        } catch (e) {
+          return 0;
+        }
+      }
+
+      function writeMealDeadline(ts) {
+        try {
+          if (ts > 0) {
+            localStorage.setItem(mealStorageKey, String(ts));
+          } else {
+            localStorage.removeItem(mealStorageKey);
+          }
+        } catch (e) {}
+      }
+
+      function formatClockTime(ts) {
+        const d = new Date(ts);
+        let h = d.getHours();
+        const m = String(d.getMinutes()).padStart(2, "0");
+        const suffix = h >= 12 ? "PM" : "AM";
+        h = h % 12 || 12;
+        return h + ":" + m + " " + suffix;
+      }
+
+      function syncMealTimer() {
+        const deadline = readMealDeadline();
+        if (!deadline) {
+          mealDueNotified = false;
+          if (mealCard) mealCard.classList.remove("is-due");
+          if (mealBadge) {
+            mealBadge.textContent = "3.5 hr rhythm";
+            mealBadge.className = "companion-badge";
+          }
+          if (mealReadout) mealReadout.textContent = "Not started";
+          if (mealDetail) mealDetail.textContent = "Tap after each meal or cabin snack to track the next 3.5-hour window for steady energy.";
+          if (clearMealBtn) clearMealBtn.hidden = true;
+          return;
+        }
+
+        const remainingMs = deadline - Date.now();
+        if (clearMealBtn) clearMealBtn.hidden = false;
+
+        if (remainingMs <= 0) {
+          if (mealCard) mealCard.classList.add("is-due");
+          if (mealBadge) {
+            mealBadge.textContent = "Due now";
+            mealBadge.className = "companion-badge is-alert";
+          }
+          if (mealReadout) mealReadout.textContent = "Snack or meal due";
+          if (mealDetail) {
+            mealDetail.textContent = "3.5 hours passed since last logged meal (target was " + formatClockTime(deadline) + "). Offer almonds, chana, or meal.";
+          }
+          if (!mealDueNotified) {
+            mealDueNotified = true;
+            vibrateTap([120, 60, 120]);
+          }
+        } else {
+          const totalMin = Math.ceil(remainingMs / 60000);
+          const hrs = Math.floor(totalMin / 60);
+          const mins = String(totalMin % 60).padStart(2, "0");
+          if (mealCard) mealCard.classList.remove("is-due");
+          if (mealBadge) {
+            mealBadge.textContent = "Due " + formatClockTime(deadline);
+            mealBadge.className = "companion-badge";
+          }
+          if (mealReadout) mealReadout.textContent = hrs + "h " + mins + "m remaining";
+          if (mealDetail) {
+            mealDetail.textContent = "Timer stays accurate even if Chrome sleeps or closes on your Pixel 9.";
+          }
+        }
+      }
+
+      if (logMealBtn) {
+        logMealBtn.addEventListener("click", () => {
+          mealDueNotified = false;
+          writeMealDeadline(Date.now() + mealIntervalMs);
+          vibrateTap([12, 35, 18]);
+          syncMealTimer();
+        });
+      }
+
+      if (clearMealBtn) {
+        clearMealBtn.addEventListener("click", () => {
+          vibrateTap(12);
+          writeMealDeadline(0);
+          syncMealTimer();
+        });
+      }
+      syncMealTimer();
+      window.setInterval(syncMealTimer, 15000);
+
+      // 3. OLED Night Drive Mode, Offline Detection, and Low-Battery Power Saver
+      const themeStorageKey = "south-india-roadbook-theme";
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      const themeToggleBtn = document.getElementById("theme-toggle-btn");
+      const cabinModeReadout = document.getElementById("cabin-mode-readout");
+      const signalBadge = document.getElementById("signal-badge");
+      const deviceStatusNote = document.getElementById("device-status-note");
+
+      let userManualTheme = null;
+      try {
+        const storedTheme = localStorage.getItem(themeStorageKey);
+        if (storedTheme === "night" || storedTheme === "day") {
+          userManualTheme = storedTheme;
+        }
+      } catch (e) {}
+
+      function applyTheme(mode, persist) {
+        const isNight = mode === "night";
+        if (isNight) {
+          document.documentElement.setAttribute("data-theme", "night");
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+        }
+        if (themeMeta) {
+          themeMeta.setAttribute("content", isNight ? "#061016" : "#0A2230");
+        }
+        if (cabinModeReadout) {
+          cabinModeReadout.textContent = isNight ? "OLED Night drive" : "Daylight mode";
+        }
+        if (themeToggleBtn) {
+          themeToggleBtn.setAttribute("aria-pressed", isNight ? "true" : "false");
+          themeToggleBtn.textContent = isNight ? "Switch to Daylight" : "Switch to Night drive";
+        }
+        if (persist) {
+          userManualTheme = mode;
+          try {
+            localStorage.setItem(themeStorageKey, mode);
+          } catch (e) {}
+        }
+      }
+
+      if (userManualTheme) {
+        applyTheme(userManualTheme, false);
+      } else {
+        const hour = new Date().getHours();
+        const isDawnOrNight = hour < 6 || hour >= 20;
+        applyTheme(isDawnOrNight ? "night" : "day", false);
+      }
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener("click", () => {
+          vibrateTap(12);
+          const currentlyNight = document.documentElement.getAttribute("data-theme") === "night";
+          applyTheme(currentlyNight ? "day" : "night", true);
+        });
+      }
+
+      let batteryNote = "";
+
+      function syncNetworkAndBatteryNote() {
+        const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+        const slowSignal = conn && (conn.saveData || conn.effectiveType === "slow-2g" || conn.effectiveType === "2g");
+        const isOffline = navigator.onLine === false;
+
+        document.body.classList.toggle("is-offline", isOffline || Boolean(slowSignal));
+
+        if (signalBadge) {
+          if (isOffline) {
+            signalBadge.textContent = "Offline";
+            signalBadge.className = "companion-badge is-offline";
+          } else if (slowSignal) {
+            signalBadge.textContent = "Low signal";
+            signalBadge.className = "companion-badge is-offline";
+          } else {
+            signalBadge.textContent = "Online";
+            signalBadge.className = "companion-badge";
+          }
+        }
+
+        if (deviceStatusNote) {
+          if (isOffline) {
+            deviceStatusNote.textContent = "Offline mode active. Roadbook works fully, while Maps and booking links need signal." + (batteryNote ? " " + batteryNote : "");
+          } else if (slowSignal) {
+            deviceStatusNote.textContent = "Weak highway signal detected. Roadbook stays instant offline." + (batteryNote ? " " + batteryNote : "");
+          } else if (batteryNote) {
+            deviceStatusNote.textContent = batteryNote;
+          } else {
+            deviceStatusNote.textContent = "Switch to OLED Night drive for 5:15 AM starts or low cabin light.";
+          }
+        }
+      }
+
+      window.addEventListener("online", syncNetworkAndBatteryNote);
+      window.addEventListener("offline", syncNetworkAndBatteryNote);
+      if (navigator.connection && typeof navigator.connection.addEventListener === "function") {
+        navigator.connection.addEventListener("change", syncNetworkAndBatteryNote);
+      }
+
+      if (typeof navigator.getBattery === "function") {
+        navigator.getBattery().then((battery) => {
+          function checkBattery() {
+            const pct = Math.round(battery.level * 100);
+            if (battery.level <= 0.2 && !battery.charging) {
+              batteryNote = "Battery at " + pct + "%, OLED Night drive saves screen power.";
+              if (!userManualTheme) {
+                applyTheme("night", false);
+              }
+            } else {
+              batteryNote = "";
+            }
+            syncNetworkAndBatteryNote();
+          }
+          battery.addEventListener("levelchange", checkBattery);
+          battery.addEventListener("chargingchange", checkBattery);
+          checkBattery();
+        }).catch(() => {});
+      }
+      syncNetworkAndBatteryNote();
+    })();
+  </script>
+</body>
+</html>
