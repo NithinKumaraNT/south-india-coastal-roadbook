@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0A2230">
+  <meta name="theme-color" content="#0C2B1D">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>South India Coastal Roadbook, 5-Day Winter Loop</title>
@@ -27,26 +27,33 @@
       src: url("fonts/plus-jakarta-sans-latin.woff2") format("woff2");
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
     }
-    :root {
-      /* Cool granite, Kanyakumari dawn slate, temple brass, banana leaf, Varkala laterite */
-      --bg-ground: #F2F5F6;
+    :root,
+    html[data-theme="banana"] {
+      /* Banana Leaf (default daylight): plantain-ivory, deep banana-leaf green, temple brass, laterite terracotta, granite ink */
+      color-scheme: light;
+      --bg-ground: #F4F7F1;
       --bg-surface: #FFFFFF;
-      --bg-recessed: #E7EEF0;
-      --ink-primary: #0F1E26;
-      --ink-secondary: #384B57;
-      --brand-teal: #113548;
-      --brand-teal-deep: #0A2230;
-      --brand-teal-soft: #E5EFF4;
-      --accent-brass-ink: #7D4D03;
-      --accent-brass-line: #A66B0C;
-      --accent-brass-light: #F3D48B;
-      --accent-brass-soft: #FBF4E4;
-      --accent-leaf: #18513B;
-      --accent-leaf-soft: #EAF4EF;
+      --bg-recessed: #E7EFE2;
+      --ink-primary: #112019;
+      --ink-secondary: #354B40;
+      --brand-teal: #164A32;
+      --brand-teal-deep: #0C2B1D;
+      --brand-teal-soft: #E3EFE7;
+      --accent-brass-ink: #7F4E04;
+      --accent-brass-line: #A3670A;
+      --accent-brass-light: #F4CE74;
+      --accent-brass-soft: #FBF4E3;
+      --accent-leaf: #164A32;
+      --accent-leaf-soft: #E5F2EA;
       --accent-laterite: #8C2F1E;
       --accent-laterite-soft: #FCEFEA;
-      --rule: #D0DCE1;
-      --rule-strong: #A6BAC4;
+      --rule: #CCD9CE;
+      --rule-strong: #8FA896;
+      --nav-rgba: rgba(12, 43, 29, 0.96);
+      --controls-rgba: rgba(244, 247, 241, 0.96);
+      --hero-rgb: 12, 43, 29;
+      --booking-border: #DFC88E;
+      --compare-slot-border: #BCD9C7;
       --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --max-w: 1180px;
@@ -56,82 +63,305 @@
       --nav-h: 3.85rem;
     }
 
-    /* OLED Night Drive Theme for Dawn and Low-Light Cabin Driving */
+    /* Coconut Grove: coastal sunlit palm mist, Malabar backwater teal-green, tender coconut gold, lush palm green */
+    html[data-theme="coconut"] {
+      color-scheme: light;
+      --bg-ground: #EFF7F5;
+      --bg-surface: #FFFFFF;
+      --bg-recessed: #E0EFEA;
+      --ink-primary: #0C201C;
+      --ink-secondary: #324D47;
+      --brand-teal: #0F4239;
+      --brand-teal-deep: #082721;
+      --brand-teal-soft: #DFF0EC;
+      --accent-brass-ink: #805006;
+      --accent-brass-line: #A36A0F;
+      --accent-brass-light: #F5D27B;
+      --accent-brass-soft: #FBF5E5;
+      --accent-leaf: #1A5E3E;
+      --accent-leaf-soft: #E4F3EC;
+      --accent-laterite: #8C2F1E;
+      --accent-laterite-soft: #FCEFEA;
+      --rule: #C5DBD5;
+      --rule-strong: #87ABA1;
+      --nav-rgba: rgba(8, 39, 33, 0.96);
+      --controls-rgba: rgba(239, 247, 245, 0.96);
+      --hero-rgb: 8, 39, 33;
+      --booking-border: #DFC98E;
+      --compare-slot-border: #BBDAC8;
+    }
+
+    /* Temple Stone: warm limestone chuna, Madurai gopuram indigo, Kanchipuram ochre, vermilion */
+    html[data-theme="temple"] {
+      color-scheme: light;
+      --bg-ground: #FAF6EF;
+      --bg-surface: #FFFFFF;
+      --bg-recessed: #EFE7DA;
+      --ink-primary: #181B22;
+      --ink-secondary: #444954;
+      --brand-teal: #1A3352;
+      --brand-teal-deep: #102136;
+      --brand-teal-soft: #E6EDF5;
+      --accent-brass-ink: #854B04;
+      --accent-brass-line: #A9650B;
+      --accent-brass-light: #F5CF76;
+      --accent-brass-soft: #FCF3E1;
+      --accent-leaf: #1A543B;
+      --accent-leaf-soft: #E6F2EC;
+      --accent-laterite: #8B2B20;
+      --accent-laterite-soft: #FCEEEB;
+      --rule: #DDD3C3;
+      --rule-strong: #A69884;
+      --nav-rgba: rgba(16, 33, 54, 0.96);
+      --controls-rgba: rgba(250, 246, 239, 0.96);
+      --hero-rgb: 16, 33, 54;
+      --booking-border: #E0C794;
+      --compare-slot-border: #BFD7CB;
+    }
+
+    /* OLED Night Drive: Pixel 9 midnight dark-emerald, luminous banana-frond green, warm brass, crisp ink */
     html[data-theme="night"] {
       color-scheme: dark;
-      --bg-ground: #081218;
-      --bg-surface: #0F1D26;
-      --bg-recessed: #162834;
-      --ink-primary: #EDF3F7;
-      --ink-secondary: #B2C6D2;
-      --brand-teal: #8ECAE6;
-      --brand-teal-deep: #061016;
-      --brand-teal-soft: #152B39;
-      --accent-brass-ink: #F3D48B;
-      --accent-brass-line: #E0A83B;
-      --accent-brass-light: #F3D48B;
-      --accent-brass-soft: #221B0D;
-      --accent-leaf: #7FD3AE;
-      --accent-leaf-soft: #102A21;
-      --accent-laterite: #F49E8E;
-      --accent-laterite-soft: #2B1512;
-      --rule: #213744;
-      --rule-strong: #39586B;
+      --bg-ground: #07120E;
+      --bg-surface: #0E1F19;
+      --bg-recessed: #162E25;
+      --ink-primary: #EDF5F0;
+      --ink-secondary: #B5C9BE;
+      --brand-teal: #7ED8A8;
+      --brand-teal-deep: #050D0A;
+      --brand-teal-soft: #132B22;
+      --accent-brass-ink: #F4CE74;
+      --accent-brass-line: #E2B249;
+      --accent-brass-light: #F4CE74;
+      --accent-brass-soft: #241D0E;
+      --accent-leaf: #7ED8A8;
+      --accent-leaf-soft: #10291F;
+      --accent-laterite: #F6A495;
+      --accent-laterite-soft: #2C1512;
+      --rule: #1F3B30;
+      --rule-strong: #3A6151;
+      --nav-rgba: rgba(5, 13, 10, 0.96);
+      --controls-rgba: rgba(7, 18, 14, 0.96);
+      --hero-rgb: 5, 13, 10;
+      --booking-border: #423415;
+      --compare-slot-border: #254D3D;
     }
 
     html[data-theme="night"] .action-link,
     html[data-theme="night"] .day-tab.is-active,
     html[data-theme="night"] .chapter-nav-btn-primary,
-    html[data-theme="night"] .companion-btn-primary {
-      background-color: #8ECAE6;
-      border-color: #8ECAE6;
-      color: #06131B;
+    html[data-theme="night"] .companion-btn-primary,
+    html[data-theme="night"] .theme-swatch-btn.is-active {
+      background-color: #7ED8A8;
+      border-color: #7ED8A8;
+      color: #07120E;
     }
 
     html[data-theme="night"] .action-link:hover,
     html[data-theme="night"] .chapter-nav-btn-primary:hover,
     html[data-theme="night"] .companion-btn-primary:hover {
-      background-color: #F3D48B;
-      border-color: #F3D48B;
-      color: #06131B;
+      background-color: #F4CE74;
+      border-color: #F4CE74;
+      color: #07120E;
     }
 
     html[data-theme="night"] .action-link-secondary,
     html[data-theme="night"] .print-btn-light {
-      background-color: #0F1D26;
-      color: #8ECAE6;
-      border-color: #39586B;
+      background-color: #0E1F19;
+      color: #7ED8A8;
+      border-color: #3A6151;
     }
 
     html[data-theme="night"] .action-link-secondary:hover,
     html[data-theme="night"] .print-btn-light:hover,
     html[data-theme="night"] .maps-pill:hover,
     html[data-theme="night"] .record-portal-link:hover {
-      background-color: #8ECAE6;
-      border-color: #8ECAE6;
-      color: #06131B;
+      background-color: #7ED8A8;
+      border-color: #7ED8A8;
+      color: #07120E;
     }
 
     html[data-theme="night"] thead th,
     html[data-theme="night"] .expense-ledger-head,
     html[data-theme="night"] .map-frame,
     html[data-theme="night"] .calc-panel {
-      background-color: #0D2330;
-      color: #EDF3F7;
+      background-color: #0D241C;
+      color: #EDF5F0;
     }
 
     html[data-theme="night"] .booking-strip {
-      border-bottom-color: #3F3116;
+      border-bottom-color: var(--booking-border);
     }
 
     html[data-theme="night"] .day-controls-rail::after {
-      background: linear-gradient(90deg, rgba(8, 18, 24, 0) 0%, #081218 88%);
+      background: linear-gradient(90deg, rgba(7, 18, 14, 0) 0%, #07120E 88%);
     }
 
     html[data-theme="night"] .check-item input[type="checkbox"]:checked {
-      background-color: #7FD3AE;
-      border-color: #7FD3AE;
-      color: #06131B;
+      background-color: #7ED8A8;
+      border-color: #7ED8A8;
+      color: #07120E;
+    }
+
+    html[data-theme="night"] .check-item input[type="checkbox"]::after {
+      border-left-color: #07120E;
+      border-bottom-color: #07120E;
+    }
+
+    /* Tactile 4-Theme Heritage Switcher */
+    .theme-switcher {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+      width: 100%;
+    }
+
+    .theme-swatch-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0.48rem;
+      min-height: 48px;
+      padding: 0.42rem 0.68rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      line-height: 1.2;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .theme-swatch-btn:hover {
+      border-color: var(--brand-teal);
+    }
+
+    .theme-swatch-btn.is-active {
+      background-color: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .theme-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+    }
+
+    .theme-dot-banana { background: linear-gradient(135deg, #164A32 55%, #F4CE74 55%); }
+    .theme-dot-coconut { background: linear-gradient(135deg, #0F4239 55%, #F5D27B 55%); }
+    .theme-dot-temple { background: linear-gradient(135deg, #1A3352 55%, #E0A83B 55%); }
+    .theme-dot-night { background: linear-gradient(135deg, #07120E 55%, #7ED8A8 55%); }
+
+    /* Restrained Botanical Banana-Leaf / Coconut-Palm Section Divider */
+    .botanical-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      margin: 0 auto 1.65rem auto;
+      color: var(--brand-teal);
+      opacity: 0.75;
+    }
+
+    .botanical-divider::before,
+    .botanical-divider::after {
+      content: "";
+      flex: 1 1 auto;
+      height: 1px;
+      background-color: var(--rule);
+    }
+
+    .botanical-divider svg {
+      width: 112px;
+      height: 20px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    /* Prominent Itinerary Date Picker Bar & Closure Alert */
+    .itinerary-date-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1rem;
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+    }
+
+    .itinerary-date-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+    }
+
+    .itinerary-date-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--brand-teal);
+    }
+
+    .itinerary-date-hint {
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .itinerary-date-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .closure-alert-banner {
+      margin: 0 0 1rem 0;
+      padding: 0.9rem 1.1rem;
+      border-radius: var(--radius-md);
+      background-color: var(--accent-laterite-soft);
+      border: 1.5px solid var(--accent-laterite);
+      color: var(--ink-primary);
+      font-size: 0.93rem;
+      line-height: 1.5;
+    }
+
+    .closure-alert-banner[hidden] {
+      display: none;
+    }
+
+    .closure-alert-banner strong {
+      color: var(--accent-laterite);
+    }
+
+    .closure-alert-inline {
+      margin-top: 0.75rem;
+      padding: 0.75rem 0.95rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent-laterite-soft);
+      border-left: 3px solid var(--accent-laterite);
+      color: var(--ink-primary);
+      font-size: 0.9rem;
+      line-height: 1.48;
+    }
+
+    .closure-alert-inline[hidden] {
+      display: none;
+    }
+
+    .closure-alert-inline strong {
+      color: var(--accent-laterite);
     }
 
     /* Highway Companion Bar (Live Clock, Meal Rhythm Timer, Cabin Mode, Offline Status) */
@@ -378,7 +608,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background-color: rgba(10, 34, 48, 0.96);
+      background-color: var(--nav-rgba);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
       padding-top: env(safe-area-inset-top);
@@ -510,15 +740,15 @@
       background:
         linear-gradient(
           96deg,
-          rgba(10, 34, 48, 0.94) 0%,
-          rgba(10, 34, 48, 0.84) 38%,
-          rgba(10, 34, 48, 0.24) 64%,
-          rgba(10, 34, 48, 0.04) 100%
+          rgba(var(--hero-rgb), 0.94) 0%,
+          rgba(var(--hero-rgb), 0.84) 38%,
+          rgba(var(--hero-rgb), 0.24) 64%,
+          rgba(var(--hero-rgb), 0.04) 100%
         ),
         linear-gradient(
           180deg,
-          rgba(10, 34, 48, 0.12) 0%,
-          rgba(10, 34, 48, 0.68) 100%
+          rgba(var(--hero-rgb), 0.12) 0%,
+          rgba(var(--hero-rgb), 0.68) 100%
         );
     }
 
@@ -590,7 +820,7 @@
     /* Priority Booking Strip */
     .booking-strip {
       background-color: var(--accent-brass-soft);
-      border-bottom: 1px solid #E4CE9C;
+      border-bottom: 1px solid var(--booking-border);
       padding-block: 1.15rem;
     }
 
@@ -762,10 +992,86 @@
       color: var(--brand-teal-deep);
     }
 
+    .map-tools-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .map-tool-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 48px;
+      padding: 0.48rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(255, 255, 255, 0.36);
+      background-color: rgba(255, 255, 255, 0.09);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .map-tool-btn svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .map-tool-btn:hover {
+      background-color: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.7);
+    }
+
+    .map-tool-btn.is-active {
+      background-color: #F4CE74;
+      border-color: #F4CE74;
+      color: #07120E;
+    }
+
+    .map-tool-btn[disabled] {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .gps-readout-bar {
+      margin-bottom: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      background-color: rgba(5, 13, 10, 0.46);
+      border: 1px solid rgba(244, 206, 116, 0.38);
+      font-size: 0.86rem;
+      color: #EDF5F0;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gps-readout-bar[hidden] {
+      display: none;
+    }
+
+    .gps-readout-bar strong {
+      color: #F4CE74;
+    }
+
     .route-svg {
       width: 100%;
       height: auto;
       display: block;
+      border-radius: var(--radius-sm);
+      background-color: #0B2D3A;
+      border: 1px solid rgba(255, 255, 255, 0.16);
     }
 
     .map-leg-group {
@@ -775,62 +1081,113 @@
 
     .map-leg-group:focus-visible .map-leg-line {
       stroke: #FFFFFF;
-      stroke-width: 6.5;
+      stroke-width: 11;
     }
 
     .map-leg-hit {
       fill: none;
       stroke: transparent;
-      stroke-width: 54;
+      stroke-width: 72;
       stroke-linecap: butt;
       stroke-linejoin: round;
     }
 
+    .map-leg-casing {
+      fill: none;
+      stroke: rgba(5, 13, 10, 0.62);
+      stroke-width: 11;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: stroke-opacity 160ms ease;
+    }
+
+    .map-leg-group:not(.is-active) .map-leg-casing {
+      stroke-opacity: 0.25;
+    }
+
     .map-leg-line {
       fill: none;
-      stroke: rgba(255, 255, 255, 0.28);
-      stroke-width: 3.4;
+      stroke: rgba(255, 255, 255, 0.48);
+      stroke-width: 5.5;
       stroke-linecap: round;
       stroke-linejoin: round;
       transition: stroke 160ms ease, stroke-width 160ms ease;
     }
 
     .map-leg-group.is-active .map-leg-line {
-      stroke: #F4BE4F;
-      stroke-width: 5.5;
+      stroke: #F4CE74;
+      stroke-width: 8;
     }
 
     .map-flow {
-      fill: rgba(255, 255, 255, 0.34);
+      fill: rgba(255, 255, 255, 0.55);
+      stroke: rgba(5, 13, 10, 0.7);
+      stroke-width: 2;
       transition: fill 160ms ease;
     }
 
     .map-leg-group.is-active .map-flow {
-      fill: #F4BE4F;
+      fill: #F4CE74;
     }
 
     .map-node {
       fill: #FFFFFF;
-      stroke: var(--brand-teal);
-      stroke-width: 2.5;
+      stroke: #07120E;
+      stroke-width: 4;
       transition: fill 160ms ease, r 160ms ease;
     }
 
     .map-node.is-active {
-      fill: #F4BE4F;
+      fill: #F4CE74;
     }
 
     .map-label {
-      fill: rgba(255, 255, 255, 0.88);
+      fill: #F2F7F4;
       font-family: var(--font-sans);
-      font-size: 13.5px;
-      font-weight: 500;
+      font-size: 20px;
+      font-weight: 600;
+      paint-order: stroke;
+      stroke: rgba(5, 13, 10, 0.9);
+      stroke-width: 7px;
+      stroke-linejoin: round;
     }
 
     .map-label.is-strong {
       fill: #FFFFFF;
-      font-size: 15px;
+      font-size: 24px;
       font-weight: 700;
+    }
+
+    .gps-pulse {
+      fill: rgba(126, 216, 168, 0.36);
+      stroke: #7ED8A8;
+      stroke-width: 3;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: gpsPulseRing 1.9s ease-out infinite;
+    }
+
+    @keyframes gpsPulseRing {
+      0% { transform: scale(0.75); opacity: 0.95; }
+      75% { transform: scale(1.65); opacity: 0; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .gps-dot {
+      fill: #2DD48A;
+      stroke: #FFFFFF;
+      stroke-width: 4.5;
+    }
+
+    .gps-pin-label {
+      fill: #7ED8A8;
+      font-family: var(--font-sans);
+      font-size: 20px;
+      font-weight: 700;
+      paint-order: stroke;
+      stroke: rgba(5, 13, 10, 0.95);
+      stroke-width: 7px;
+      stroke-linejoin: round;
     }
 
     .map-caption {
@@ -876,7 +1233,7 @@
       position: sticky;
       top: var(--nav-h);
       z-index: 25;
-      background-color: rgba(242, 245, 246, 0.96);
+      background-color: var(--controls-rgba);
       backdrop-filter: blur(8px);
       padding-block: 0.75rem;
       margin-bottom: 2rem;
@@ -1073,10 +1430,50 @@
       background-color: var(--accent-leaf);
     }
 
+    .day-title-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .day-comic-badge {
+      width: 60px;
+      height: 60px;
+      flex-shrink: 0;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.14));
+    }
+
+    .section-heading-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-heading-row .section-heading {
+      margin: 0;
+    }
+
+    .section-comic-badge {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.14));
+    }
+
+    .day-media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
     .timeline-time {
       display: inline-flex;
       align-items: center;
-      padding: 0.16rem 0.6rem;
+      gap: 0.38rem;
+      padding: 0.2rem 0.65rem;
       border-radius: var(--radius-sm);
       font-size: 0.86rem;
       font-weight: 700;
@@ -1084,6 +1481,17 @@
       background-color: var(--brand-teal-soft);
       margin-bottom: 0.45rem;
       font-variant-numeric: tabular-nums;
+    }
+
+    .timeline-icon {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
     }
 
     .timeline-item.is-darshan .timeline-time {
@@ -1324,7 +1732,7 @@
 
     .compare-box-slot {
       background-color: var(--accent-leaf-soft);
-      border-color: #C7E0D3;
+      border-color: var(--compare-slot-border);
     }
 
     .compare-label {
@@ -2150,9 +2558,9 @@
       .hero-scrim {
         background: linear-gradient(
           180deg,
-          rgba(10, 34, 48, 0.08) 0%,
-          rgba(10, 34, 48, 0.16) 56%,
-          rgba(10, 34, 48, 1) 100%
+          rgba(var(--hero-rgb), 0.08) 0%,
+          rgba(var(--hero-rgb), 0.16) 56%,
+          rgba(var(--hero-rgb), 1) 100%
         );
       }
 
@@ -2328,6 +2736,7 @@
       .mobile-dock,
       .companion-strip,
       .booking-strip-actions,
+      .itinerary-date-bar,
       .day-controls-wrap,
       .day-chapter-nav,
       .print-btn,
@@ -2335,6 +2744,9 @@
       .record-portal-link,
       .map-active-label,
       .map-reset-btn,
+      .map-tools-bar,
+      .gps-readout-bar,
+      .botanical-divider,
       .calc-control,
       .dayuse-toggle,
       .budget-split-wrap,
@@ -2350,13 +2762,16 @@
         font-size: 11pt;
       }
 
+      html[data-theme="banana"],
+      html[data-theme="coconut"],
+      html[data-theme="temple"],
       html[data-theme="night"] {
         --bg-ground: #FFFFFF;
         --bg-surface: #FFFFFF;
         --bg-recessed: #EDF2F4;
         --ink-primary: #111111;
         --ink-secondary: #333333;
-        --brand-teal: #113548;
+        --brand-teal: #164A32;
         --accent-brass-ink: #111111;
         --accent-leaf: #111111;
         --accent-laterite: #111111;
@@ -2439,16 +2854,21 @@
       .map-label,
       .map-label.is-strong {
         fill: #111111 !important;
+        stroke: #FFFFFF !important;
       }
 
       .map-leg-line,
       .map-leg-group.is-active .map-leg-line {
-        stroke: #113548 !important;
+        stroke: #164A32 !important;
+      }
+
+      .map-leg-casing {
+        stroke: #FFFFFF !important;
       }
 
       .map-flow,
       .map-leg-group.is-active .map-flow {
-        fill: #113548 !important;
+        fill: #164A32 !important;
       }
 
       thead th,
@@ -2510,7 +2930,7 @@
       </div>
       <div class="container hero-inner">
         <div class="hero-content">
-          <span class="hero-dates">5-day winter loop from Bengaluru</span>
+          <span class="hero-dates" id="hero-dates-chip">5-day winter loop from Bengaluru</span>
           <h1>Temples, backwaters, and heritage across five calm days</h1>
           <p class="hero-lead">
             A 1,785 km evergreen coastal roadbook for four travelers combining four iconic South Indian temples with Madurai's Mahal light show, the fully AC Keeladi Museum, Kanyakumari's 77 m Glass Bridge, Padmanabhapuram Wooden Palace, an Alappuzha shikara cruise, and Channapatna crafts.
@@ -2555,14 +2975,15 @@
         <div class="companion-card" id="live-trip-card">
           <div>
             <div class="companion-head">
-              <h2 class="companion-title">Live trip clock</h2>
+              <h2 class="companion-title">Live trip clock and start date</h2>
               <span class="companion-badge" id="trip-day-badge">Local only</span>
             </div>
-            <p class="companion-readout" id="trip-live-headline" aria-live="polite">Optional start date</p>
-            <p class="companion-meta" id="trip-live-detail">Pick a Day 1 date below (stored only on this device) to auto-focus today's leg and next slot.</p>
+            <p class="companion-readout" id="trip-live-headline" aria-live="polite">Pick your Day 1 date</p>
+            <p class="companion-meta" id="trip-live-detail">Stored strictly on this device. Choosing Day 1 infers exact weekdays everywhere and checks weekly museum and palace closures.</p>
+            <div class="closure-alert-inline" id="clock-closure-alert" role="alert" hidden></div>
           </div>
           <div class="companion-actions">
-            <input type="date" id="trip-start-input" class="companion-date-input" aria-label="Optional Day 1 start date saved locally">
+            <input type="date" id="trip-start-input" class="companion-date-input" aria-label="Day 1 start date saved locally">
             <button type="button" class="companion-btn companion-btn-primary" id="jump-today-btn">Open Day 1</button>
             <button type="button" class="companion-btn" id="clear-start-btn" hidden>Clear</button>
           </div>
@@ -2586,14 +3007,29 @@
         <div class="companion-card" id="cabin-mode-card">
           <div>
             <div class="companion-head">
-              <h2 class="companion-title">Cabin display and signal</h2>
+              <h2 class="companion-title">Heritage palette and signal</h2>
               <span class="companion-badge" id="signal-badge">Online</span>
             </div>
-            <p class="companion-readout" id="cabin-mode-readout">Daylight mode</p>
-            <p class="companion-meta" id="device-status-note" aria-live="polite">Switch to OLED Night Drive for 5:15 AM starts or low battery.</p>
+            <p class="companion-readout" id="cabin-mode-readout">Banana Leaf</p>
+            <p class="companion-meta" id="device-status-note" aria-live="polite">Choose a daylight South Indian heritage theme or OLED Night Drive for dawn departures.</p>
           </div>
-          <div class="companion-actions">
-            <button type="button" class="companion-btn" id="theme-toggle-btn" aria-pressed="false">Switch to Night drive</button>
+          <div class="theme-switcher" role="group" aria-label="Heritage color theme">
+            <button type="button" class="theme-swatch-btn is-active" data-theme-choice="banana" aria-pressed="true">
+              <span class="theme-dot theme-dot-banana" aria-hidden="true"></span>
+              <span>Banana Leaf</span>
+            </button>
+            <button type="button" class="theme-swatch-btn" data-theme-choice="coconut" aria-pressed="false">
+              <span class="theme-dot theme-dot-coconut" aria-hidden="true"></span>
+              <span>Coconut Grove</span>
+            </button>
+            <button type="button" class="theme-swatch-btn" data-theme-choice="temple" aria-pressed="false">
+              <span class="theme-dot theme-dot-temple" aria-hidden="true"></span>
+              <span>Temple Stone</span>
+            </button>
+            <button type="button" class="theme-swatch-btn" data-theme-choice="night" aria-pressed="false">
+              <span class="theme-dot theme-dot-night" aria-hidden="true"></span>
+              <span>OLED Night</span>
+            </button>
           </div>
         </div>
       </div>
@@ -2601,6 +3037,15 @@
 
     <section id="route" class="section-block section-block-white">
       <div class="container">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg viewBox="0 0 112 20" fill="none">
+            <path d="M56 10 C42 10 30 4 12 10 C30 16 42 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M56 10 C70 10 82 4 100 10 C82 16 70 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M22 10 L48 10 M64 10 L90 10" stroke="currentColor" stroke-width="1" opacity="0.65"/>
+            <path d="M32 7 L36 10 L32 13 M42 7.5 L45 10 L42 12.5 M80 7 L76 10 L80 13 M70 7.5 L67 10 L70 12.5" stroke="currentColor" stroke-width="0.95" opacity="0.7"/>
+            <polygon points="56,5.5 60.5,10 56,14.5 51.5,10" fill="currentColor"/>
+          </svg>
+        </div>
         <h2 class="section-heading">Balanced coastal classic route</h2>
         <p class="section-intro">
           Every day pairs one core temple or highway leg with senior-friendly cultural, backwater, and museum stops while avoiding weekly-off and public-holiday museum closures.
@@ -2609,105 +3054,123 @@
         <div class="route-spread">
           <div class="map-frame">
             <div class="map-header">
-              <h3 class="map-title">Clockwise loop map</h3>
+              <h3 class="map-title">Clockwise loop relief map</h3>
               <div class="map-status-wrap">
                 <span class="map-active-label" id="map-leg-status" aria-live="polite">All 5 days</span>
                 <button type="button" class="map-reset-btn" id="map-reset-btn" hidden>Show all 5 days</button>
               </div>
             </div>
-            <svg class="route-svg" viewBox="0 0 420 470" role="img" aria-label="Clockwise South India loop connecting Bangalore, Adhiyaman Kottai Dharmapuri, Madurai, Kanyakumari, Trivandrum, Varkala, Coimbatore North Highway, and Kallahalli Mandya">
-              <!-- Recognizable Southern India peninsula coastline -->
-              <path
-                d="M 88 26 L 106 88 L 116 154 L 122 222 L 130 288 L 142 342 L 164 394 L 204 438 L 224 438 L 266 402 L 298 352 L 320 296 L 336 226 L 346 152 L 348 86 L 340 26 Z"
-                fill="rgba(255,255,255,0.06)"
-                stroke="rgba(255,255,255,0.18)"
-                stroke-width="1.2"
-              />
-              <!-- Subtle latitude ticks -->
-              <line x1="20" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
-              <line x1="20" y1="240" x2="400" y2="240" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
-              <line x1="20" y1="360" x2="400" y2="360" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 6"/>
+            <div class="map-tools-bar">
+              <button type="button" class="map-tool-btn" id="gps-toggle-btn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="7"/></svg>
+                <span>Locate me (GPS)</span>
+              </button>
+              <button type="button" class="map-tool-btn" id="wakelock-toggle-btn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                <span>Keep screen awake</span>
+              </button>
+            </div>
+            <div class="gps-readout-bar" id="gps-readout-bar" aria-live="polite" hidden></div>
+            <svg class="route-svg" id="route-svg" viewBox="25 220 820 940" role="img" aria-label="Physical relief map of Southern India with clockwise loop connecting Bengaluru, Adhiyaman Kottai Dharmapuri, Madurai, Kanyakumari, Thiruvananthapuram, Varkala, Alappuzha, Coimbatore North, and Kallahalli Mandya">
+              <image href="images/south-india-relief-map.jpg" x="0" y="0" width="900" height="1200" preserveAspectRatio="none"/>
+              <rect x="0" y="0" width="900" height="1200" fill="rgba(5, 13, 10, 0.2)"/>
 
-              <!-- Day 1, Bangalore to Adhiyaman Kottai to Madurai -->
-              <g class="map-leg-group is-active" data-day="1" role="button" tabindex="0" aria-label="Filter Day 1, Bangalore to Madurai, 440 km">
-                <path class="map-leg-hit" d="M 216 62 L 258 130 L 248 294"/>
-                <path class="map-leg-line" d="M 216 62 L 258 130 L 248 294"/>
-                <polygon class="map-flow" points="253,218 247,204 260,205"/>
+              <!-- Day 1: Bengaluru to Adhiyaman Kottai to Madurai -->
+              <g class="map-leg-group is-active" data-day="1" role="button" tabindex="0" aria-label="Filter Day 1, Bengaluru to Madurai, 440 km">
+                <path class="map-leg-hit" d="M 464.2 330.8 L 537.3 470.2 L 539.2 800.9"/>
+                <path class="map-leg-casing" d="M 464.2 330.8 L 537.3 470.2 L 539.2 800.9"/>
+                <path class="map-leg-line" d="M 464.2 330.8 L 537.3 470.2 L 539.2 800.9"/>
+                <polygon class="map-flow" points="538.4,655 527,632 550,632"/>
               </g>
 
-              <!-- Day 2, Madurai to Kanyakumari -->
-              <g class="map-leg-group is-active" data-day="2" role="button" tabindex="0" aria-label="Filter Day 2, Madurai to Kanyakumari, 245 km">
-                <path class="map-leg-hit" d="M 248 294 L 214 424"/>
-                <path class="map-leg-line" d="M 248 294 L 214 424"/>
-                <polygon class="map-flow" points="228,366 225,351 238,354"/>
+              <!-- Day 2: Madurai to Kanyakumari -->
+              <g class="map-leg-group is-active" data-day="2" role="button" tabindex="0" aria-label="Filter Day 2, Madurai to Kanyakumari, 265 km">
+                <path class="map-leg-hit" d="M 539.2 800.9 L 456.2 1082.9"/>
+                <path class="map-leg-casing" d="M 539.2 800.9 L 456.2 1082.9"/>
+                <path class="map-leg-line" d="M 539.2 800.9 L 456.2 1082.9"/>
+                <polygon class="map-flow" points="494,956 490,930 511,936"/>
               </g>
 
-              <!-- Day 3, Kanyakumari to Trivandrum to Varkala -->
-              <g class="map-leg-group is-active" data-day="3" role="button" tabindex="0" aria-label="Filter Day 3, Kanyakumari to Trivandrum and Varkala, 145 km">
-                <path class="map-leg-hit" d="M 214 424 L 166 388 L 142 336"/>
-                <path class="map-leg-line" d="M 214 424 L 166 388 L 142 336"/>
-                <polygon class="map-flow" points="184,401 198,404 190,414"/>
+              <!-- Day 3: Kanyakumari to Thiruvananthapuram to Varkala -->
+              <g class="map-leg-group is-active" data-day="3" role="button" tabindex="0" aria-label="Filter Day 3, Kanyakumari to Thiruvananthapuram and Varkala, 155 km">
+                <path class="map-leg-hit" d="M 456.2 1082.9 L 371.3 1022.2 L 338.8 982.9"/>
+                <path class="map-leg-casing" d="M 456.2 1082.9 L 371.3 1022.2 L 338.8 982.9"/>
+                <path class="map-leg-line" d="M 456.2 1082.9 L 371.3 1022.2 L 338.8 982.9"/>
+                <polygon class="map-flow" points="402,1044 426,1047 413,1066"/>
               </g>
 
-              <!-- Day 4, Varkala to Coimbatore North -->
-              <g class="map-leg-group is-active" data-day="4" role="button" tabindex="0" aria-label="Filter Day 4, Varkala to Coimbatore North, 380 km">
-                <path class="map-leg-hit" d="M 142 336 Q 124 270 174 212"/>
-                <path class="map-leg-line" d="M 142 336 Q 124 270 174 212"/>
-                <polygon class="map-flow" points="146,258 136,271 149,274"/>
+              <!-- Day 4: Varkala to Alappuzha to Coimbatore North -->
+              <g class="map-leg-group is-active" data-day="4" role="button" tabindex="0" aria-label="Filter Day 4, Varkala and Alappuzha to Coimbatore North, 385 km">
+                <path class="map-leg-hit" d="M 338.8 982.9 L 284.9 865.8 L 274 798 Q 312 710 377.9 622.2"/>
+                <path class="map-leg-casing" d="M 338.8 982.9 L 284.9 865.8 L 274 798 Q 312 710 377.9 622.2"/>
+                <path class="map-leg-line" d="M 338.8 982.9 L 284.9 865.8 L 274 798 Q 312 710 377.9 622.2"/>
+                <polygon class="map-flow" points="328,700 308,714 326,725"/>
               </g>
 
-              <!-- Day 5, Coimbatore North to Kallahalli to Bangalore -->
-              <g class="map-leg-group is-active" data-day="5" role="button" tabindex="0" aria-label="Filter Day 5, Coimbatore North to Kallahalli and Bangalore, 405 km">
-                <path class="map-leg-hit" d="M 174 212 L 166 118 L 216 62"/>
-                <path class="map-leg-line" d="M 174 212 L 166 118 L 216 62"/>
-                <polygon class="map-flow" points="169,158 163,172 176,171"/>
+              <!-- Day 5: Coimbatore North to Kallahalli to Bengaluru -->
+              <g class="map-leg-group is-active" data-day="5" role="button" tabindex="0" aria-label="Filter Day 5, Coimbatore North to Kallahalli and Bengaluru, 415 km">
+                <path class="map-leg-hit" d="M 377.9 622.2 Q 368 492 308.8 378.7 L 464.2 330.8"/>
+                <path class="map-leg-casing" d="M 377.9 622.2 Q 368 492 308.8 378.7 L 464.2 330.8"/>
+                <path class="map-leg-line" d="M 377.9 622.2 Q 368 492 308.8 378.7 L 464.2 330.8"/>
+                <polygon class="map-flow" points="356,482 346,506 368,504"/>
               </g>
 
-              <!-- Route Nodes -->
-              <circle class="map-node is-active" data-days="1,5" cx="216" cy="62" r="7.5"/>
-              <circle class="map-node is-active" data-days="1" cx="258" cy="130" r="6"/>
-              <circle class="map-node is-active" data-days="1,2" cx="248" cy="294" r="6.5"/>
-              <circle class="map-node is-active" data-days="2,3" cx="214" cy="424" r="6.5"/>
-              <circle class="map-node is-active" data-days="3" cx="166" cy="388" r="6"/>
-              <circle class="map-node is-active" data-days="3,4" cx="142" cy="336" r="6.5"/>
-              <circle class="map-node is-active" data-days="4,5" cx="174" cy="212" r="6.5"/>
-              <circle class="map-node is-active" data-days="5" cx="166" cy="118" r="6"/>
+              <!-- Calibrated Route Nodes -->
+              <circle class="map-node is-active" data-days="1,5" cx="464.2" cy="330.8" r="13"/>
+              <circle class="map-node is-active" data-days="1" cx="537.3" cy="470.2" r="10.5"/>
+              <circle class="map-node is-active" data-days="1,2" cx="539.2" cy="800.9" r="11.5"/>
+              <circle class="map-node is-active" data-days="2,3" cx="456.2" cy="1082.9" r="11.5"/>
+              <circle class="map-node is-active" data-days="3" cx="371.3" cy="1022.2" r="10.5"/>
+              <circle class="map-node is-active" data-days="3,4" cx="338.8" cy="982.9" r="11"/>
+              <circle class="map-node is-active" data-days="4" cx="284.9" cy="865.8" r="10.5"/>
+              <circle class="map-node is-active" data-days="4,5" cx="377.9" cy="622.2" r="11.5"/>
+              <circle class="map-node is-active" data-days="5" cx="308.8" cy="378.7" r="10.5"/>
 
-              <!-- Crisp Legible Labels (15px primary / 13.5px secondary) -->
-              <text class="map-label is-strong" x="232" y="58">Bengaluru</text>
-              <text class="map-label" x="232" y="75">Day 1 start / Day 5 finish</text>
+              <!-- Haloed Crisp Labels with Dynamic Day Slots -->
+              <text class="map-label is-strong" x="486" y="324">Bengaluru</text>
+              <text class="map-label" x="486" y="348" data-map-label="bengaluru">Day 1 start / Day 5 finish</text>
 
-              <text class="map-label is-strong" x="274" y="128">Adhiyaman Kottai</text>
-              <text class="map-label" x="274" y="145">Day 1, Dharmapuri</text>
+              <text class="map-label is-strong" x="558" y="464">Adhiyaman Kottai</text>
+              <text class="map-label" x="558" y="488" data-map-label="dharmapuri">Day 1, Dharmapuri</text>
 
-              <text class="map-label is-strong" x="264" y="292">Madurai</text>
-              <text class="map-label" x="264" y="309">Night 1 (Day 1)</text>
+              <text class="map-label is-strong" x="560" y="794">Madurai</text>
+              <text class="map-label" x="560" y="818" data-map-label="madurai">Night 1 (Day 1)</text>
 
-              <text class="map-label is-strong" x="230" y="422">Kanyakumari</text>
-              <text class="map-label" x="230" y="439">Night 2 (Day 2)</text>
+              <text class="map-label is-strong" x="478" y="1080">Kanyakumari</text>
+              <text class="map-label" x="478" y="1104" data-map-label="kanyakumari">Night 2 (Day 2)</text>
 
-              <text class="map-label is-strong" text-anchor="end" x="150" y="388">Trivandrum</text>
-              <text class="map-label" text-anchor="end" x="150" y="405">Day 3, 5 PM slot</text>
+              <text class="map-label is-strong" text-anchor="end" x="350" y="1034">Trivandrum</text>
+              <text class="map-label" text-anchor="end" x="350" y="1058" data-map-label="trivandrum">Day 3, 5 PM slot</text>
 
-              <text class="map-label is-strong" text-anchor="end" x="126" y="334">Varkala</text>
-              <text class="map-label" text-anchor="end" x="126" y="351">Night 3 (Day 3)</text>
+              <text class="map-label is-strong" text-anchor="end" x="316" y="968">Varkala</text>
+              <text class="map-label" text-anchor="end" x="316" y="992" data-map-label="varkala">Night 3 (Day 3)</text>
 
-              <text class="map-label is-strong" text-anchor="end" x="158" y="208">Coimbatore North</text>
-              <text class="map-label" text-anchor="end" x="158" y="225">Night 4, highway</text>
+              <text class="map-label is-strong" text-anchor="end" x="262" y="860">Alappuzha</text>
+              <text class="map-label" text-anchor="end" x="262" y="884" data-map-label="alappuzha">Day 4, Shikara</text>
 
-              <text class="map-label is-strong" text-anchor="end" x="150" y="114">Kallahalli, Mandya</text>
-              <text class="map-label" text-anchor="end" x="150" y="131">Day 5, Bhu Varaha</text>
+              <text class="map-label is-strong" text-anchor="end" x="356" y="616">Coimbatore North</text>
+              <text class="map-label" text-anchor="end" x="356" y="640" data-map-label="coimbatore">Night 4 (Day 4)</text>
+
+              <text class="map-label is-strong" text-anchor="end" x="286" y="372">Kallahalli, Mandya</text>
+              <text class="map-label" text-anchor="end" x="286" y="396" data-map-label="kallahalli">Day 5, Bhu Varaha</text>
+
+              <!-- Opt-in Live GPS Pin (only shown after user taps Locate me) -->
+              <g id="gps-user-pin" style="display:none" aria-label="Your live GPS position">
+                <circle class="gps-pulse" id="gps-pin-pulse" cx="464.2" cy="330.8" r="24"/>
+                <circle class="gps-dot" id="gps-pin-dot" cx="464.2" cy="330.8" r="11"/>
+                <text class="gps-pin-label" id="gps-pin-text" x="484" y="302">You are here</text>
+              </g>
             </svg>
             <p class="map-caption">
-              Tap any route segment on the map or choose a day below to isolate that leg in the schedule.
+              Tap any route segment on the relief map or choose a day below to isolate that leg. GPS runs strictly inside your browser only when toggled on.
             </p>
           </div>
 
           <ul class="optimization-list">
             <li>
-              <h3 class="opt-heading">Madurai heritage evening and Wednesday AC Keeladi Museum</h3>
+              <h3 class="opt-heading">Madurai heritage evening and AC Keeladi Museum</h3>
               <p class="opt-body">
-                Keeladi Museum closes every Tuesday, so Day 1 (Tuesday) finishes with the seated 6:45 PM Thirumalai Nayakkar Mahal Light and Sound Show. Day 2 (Wednesday) opens with 5:15 AM Meenakshi darshan followed by fully AC Keeladi galleries at 10:00 AM.
+                Keeladi Museum closes every Tuesday, so Day 1 finishes with the seated 6:45 PM Thirumalai Nayakkar Mahal Light and Sound Show and Day 2 opens with 5:15 AM Meenakshi darshan followed by fully AC Keeladi galleries at 10:00 AM. Pick a start date to verify weekly closure days automatically.
               </p>
             </li>
             <li>
@@ -2740,15 +3203,28 @@
           Select a day to isolate that leg on your phone, and tap any Maps button to launch turn-by-turn navigation directly.
         </p>
 
+        <div class="itinerary-date-bar">
+          <div class="itinerary-date-copy">
+            <label class="itinerary-date-label" for="itinerary-start-input">Day 1 start date (saved locally)</label>
+            <p class="itinerary-date-hint" id="itinerary-date-hint">Pick a date to infer weekdays across all tabs, temple slots, stays, and closure alerts.</p>
+          </div>
+          <div class="itinerary-date-controls">
+            <input type="date" id="itinerary-start-input" class="companion-date-input" aria-label="Day 1 start date above itinerary filter">
+            <button type="button" class="companion-btn" id="itinerary-clear-start-btn" hidden>Clear date</button>
+          </div>
+        </div>
+
+        <div class="closure-alert-banner" id="itinerary-closure-alert" role="alert" hidden></div>
+
         <div class="day-controls-wrap">
           <div class="day-controls-rail" id="day-controls-rail">
             <div class="day-controls" id="day-controls" role="group" aria-label="Filter itinerary by day">
               <button type="button" class="day-tab is-active" data-filter="all" aria-pressed="true">All 5 days</button>
-              <button type="button" class="day-tab" data-filter="1" aria-pressed="false">Day 1 (Tue)</button>
-              <button type="button" class="day-tab" data-filter="2" aria-pressed="false">Day 2 (Wed)</button>
-              <button type="button" class="day-tab" data-filter="3" aria-pressed="false">Day 3 (Thu)</button>
-              <button type="button" class="day-tab" data-filter="4" aria-pressed="false">Day 4 (Fri)</button>
-              <button type="button" class="day-tab" data-filter="5" aria-pressed="false">Day 5 (Sat)</button>
+              <button type="button" class="day-tab" data-filter="1" aria-pressed="false">Day 1</button>
+              <button type="button" class="day-tab" data-filter="2" aria-pressed="false">Day 2</button>
+              <button type="button" class="day-tab" data-filter="3" aria-pressed="false">Day 3</button>
+              <button type="button" class="day-tab" data-filter="4" aria-pressed="false">Day 4</button>
+              <button type="button" class="day-tab" data-filter="5" aria-pressed="false">Day 5</button>
             </div>
           </div>
         </div>
@@ -2756,9 +3232,12 @@
         <!-- DAY 1 -->
         <article class="day-chapter" data-day="1">
           <div class="day-header">
-            <div class="day-title-group">
-              <span class="day-index-chip">Day 1, Tuesday</span>
-              <h3 class="day-title">Bengaluru to Dharmapuri and Madurai</h3>
+            <div class="day-title-row">
+              <img class="day-comic-badge" src="images/comics/comic-drive.png" width="256" height="256" alt="Illustrated compact car cruising past coconut palms and green ghat roads" loading="lazy" decoding="async">
+              <div class="day-title-group">
+                <span class="day-index-chip" data-day-chip="1">Day 1</span>
+                <h3 class="day-title">Bengaluru to Dharmapuri and Madurai</h3>
+              </div>
             </div>
             <div class="day-meta">
               <span><strong>440 km</strong> (7.5 to 8 hr)</span>
@@ -2769,11 +3248,11 @@
             <div>
               <ol class="timeline">
                 <li class="timeline-item">
-                  <span class="timeline-time">5:30 AM, Departure</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>5:30 AM, Departure</span>
                   <p class="timeline-text">Depart Bengaluru to beat Outer Ring Road and Hosur toll congestion. Keep roasted chana, almonds, and an apple in the cabin.</p>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:15 AM, Breakfast</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>7:15 AM, Breakfast</span>
                   <p class="timeline-text">Adyar Ananda Bhavan (A2B) on NH44 near Krishnagiri for steamed idli, sambar, unsweetened filter coffee, and spotless restrooms.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Adyar+Ananda+Bhavan+Krishnagiri+NH44" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2781,7 +3260,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-darshan">
-                  <span class="timeline-time">8:45 AM to 9:45 AM, Darshan</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 4H9l3-4ZM7 11h10M5 15h14M4 21h16M8 11v10M16 11v10"/></svg>8:45 AM to 9:45 AM, Darshan</span>
                   <p class="timeline-text">Dakshina Kashi Kalabhairava Temple at Adhiyaman Kottai (right off NH44, 7 km south of Dharmapuri). Weekday morning timing avoids full-moon (Pournami) and Sunday crowds, keeping realistic wait to <strong>30 to 50 minutes</strong>.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Dakshina+Kashi+Kalabhairava+Temple+Adhiyaman+Kottai" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2789,15 +3268,15 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">1:00 PM, Lunch</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>1:00 PM, Lunch</span>
                   <p class="timeline-text">Smooth four-lane NH44 drive via Salem and Namakkal. Stop near Karur or Dindigul for a limited-rice vegetarian lunch with sambar, vegetable poriyal, and buttermilk.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">3:30 PM, Check-in and rest</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14M3 15h18M7 11h4"/></svg>3:30 PM, Check-in and rest</span>
                   <p class="timeline-text">Check in to the Madurai hotel and rest for two hours. If travelers feel refreshed, Kalaignar Centenary Library nearby offers a free, fully air-conditioned 45-minute comfort stop with elevators and spotless washrooms.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">6:45 PM to 7:35 PM, Mahal Light and Sound Show</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M8 21v-7a4 4 0 0 1 8 0v7M3 21h18"/></svg>6:45 PM to 7:35 PM, Mahal Light and Sound Show</span>
                   <p class="timeline-text">Seated 50-minute English courtyard show at Thirumalai Nayakkar Mahal (2 km from Meenakshi Temple, ₹50 per adult in cash, zero stairs). Carry mosquito repellent and use hotel washrooms beforehand.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Thirumalai+Nayakkar+Mahal+Madurai" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2805,7 +3284,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:45 PM, Dinner</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>7:45 PM, Dinner</span>
                   <p class="timeline-text">Early dinner at Sri Sabareesh Restaurant or Murugan Idli Shop, then early sleep ahead of tomorrow's dawn darshan.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sri+Sabareesh+Restaurant+Madurai" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2816,6 +3295,10 @@
             </div>
             <div class="day-media-col">
               <figure class="day-figure">
+                <img src="images/day1-mahal-lightshow.jpg" width="1200" height="800" alt="Illuminated white courtyard pillars of Thirumalai Nayakkar Mahal in Madurai at evening twilight" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Thirumalai Nayakkar Mahal evening Light and Sound Show. Flat courtyard seating with zero stairs.</figcaption>
+              </figure>
+              <figure class="day-figure">
                 <img src="images/day1-madurai-meenakshi.jpg" width="1200" height="800" alt="Carved colorful gopuram of Arulmigu Meenakshi Amman Temple in Madurai" loading="lazy" decoding="async">
                 <figcaption class="day-figcaption">Arulmigu Meenakshi Amman Temple, Madurai. Resting on Day 1 evening sets up a calm 5:15 AM darshan on cool granite floors.</figcaption>
               </figure>
@@ -2823,16 +3306,19 @@
           </div>
           <div class="day-chapter-nav" data-chapter-nav="1">
             <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
-            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="2">Next, Day 2 (Wed)</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="2" data-jump-next="2">Next, Day 2</button>
           </div>
         </article>
 
         <!-- DAY 2 -->
         <article class="day-chapter" data-day="2">
           <div class="day-header">
-            <div class="day-title-group">
-              <span class="day-index-chip">Day 2, Wednesday</span>
-              <h3 class="day-title">Madurai to Kanyakumari</h3>
+            <div class="day-title-row">
+              <img class="day-comic-badge" src="images/comics/comic-temple.png" width="256" height="256" alt="Illustrated Dravidian temple gopuram with brass lamp and banana fronds" loading="lazy" decoding="async">
+              <div class="day-title-group">
+                <span class="day-index-chip" data-day-chip="2">Day 2</span>
+                <h3 class="day-title">Madurai to Kanyakumari</h3>
+              </div>
             </div>
             <div class="day-meta">
               <span><strong>265 km</strong> (4.5 hr)</span>
@@ -2842,17 +3328,22 @@
           <div class="day-grid day-grid-reverse">
             <div class="day-media-col">
               <figure class="day-figure">
+                <img src="images/day2-keeladi-museum.jpg" width="1200" height="800" alt="Keeladi Archaeological Heritage Museum and open-air Sangam brick excavation structures in morning light" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Keeladi Heritage Museum and open-air Sangam brick excavations. Air-conditioned galleries with flat ramps and modern restrooms.</figcaption>
+              </figure>
+              <figure class="day-figure">
                 <img src="images/day2-kanyakumari-glass-bridge.jpg" width="1200" height="800" alt="Arched 77-meter Kanyakumari Sea Glass Bridge spanning turquoise ocean between Vivekananda Rock Memorial and Thiruvalluvar Statue" loading="lazy" decoding="async">
                 <figcaption class="day-figcaption">Kanyakumari 77 m Sea Glass Bridge linking Vivekananda Rock and Thiruvalluvar Statue. Enjoy seafront sunset on Day 2 evening, then take the first 8:00 AM ferry tomorrow.</figcaption>
               </figure>
               <div class="day-note">
                 Keeladi Museum is closed every Tuesday and open Wednesday through Monday. Visiting at 10:00 AM gives senior travelers fully air-conditioned Sangam galleries, ramps, and modern washrooms.
               </div>
+              <div class="closure-alert-inline" id="day2-closure-alert" role="alert" hidden></div>
             </div>
             <div>
               <ol class="timeline">
                 <li class="timeline-item is-darshan">
-                  <span class="timeline-time">5:15 AM to 6:30 AM, Darshan</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 4H9l3-4ZM7 11h10M5 15h14M4 21h16M8 11v10M16 11v10"/></svg>5:15 AM to 6:30 AM, Darshan</span>
                   <p class="timeline-text">Meenakshi Amman Temple (Mandatory Temple 2) via the ₹100 special darshan queue. Realistic late-December total including locker and security is <strong>45 to 60 minutes</strong> (compared to 1.5 to 3 hours in the free line). Ask gate staff for wheelchair help if needed.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Meenakshi+Amman+Temple+Madurai" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2860,11 +3351,11 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:30 AM, Breakfast and rest</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>7:30 AM, Breakfast and rest</span>
                   <p class="timeline-text">Unrushed breakfast and checkout at your hotel before heading southeast to Keeladi.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">10:00 AM to 11:30 AM, Keeladi Museum</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M4 10h16M6 10v9M10 10v9M14 10v9M18 10v9M3 19h18"/></svg>10:00 AM to 11:30 AM, Keeladi Museum</span>
                   <p class="timeline-text">Explore the fully air-conditioned Keeladi Heritage Museum and its 4.5-acre Open-Air Museum showcasing preserved Sangam-era brick structures (₹15 per adult, flat wheelchair-friendly ramps, spotless restrooms).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Keeladi+Museum+Sivaganga+Madurai" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2872,11 +3363,11 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">1:00 PM, Lunch and Muppandal Wind Farm</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>1:00 PM, Lunch and Muppandal Wind Farm</span>
                   <p class="timeline-text">Vegetarian highway lunch near Tirunelveli, followed by a scenic AC-cabin drive past India's largest onshore wind farm across the Aralvaimozhi pass into Kanyakumari by 3:45 PM.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">5:00 PM to 6:15 PM, Gandhi Mandapam and sunset</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10V3M4.93 10.93l1.41 1.41M17.66 12.34l1.41-1.41M2 18h20M6 18a6 6 0 0 1 12 0"/></svg>5:00 PM to 6:15 PM, Gandhi Mandapam and sunset</span>
                   <p class="timeline-text">Brief flat shaded visit to Gandhi Memorial Mandapam (free entry), then settle into a seated spot along the seafront promenade for the 6:02 PM Arabian Sea sunset.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Gandhi+Memorial+Mandapam+Kanyakumari" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2884,7 +3375,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:00 PM, Dinner</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>7:00 PM, Dinner</span>
                   <p class="timeline-text">Relaxed vegetarian dinner at Saravana Bhavan or Hotel Gowri Sankar (no extra evening temple queue tonight).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Hotel+Saravana+Bhavan+Kanyakumari" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2895,18 +3386,21 @@
             </div>
           </div>
           <div class="day-chapter-nav" data-chapter-nav="2">
-            <button type="button" class="chapter-nav-btn" data-jump="1">Day 1</button>
+            <button type="button" class="chapter-nav-btn" data-jump="1" data-jump-prev="1">Day 1</button>
             <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
-            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="3">Next, Day 3 (Thu)</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="3" data-jump-next="3">Next, Day 3</button>
           </div>
         </article>
 
         <!-- DAY 3 -->
         <article class="day-chapter" data-day="3">
           <div class="day-header">
-            <div class="day-title-group">
-              <span class="day-index-chip">Day 3, Thursday</span>
-              <h3 class="day-title">Kanyakumari to Trivandrum and Varkala</h3>
+            <div class="day-title-row">
+              <img class="day-comic-badge" src="images/comics/comic-palace.png" width="256" height="256" alt="Illustrated carved South Indian palace pillars and archway with twilight lanterns" loading="lazy" decoding="async">
+              <div class="day-title-group">
+                <span class="day-index-chip" data-day-chip="3">Day 3</span>
+                <h3 class="day-title">Kanyakumari to Trivandrum and Varkala</h3>
+              </div>
             </div>
             <div class="day-meta">
               <span><strong>155 km</strong> (4.25 hr)</span>
@@ -2917,11 +3411,11 @@
             <div>
               <ol class="timeline">
                 <li class="timeline-item">
-                  <span class="timeline-time">6:10 AM to 6:35 AM, Sunrise</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10V3M4.93 10.93l1.41 1.41M17.66 12.34l1.41-1.41M2 18h20M6 18a6 6 0 0 1 12 0"/></svg>6:10 AM to 6:35 AM, Sunrise</span>
                   <p class="timeline-text">Sunrise (around 6:22 AM in winter) from the hotel terrace or Triveni Sangam, plus a light low-glycemic snack and unsweetened tea.</p>
                 </li>
                 <li class="timeline-item is-darshan">
-                  <span class="timeline-time">7:15 AM to 9:45 AM, Ferry and 77 m Glass Bridge</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18c2 1.2 4 1.2 6 0s4-1.2 6 0 4 1.2 6 0M4 14l2-6h12l2 6M8 8V5h8v3"/></svg>7:15 AM to 9:45 AM, Ferry and 77 m Glass Bridge</span>
                   <p class="timeline-text">Reach Poompuhar Ferry Terminal for the first 8:00 AM boat with pre-booked Special Entry tickets (around ₹300 per adult, includes the 77 m Sea Glass Bridge linking Vivekananda Rock and Thiruvalluvar Statue). Realistic peak-season round trip is <strong>90 to 120 minutes</strong>. Senior travelers can skip the upper Thiruvalluvar pedestal steps. Check sea status online at 7:00 AM.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Poompuhar+Shipping+Corporation+Ferry+Service+Kanyakumari" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2929,11 +3423,11 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">9:45 AM, Breakfast and checkout</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>9:45 AM, Breakfast and checkout</span>
                   <p class="timeline-text">Full vegetarian breakfast and checkout by 10:40 AM. Pack thick cotton socks plus mundu or dhoti and saree or set-mundu on top of luggage.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">11:15 AM to 12:15 PM, Padmanabhapuram Wooden Palace</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M8 21v-7a4 4 0 0 1 8 0v7M3 21h18"/></svg>11:15 AM to 12:15 PM, Padmanabhapuram Wooden Palace</span>
                   <p class="timeline-text">Asia's largest carved wooden palace (5 minutes off NH66 at Thuckalay, closed Mondays and major public holidays, strict 12:30 PM lunch close, ₹50 per adult). Entry is barefoot, so wear thick cotton socks and keep senior travelers comfortably on the cool ground-level halls and courtyards rather than climbing the narrow upper stairs.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Padmanabhapuram+Palace+Thuckalay" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2941,7 +3435,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">2:00 PM to 3:45 PM, Trivandrum lunch and rest</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>2:00 PM to 3:45 PM, Trivandrum lunch and rest</span>
                   <p class="timeline-text">Lunch at Ariya Nivaas (Thampanoor) or Mother's Veg Plaza, followed by a 2-hour day-use room (around ₹900) near Thampanoor or East Fort so travelers can rest and change cleanly into traditional temple attire.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Ariya+Nivaas+Thampanoor+Thiruvananthapuram" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2949,7 +3443,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-darshan">
-                  <span class="timeline-time">4:00 PM to 5:45 PM, Darshan</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 4H9l3-4ZM7 11h10M5 15h14M4 21h16M8 11v10M16 11v10"/></svg>4:00 PM to 5:45 PM, Darshan</span>
                   <p class="timeline-text">Arrive at Sree Padmanabhaswamy Temple (Mandatory Temple 3, East Fort) one hour ahead of reopening to clear cloakroom and security before the <strong>5:00 PM to 6:15 PM</strong> pre-booked special slot. Realistic Sabarimala-week total is <strong>60 to 90 minutes</strong> (versus 3 to 5 hours in the free queue).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sree+Padmanabhaswamy+Temple+East+Fort+Thiruvananthapuram" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -2957,7 +3451,7 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">6:00 PM to 7:30 PM, Varkala arrival</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>6:00 PM to 7:30 PM, Varkala arrival</span>
                   <p class="timeline-text">Drive 50 km to Varkala, check in, and eat a light vegetarian dinner at Ariya Bhavan (Varkala town) or your resort kitchen.</p>
                 </li>
               </ol>
@@ -2974,21 +3468,25 @@
               <div class="day-note">
                 Keep original government photo IDs in an accessible cabin pouch all day because both the Kanyakumari ferry jetty and Padmanabhaswamy East Fort security check physical IDs.
               </div>
+              <div class="closure-alert-inline" id="day3-closure-alert" role="alert" hidden></div>
             </div>
           </div>
           <div class="day-chapter-nav" data-chapter-nav="3">
-            <button type="button" class="chapter-nav-btn" data-jump="2">Day 2</button>
+            <button type="button" class="chapter-nav-btn" data-jump="2" data-jump-prev="2">Day 2</button>
             <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
-            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="4">Next, Day 4 (Fri)</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="4" data-jump-next="4">Next, Day 4</button>
           </div>
         </article>
 
         <!-- DAY 4 -->
         <article class="day-chapter" data-day="4">
           <div class="day-header">
-            <div class="day-title-group">
-              <span class="day-index-chip">Day 4, Friday</span>
-              <h3 class="day-title">Varkala and Alappuzha Backwaters to Coimbatore North</h3>
+            <div class="day-title-row">
+              <img class="day-comic-badge" src="images/comics/comic-boat.png" width="256" height="256" alt="Illustrated Kerala backwater shikara boat gliding beneath leaning coconut trees" loading="lazy" decoding="async">
+              <div class="day-title-group">
+                <span class="day-index-chip" data-day-chip="4">Day 4</span>
+                <h3 class="day-title">Varkala and Alappuzha Backwaters to Coimbatore North</h3>
+              </div>
             </div>
             <div class="day-meta">
               <span><strong>385 km</strong> (8 to 8.5 hr split)</span>
@@ -3008,7 +3506,7 @@
             <div>
               <ol class="timeline">
                 <li class="timeline-item">
-                  <span class="timeline-time">6:30 AM to 7:30 AM, Kappil Lake coastal road</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>6:30 AM to 7:30 AM, Kappil Lake coastal road</span>
                   <p class="timeline-text">Skip the steep Varkala cliff stairs for a flat, serene morning drive 7 km north along Kappil Beach Road where the Arabian Sea and Kappil backwater lake run parallel.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Kappil+Beach+and+Backwaters+Varkala" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -3016,11 +3514,11 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:30 AM, Breakfast and departure</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>7:30 AM, Breakfast and departure</span>
                   <p class="timeline-text">Low-glycemic South Indian breakfast (idli, puttu with kadala curry, or appam with veg stew) and depart north on NH66 by 8:00 AM.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">10:45 AM to 12:45 PM, Alappuzha Shikara Cruise</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18c2 1.2 4 1.2 6 0s4-1.2 6 0 4 1.2 6 0M4 14l2-6h12l2 6M8 8V5h8v3"/></svg>10:45 AM to 12:45 PM, Alappuzha Shikara Cruise</span>
                   <p class="timeline-text">Pre-booked 2-hour private shaded cushioned shikara ride from Punnamada / Finishing Point Jetty (10 minutes off NH66, open daily including holidays, around ₹2,000 to ₹3,000 per boat).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Punnamada+Finishing+Point+Jetty+Alappuzha" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -3028,15 +3526,15 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">12:45 PM, Alappuzha lunch</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>12:45 PM, Alappuzha lunch</span>
                   <p class="timeline-text">Clean vegetarian lunch in Alappuzha before the afternoon highway leg.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">1:30 PM to 7:15 PM, Highway to Coimbatore North</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>1:30 PM to 7:15 PM, Highway to Coimbatore North</span>
                   <p class="timeline-text">Drive north via Kochi bypass (budgeting for Aroor to Thuravoor NH66 elevated-highway roadworks) onto four-lane NH544 (Thrissur, Palakkad, Walayar) and Coimbatore L&amp;T Bypass to your highway hotel near Saravanampatti or Annur Road.</p>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">7:45 PM, Dinner</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>7:45 PM, Dinner</span>
                   <p class="timeline-text">Dinner at Sree Annapoorna Sree Gowri Shankar (Nava India or RS Puram) and full night's sleep.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sree+Annapoorna+Sree+Gowri+Shankar+Coimbatore" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -3047,18 +3545,21 @@
             </div>
           </div>
           <div class="day-chapter-nav" data-chapter-nav="4">
-            <button type="button" class="chapter-nav-btn" data-jump="3">Day 3</button>
+            <button type="button" class="chapter-nav-btn" data-jump="3" data-jump-prev="3">Day 3</button>
             <button type="button" class="chapter-nav-btn" data-jump="all">All 5 days</button>
-            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="5">Next, Day 5 (Sat)</button>
+            <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="5" data-jump-next="5">Next, Day 5</button>
           </div>
         </article>
 
         <!-- DAY 5 -->
         <article class="day-chapter" data-day="5">
           <div class="day-header">
-            <div class="day-title-group">
-              <span class="day-index-chip">Day 5, Saturday</span>
-              <h3 class="day-title">Coimbatore North to Kallahalli and Bengaluru</h3>
+            <div class="day-title-row">
+              <img class="day-comic-badge" src="images/comics/comic-craft.png" width="256" height="256" alt="Illustrated lacquered Channapatna wooden toy horse and spinning top beside banana leaves" loading="lazy" decoding="async">
+              <div class="day-title-group">
+                <span class="day-index-chip" data-day-chip="5">Day 5</span>
+                <h3 class="day-title">Coimbatore North to Kallahalli and Bengaluru</h3>
+              </div>
             </div>
             <div class="day-meta">
               <span><strong>415 km</strong> (7.5 to 8 hr split)</span>
@@ -3069,15 +3570,15 @@
             <div>
               <ol class="timeline">
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">6:30 AM, Breakfast</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>6:30 AM, Breakfast</span>
                   <p class="timeline-text">Light low-glycemic breakfast before the ghat road. Depart at 7:00 AM via Annur and Sathyamangalam on NH948.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">8:00 AM, Dhimbam Ghat ascent</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-11 4 7 3-5 5 9H3z"/></svg>8:00 AM, Dhimbam Ghat ascent</span>
                   <p class="timeline-text">Cross Bannari forest checkpost into Dhimbam Ghat (cars permitted 6:00 AM to 9:00 PM, strict 20 to 30 km/h across 27 hairpin bends, no stopping or honking inside the tiger reserve). Stretch break at Hasanur after the ghat.</p>
                 </li>
                 <li class="timeline-item is-darshan">
-                  <span class="timeline-time">11:30 AM to 12:15 PM, Darshan</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 4H9l3-4ZM7 11h10M5 15h14M4 21h16M8 11v10M16 11v10"/></svg>11:30 AM to 12:15 PM, Darshan</span>
                   <p class="timeline-text">Route via Chamarajanagar, Mysuru Outer Ring Road, Srirangapatna, and Pandavapura straight to Sri Bhu Varaha Swamy Temple, Kallahalli (Mandatory Temple 4). Arriving at 11:30 AM gives a two-hour cushion before the 1:30 PM midday close (realistic wait <strong>30 to 45 minutes</strong>).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Sri+Bhu+Varaha+Swamy+Temple+Kallahalli+Mandya" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -3085,11 +3586,11 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">12:30 PM, Lunch</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/></svg>12:30 PM, Lunch</span>
                   <p class="timeline-text">Clean vegetarian lunch near Srirangapatna or Mandya.</p>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">1:45 PM to 2:25 PM, Daria Daulat Bagh (optional)</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M8 21v-7a4 4 0 0 1 8 0v7M3 21h18"/></svg>1:45 PM to 2:25 PM, Daria Daulat Bagh (optional)</span>
                   <p class="timeline-text">Calm 40-minute walk through the flat shaded Mughal lawns and teakwood murals of Tipu's Summer Palace in Srirangapatna (₹25 per adult, 10 minutes off highway, short stone steps to plinth).</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Daria+Daulat+Bagh+Srirangapatna" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -3097,15 +3598,15 @@
                   </a>
                 </li>
                 <li class="timeline-item is-meal">
-                  <span class="timeline-time">3:15 PM to 4:00 PM, Channapatna Toys and Coffee</span>
-                  <p class="timeline-text">Watch for the signed Channapatna exit off NH275 Expressway to visit flat wooden-toy showrooms (Saturday lathe demos) and Janapada Loka / Kamat Lokaruchi for ragi rotti, unsweetened filter coffee, and clean restrooms.</p>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>3:15 PM to 4:00 PM, Channapatna Toys and Coffee</span>
+                  <p class="timeline-text">Watch for the signed Channapatna exit off NH275 Expressway to visit flat wooden-toy showrooms (weekend lathe demos) and Janapada Loka / Kamat Lokaruchi for ragi rotti, unsweetened filter coffee, and clean restrooms.</p>
                   <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&query=Janapada+Loka+Kamat+Lokaruchi+Ramanagara" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
                     <span>Open Janapada Loka in Maps</span>
                   </a>
                 </li>
                 <li class="timeline-item">
-                  <span class="timeline-time">4:00 PM to 5:30 PM, Return to Bengaluru</span>
+                  <span class="timeline-time"><svg class="timeline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>4:00 PM to 5:30 PM, Return to Bengaluru</span>
                   <p class="timeline-text">Finish on NH275 Expressway, NICE Road, and Hebbal Outer Ring Road, reaching Bengaluru around 5:30 PM before weekend evening traffic peaks.</p>
                 </li>
               </ol>
@@ -3115,10 +3616,14 @@
                 <img src="images/day5-dhimbam-varaha.jpg" width="1200" height="800" alt="Misty morning sunlight across Western Ghats forest road and riverside Hoysala stone temple" loading="lazy" decoding="async">
                 <figcaption class="day-figcaption">Dhimbam Ghat morning ascent to Sri Bhu Varaha Swamy Temple along the Hemavathi River in Kallahalli.</figcaption>
               </figure>
+              <figure class="day-figure">
+                <img src="images/day5-channapatna-toys.jpg" width="1200" height="800" alt="Hand-turned lacquered Channapatna wooden toys beside a brass filter-coffee tumbler and davara on a shaded verandah" loading="lazy" decoding="async">
+                <figcaption class="day-figcaption">Channapatna lacquered wooden toys and unsweetened filter coffee along the NH275 return corridor.</figcaption>
+              </figure>
             </div>
           </div>
           <div class="day-chapter-nav" data-chapter-nav="5">
-            <button type="button" class="chapter-nav-btn" data-jump="4">Day 4</button>
+            <button type="button" class="chapter-nav-btn" data-jump="4" data-jump-prev="4">Day 4</button>
             <button type="button" class="chapter-nav-btn chapter-nav-btn-primary" data-jump="all">Show all 5 days</button>
           </div>
         </article>
@@ -3127,6 +3632,14 @@
 
     <section id="darshan" class="section-block section-block-white">
       <div class="container">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg viewBox="0 0 112 20" fill="none">
+            <path d="M56 10 C42 10 30 4 12 10 C30 16 42 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M56 10 C70 10 82 4 100 10 C82 16 70 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M22 10 L48 10 M64 10 L90 10" stroke="currentColor" stroke-width="1" opacity="0.65"/>
+            <polygon points="56,5.5 60.5,10 56,14.5 51.5,10" fill="currentColor"/>
+          </svg>
+        </div>
         <h2 class="section-heading">Peak-season darshan times</h2>
         <p class="section-intro">
           Wait times below reflect late-December winter peak week and Sabarimala pilgrimage spillover, including phone lockers, security checks, and return ferry queues.
@@ -3148,35 +3661,35 @@
               <tr>
                 <td><strong>Dakshina Kashi Kalabhairava, Dharmapuri</strong></td>
                 <td class="tabular">30 to 50 min</td>
-                <td class="tabular">8:45 AM (Day 1, Tue)</td>
+                <td class="tabular" data-darshan-slot="1" data-slot-prefix="8:45 AM (" data-slot-suffix=")">8:45 AM (Day 1)</td>
                 <td class="wait-highlight">30 to 50 min</td>
                 <td>Free entry, directly off NH44, flat courtyard</td>
               </tr>
               <tr>
                 <td><strong>Meenakshi Amman Temple, Madurai</strong></td>
                 <td class="tabular">1.5 to 3 hr (up to 5 hr)</td>
-                <td class="tabular">5:15 AM (Day 2, Wed), ₹100 special</td>
+                <td class="tabular" data-darshan-slot="2" data-slot-prefix="5:15 AM (" data-slot-suffix="), ₹100 special">5:15 AM (Day 2), ₹100 special</td>
                 <td class="wait-highlight">45 to 60 min</td>
                 <td>Counter or <a class="table-link" href="https://hrce.tn.gov.in/hrcehome/index.php" target="_blank" rel="noopener noreferrer">TN HR&amp;CE</a>. Phones banned, wheelchairs at gate.</td>
               </tr>
               <tr>
                 <td><strong>Vivekananda Rock Ferry and 77 m Glass Bridge</strong></td>
                 <td class="tabular">2 to 4 hr</td>
-                <td class="tabular">First 8:00 AM boat (Day 3, Thu), around ₹300 Special Entry</td>
+                <td class="tabular" data-darshan-slot="3" data-slot-prefix="First 8:00 AM boat (" data-slot-suffix="), around ₹300 Special Entry">First 8:00 AM boat (Day 3), around ₹300 Special Entry</td>
                 <td class="wait-highlight">90 to 120 min round trip</td>
                 <td>Book at <a class="table-link" href="https://kanniyakumari.nic.in" target="_blank" rel="noopener noreferrer">kanniyakumari.nic.in</a>. Original photo ID required.</td>
               </tr>
               <tr>
                 <td><strong>Sree Padmanabhaswamy, Trivandrum</strong></td>
                 <td class="tabular">3 to 5 hr</td>
-                <td class="tabular">5:00 PM slot, arrive 4:00 PM (Day 3, Thu)</td>
+                <td class="tabular" data-darshan-slot="3" data-slot-prefix="5:00 PM slot, arrive 4:00 PM (" data-slot-suffix=")">5:00 PM slot, arrive 4:00 PM (Day 3)</td>
                 <td class="wait-highlight">60 to 90 min</td>
                 <td>Book ₹150+ special at <a class="table-link" href="https://booking.sreepadmanabhaswamytemple.org/" target="_blank" rel="noopener noreferrer">official portal</a>. Strict mundu or saree code, no electronics.</td>
               </tr>
               <tr>
                 <td><strong>Sri Bhu Varaha Swamy, Kallahalli</strong></td>
                 <td class="tabular">30 to 45 min</td>
-                <td class="tabular">11:30 AM (Day 5, Sat)</td>
+                <td class="tabular" data-darshan-slot="5" data-slot-prefix="11:30 AM (" data-slot-suffix=")">11:30 AM (Day 5)</td>
                 <td class="wait-highlight">30 to 45 min</td>
                 <td>Free entry, closes 1:30 PM, calm riverside access</td>
               </tr>
@@ -3198,7 +3711,7 @@
               </div>
               <div class="compare-box compare-box-slot">
                 <span class="compare-label">Planned slot</span>
-                <span class="compare-value">8:45 AM, Day 1</span>
+                <span class="compare-value" data-darshan-slot="1" data-slot-prefix="8:45 AM, " data-slot-suffix="">8:45 AM, Day 1</span>
               </div>
             </div>
             <p class="record-rules">Free entry, directly off NH44, flat courtyard.</p>
@@ -3216,7 +3729,7 @@
               </div>
               <div class="compare-box compare-box-slot">
                 <span class="compare-label">Planned slot</span>
-                <span class="compare-value">5:15 AM, ₹100 special</span>
+                <span class="compare-value" data-darshan-slot="2" data-slot-prefix="5:15 AM, " data-slot-suffix=", ₹100">5:15 AM, Day 2, ₹100</span>
               </div>
             </div>
             <p class="record-rules">Counter or TN HR&amp;CE portal. Phones banned, wheelchairs at gate.</p>
@@ -3235,10 +3748,10 @@
               </div>
               <div class="compare-box compare-box-slot">
                 <span class="compare-label">Planned slot</span>
-                <span class="compare-value">8:00 AM boat, around ₹300</span>
+                <span class="compare-value" data-darshan-slot="3" data-slot-prefix="8:00 AM, " data-slot-suffix="">8:00 AM, Day 3</span>
               </div>
             </div>
-            <p class="record-rules">Pre-booked Special Entry round trip including Glass Bridge. Original photo ID required.</p>
+            <p class="record-rules">Pre-booked Special Entry round trip including Glass Bridge (around ₹300). Original photo ID required.</p>
             <a class="record-portal-link" href="https://kanniyakumari.nic.in" target="_blank" rel="noopener noreferrer">Open Kanyakumari Ferry Portal</a>
           </div>
 
@@ -3254,10 +3767,10 @@
               </div>
               <div class="compare-box compare-box-slot">
                 <span class="compare-label">Planned slot</span>
-                <span class="compare-value">5:00 PM (arrive 4:00 PM)</span>
+                <span class="compare-value" data-darshan-slot="3" data-slot-prefix="5:00 PM, " data-slot-suffix="">5:00 PM, Day 3</span>
               </div>
             </div>
-            <p class="record-rules">Book ₹150+ special ticket online. Strict mundu or saree dress code, zero electronics.</p>
+            <p class="record-rules">Arrive 4:00 PM. Book ₹150+ special ticket online. Strict mundu or saree dress code, zero electronics.</p>
             <a class="record-portal-link" href="https://booking.sreepadmanabhaswamytemple.org/" target="_blank" rel="noopener noreferrer">Open Padmanabhaswamy Portal</a>
           </div>
 
@@ -3273,7 +3786,7 @@
               </div>
               <div class="compare-box compare-box-slot">
                 <span class="compare-label">Planned slot</span>
-                <span class="compare-value">11:30 AM, Day 5</span>
+                <span class="compare-value" data-darshan-slot="5" data-slot-prefix="11:30 AM, " data-slot-suffix="">11:30 AM, Day 5</span>
               </div>
             </div>
             <p class="record-rules">Free entry, closes 1:30 PM, calm riverside access.</p>
@@ -3348,7 +3861,10 @@
 
     <section id="dining" class="section-block">
       <div class="container">
-        <h2 class="section-heading">Low-glycemic vegetarian dining and senior comfort</h2>
+        <div class="section-heading-row">
+          <img class="section-comic-badge" src="images/comics/comic-meal.png" width="256" height="256" alt="Illustrated banana-leaf steamed idlis and brass tumbler pouring frothy filter coffee" loading="lazy" decoding="async">
+          <h2 class="section-heading">Low-glycemic vegetarian dining and senior comfort</h2>
+        </div>
         <p class="section-intro">
           Every leg keeps a steady 3 to 4 hour meal rhythm at clean, established pure-vegetarian South Indian restaurants. Estimated food spend for four travelers across five days is <strong>₹11,200 to ₹13,500</strong>.
         </p>
@@ -3432,6 +3948,14 @@
 
     <section id="stays" class="section-block section-block-white">
       <div class="container">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg viewBox="0 0 112 20" fill="none">
+            <path d="M56 10 C42 10 30 4 12 10 C30 16 42 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M56 10 C70 10 82 4 100 10 C82 16 70 10 56 10 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M22 10 L48 10 M64 10 L90 10" stroke="currentColor" stroke-width="1" opacity="0.65"/>
+            <polygon points="56,5.5 60.5,10 56,14.5 51.5,10" fill="currentColor"/>
+          </svg>
+        </div>
         <h2 class="section-heading">Lodging shortlist and live budget planner</h2>
         <p class="section-intro">
           All options stay under a <strong>₹4,000 per night</strong> target for four adults (two budget AC rooms or one four-bed suite or service apartment) with standard card discounts on booking portals.
@@ -3457,25 +3981,25 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Night 1 (Day 1) Madurai</strong></td>
+                <td><strong data-stay-night="1" data-stay-city="Madurai">Night 1 (Day 1) Madurai</strong></td>
                 <td>Coral Shelters Service Apartments, Heritage Residency, Hotel Sabareesh Plaza, Hotel Park Plaza</td>
                 <td class="tabular"><strong>₹2,800 to ₹3,800</strong></td>
                 <td>Stay within 2 to 3 km of Meenakshi Temple for the 5:15 AM departure</td>
               </tr>
               <tr>
-                <td><strong>Night 2 (Day 2) Kanyakumari</strong></td>
+                <td><strong data-stay-night="2" data-stay-city="Kanyakumari">Night 2 (Day 2) Kanyakumari</strong></td>
                 <td>Hotel Sea View (standard), Hotel Tri Sea, Hotel Gowri Sankar</td>
                 <td class="tabular"><strong>₹3,000 to ₹4,000</strong></td>
                 <td>Pick sunrise terrace access and close proximity to the 8:00 AM jetty</td>
               </tr>
               <tr>
-                <td><strong>Night 3 (Day 3) Varkala</strong></td>
+                <td><strong data-stay-night="3" data-stay-city="Varkala">Night 3 (Day 3) Varkala</strong></td>
                 <td>Rachana's Black Beach Resort, Rajapark Beach Resort, Akhil Beach Resort</td>
                 <td class="tabular"><strong>₹3,000 to ₹4,000</strong></td>
                 <td>Avoid cliff-edge stays that require climbing stairs with luggage</td>
               </tr>
               <tr>
-                <td><strong>Night 4 (Day 4) Coimbatore North</strong></td>
+                <td><strong data-stay-night="4" data-stay-city="Coimbatore North">Night 4 (Day 4) Coimbatore North</strong></td>
                 <td>Treebo or FabHotel near Saravanampatti or Kalapatti, Hotel Nahar Manchester Inn, Hotel Gowtham</td>
                 <td class="tabular"><strong>₹2,600 to ₹3,600</strong></td>
                 <td>North highway side avoids city traffic and starts straight onto NH948</td>
@@ -3488,7 +4012,7 @@
         <div class="mobile-records" aria-label="Hotel shortlist cards">
           <div class="darshan-record">
             <div class="record-top">
-              <h3 class="record-title">Night 1 (Day 1), Madurai</h3>
+              <h3 class="record-title" data-stay-night="1" data-stay-city="Madurai" data-stay-comma="true">Night 1 (Day 1), Madurai</h3>
               <span class="record-badge record-badge-teal">₹2,800 to ₹3,800</span>
             </div>
             <p class="stay-hotels">Coral Shelters Service Apartments, Heritage Residency, Hotel Sabareesh Plaza, Hotel Park Plaza.</p>
@@ -3496,7 +4020,7 @@
           </div>
           <div class="darshan-record">
             <div class="record-top">
-              <h3 class="record-title">Night 2 (Day 2), Kanyakumari</h3>
+              <h3 class="record-title" data-stay-night="2" data-stay-city="Kanyakumari" data-stay-comma="true">Night 2 (Day 2), Kanyakumari</h3>
               <span class="record-badge record-badge-teal">₹3,000 to ₹4,000</span>
             </div>
             <p class="stay-hotels">Hotel Sea View (standard), Hotel Tri Sea, Hotel Gowri Sankar.</p>
@@ -3504,7 +4028,7 @@
           </div>
           <div class="darshan-record">
             <div class="record-top">
-              <h3 class="record-title">Night 3 (Day 3), Varkala</h3>
+              <h3 class="record-title" data-stay-night="3" data-stay-city="Varkala" data-stay-comma="true">Night 3 (Day 3), Varkala</h3>
               <span class="record-badge record-badge-teal">₹3,000 to ₹4,000</span>
             </div>
             <p class="stay-hotels">Rachana's Black Beach Resort, Rajapark Beach Resort, Akhil Beach Resort.</p>
@@ -3512,7 +4036,7 @@
           </div>
           <div class="darshan-record">
             <div class="record-top">
-              <h3 class="record-title">Night 4 (Day 4), Coimbatore North</h3>
+              <h3 class="record-title" data-stay-night="4" data-stay-city="Coimbatore North" data-stay-comma="true">Night 4 (Day 4), Coimbatore North</h3>
               <span class="record-badge record-badge-teal">₹2,600 to ₹3,600</span>
             </div>
             <p class="stay-hotels">Treebo or FabHotel near Saravanampatti or Kalapatti, Hotel Nahar Manchester Inn, Hotel Gowtham.</p>
@@ -4041,7 +4565,7 @@
       window.addEventListener("resize", onScrollSpy, { passive: true });
       updateActiveNavigation();
 
-      // 1. Live Trip Clock and Auto-Focus (optional user-entered start date stored locally)
+      // 1. Live Trip Clock, Synced Start Date Pickers, Dynamic Weekdays, and Closure Alerts
       const startDateKey = "south-india-roadbook-start-date";
       const tripDayBadge = document.getElementById("trip-day-badge");
       const tripLiveHeadline = document.getElementById("trip-live-headline");
@@ -4049,6 +4573,23 @@
       const tripStartInput = document.getElementById("trip-start-input");
       const clearStartBtn = document.getElementById("clear-start-btn");
       const jumpTodayBtn = document.getElementById("jump-today-btn");
+      const itineraryStartInput = document.getElementById("itinerary-start-input");
+      const itineraryClearStartBtn = document.getElementById("itinerary-clear-start-btn");
+      const itineraryDateHint = document.getElementById("itinerary-date-hint");
+      const heroDatesChip = document.getElementById("hero-dates-chip");
+      const clockClosureAlert = document.getElementById("clock-closure-alert");
+      const itineraryClosureAlert = document.getElementById("itinerary-closure-alert");
+      const day2ClosureAlert = document.getElementById("day2-closure-alert");
+      const day3ClosureAlert = document.getElementById("day3-closure-alert");
+
+      const SHORT_DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+      const FULL_DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      const SHORT_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const FULL_MONTHS = [
+        "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "December"
+      ];
+
       let activeTripDayKey = "1";
 
       function readStoredStartDate() {
@@ -4068,6 +4609,204 @@
             localStorage.removeItem(startDateKey);
           }
         } catch (e) {}
+      }
+
+      function getTripDayInfo(startStr, dayNum) {
+        if (!startStr) return null;
+        const parts = startStr.split("-").map(Number);
+        const dt = new Date(parts[0], parts[1] - 1, parts[2] + (dayNum - 1));
+        const dow = dt.getDay();
+        const d = dt.getDate();
+        const m = dt.getMonth();
+        const y = dt.getFullYear();
+        return {
+          date: dt,
+          dow: dow,
+          shortDay: SHORT_DAYS[dow],
+          fullDay: FULL_DAYS[dow],
+          dayOfMonth: d,
+          shortMonth: SHORT_MONTHS[m],
+          fullMonth: FULL_MONTHS[m],
+          year: y,
+          shortDate: d + " " + SHORT_MONTHS[m],
+          longDate: d + " " + FULL_MONTHS[m]
+        };
+      }
+
+      function renderDynamicDatesAndClosures(startStr) {
+        const infos = {};
+        if (startStr) {
+          for (let i = 1; i <= 5; i += 1) {
+            infos[String(i)] = getTripDayInfo(startStr, i);
+          }
+        }
+
+        // Hero date range chip
+        if (heroDatesChip) {
+          if (startStr && infos["1"] && infos["5"]) {
+            const d1 = infos["1"];
+            const d5 = infos["5"];
+            if (d1.year === d5.year && d1.fullMonth === d5.fullMonth) {
+              heroDatesChip.textContent = "5-day loop, " + d1.dayOfMonth + " to " + d5.dayOfMonth + " " + d5.fullMonth + " " + d5.year;
+            } else if (d1.year === d5.year) {
+              heroDatesChip.textContent = "5-day loop, " + d1.longDate + " to " + d5.longDate + " " + d5.year;
+            } else {
+              heroDatesChip.textContent = "5-day loop, " + d1.longDate + " " + d1.year + " to " + d5.longDate + " " + d5.year;
+            }
+          } else {
+            heroDatesChip.textContent = "5-day winter loop from Bengaluru";
+          }
+        }
+
+        // Itinerary date hint
+        if (itineraryDateHint) {
+          if (startStr && infos["1"] && infos["5"]) {
+            itineraryDateHint.textContent = "Weekdays inferred from " + infos["1"].fullDay + ", " + infos["1"].longDate + " through " + infos["5"].fullDay + ", " + infos["5"].longDate + ".";
+          } else {
+            itineraryDateHint.textContent = "Pick a date to infer weekdays across all tabs, temple slots, stays, and closure alerts.";
+          }
+        }
+
+        // Day filter tabs
+        tabs.forEach((btn) => {
+          const dayKey = btn.dataset.filter;
+          if (dayKey === "all") return;
+          const info = infos[dayKey];
+          btn.textContent = info
+            ? "Day " + dayKey + " (" + info.shortDay + ", " + info.shortDate + ")"
+            : "Day " + dayKey;
+        });
+
+        // Day chapter chips
+        document.querySelectorAll("[data-day-chip]").forEach((el) => {
+          const dayKey = el.dataset.dayChip;
+          const info = infos[dayKey];
+          el.textContent = info
+            ? "Day " + dayKey + ", " + info.fullDay + " " + info.longDate
+            : "Day " + dayKey;
+        });
+
+        // Chapter navigation buttons
+        document.querySelectorAll("[data-jump-next]").forEach((btn) => {
+          const dayKey = btn.dataset.jumpNext;
+          const info = infos[dayKey];
+          btn.textContent = info
+            ? "Next, Day " + dayKey + " (" + info.shortDay + ", " + info.shortDate + ")"
+            : "Next, Day " + dayKey;
+        });
+
+        document.querySelectorAll("[data-jump-prev]").forEach((btn) => {
+          const dayKey = btn.dataset.jumpPrev;
+          const info = infos[dayKey];
+          btn.textContent = info
+            ? "Day " + dayKey + " (" + info.shortDay + ")"
+            : "Day " + dayKey;
+        });
+
+        // Darshan desktop table and mobile cards
+        document.querySelectorAll("[data-darshan-slot]").forEach((el) => {
+          const dayKey = el.dataset.darshanSlot;
+          const prefix = el.dataset.slotPrefix || "";
+          const suffix = el.dataset.slotSuffix || "";
+          const info = infos[dayKey];
+          const dayText = info
+            ? "Day " + dayKey + ", " + info.shortDay + " " + info.shortDate
+            : "Day " + dayKey;
+          el.textContent = prefix + dayText + suffix;
+        });
+
+        // Stay desktop table and mobile cards
+        document.querySelectorAll("[data-stay-night]").forEach((el) => {
+          const nightKey = el.dataset.stayNight;
+          const city = el.dataset.stayCity || "";
+          const useComma = el.dataset.stayComma === "true";
+          const info = infos[nightKey];
+          const paren = info ? info.shortDay + ", " + info.shortDate : "Day " + nightKey;
+          el.textContent = "Night " + nightKey + " (" + paren + ")" + (useComma ? ", " : " ") + city;
+        });
+
+        // Map SVG node labels
+        const mapLabelDefaults = {
+          bengaluru: "Day 1 start / Day 5 finish",
+          dharmapuri: "Day 1, Dharmapuri",
+          madurai: "Night 1 (Day 1)",
+          kanyakumari: "Night 2 (Day 2)",
+          trivandrum: "Day 3, 5 PM slot",
+          varkala: "Night 3 (Day 3)",
+          alappuzha: "Day 4, Shikara",
+          coimbatore: "Night 4 (Day 4)",
+          kallahalli: "Day 5, Bhu Varaha"
+        };
+        const mapLabelDynamic = startStr ? {
+          bengaluru: infos["1"].shortDay + " " + infos["1"].shortDate + " to " + infos["5"].shortDay + " " + infos["5"].shortDate,
+          dharmapuri: "Day 1, " + infos["1"].shortDay + " " + infos["1"].shortDate,
+          madurai: "Night 1, " + infos["1"].shortDay + " " + infos["1"].shortDate,
+          kanyakumari: "Night 2, " + infos["2"].shortDay + " " + infos["2"].shortDate,
+          trivandrum: infos["3"].shortDay + " " + infos["3"].shortDate + ", 5 PM slot",
+          varkala: "Night 3, " + infos["3"].shortDay + " " + infos["3"].shortDate,
+          alappuzha: infos["4"].shortDay + " " + infos["4"].shortDate + ", Shikara",
+          coimbatore: "Night 4, " + infos["4"].shortDay + " " + infos["4"].shortDate,
+          kallahalli: infos["5"].shortDay + " " + infos["5"].shortDate + ", Bhu Varaha"
+        } : mapLabelDefaults;
+
+        document.querySelectorAll("[data-map-label]").forEach((el) => {
+          const key = el.dataset.mapLabel;
+          if (mapLabelDynamic[key]) {
+            el.textContent = mapLabelDynamic[key];
+          }
+        });
+
+        // Smart weekday closure alerts (Day 2 Tuesday = Keeladi Museum closed, Day 3 Monday = Padmanabhapuram Palace closed)
+        const alerts = [];
+        const day2IsTue = Boolean(infos["2"] && infos["2"].dow === 2);
+        const day3IsMon = Boolean(infos["3"] && infos["3"].dow === 1);
+
+        if (day2IsTue) {
+          const msg = "Day 2 (" + infos["2"].fullDay + ", " + infos["2"].longDate + ") lands on Tuesday, when Keeladi Archaeological Museum is closed. Shift your start date by one day, or swap Keeladi for Kalaignar Centenary Library in Madurai.";
+          alerts.push(msg);
+          if (day2ClosureAlert) {
+            day2ClosureAlert.innerHTML = "<strong>Weekly closure alert.</strong> " + msg;
+            day2ClosureAlert.hidden = false;
+          }
+        } else if (day2ClosureAlert) {
+          day2ClosureAlert.hidden = true;
+          day2ClosureAlert.textContent = "";
+        }
+
+        if (day3IsMon) {
+          const msg = "Day 3 (" + infos["3"].fullDay + ", " + infos["3"].longDate + ") lands on Monday, when Padmanabhapuram Wooden Palace is closed. Shift your start date by one day, or spend extra shaded time at Napier Museum grounds in Trivandrum.";
+          alerts.push(msg);
+          if (day3ClosureAlert) {
+            day3ClosureAlert.innerHTML = "<strong>Weekly closure alert.</strong> " + msg;
+            day3ClosureAlert.hidden = false;
+          }
+        } else if (day3ClosureAlert) {
+          day3ClosureAlert.hidden = true;
+          day3ClosureAlert.textContent = "";
+        }
+
+        if (alerts.length > 0) {
+          const combinedHtml = "<strong>Weekly closure alert.</strong> " + alerts.join(" ");
+          if (clockClosureAlert) {
+            clockClosureAlert.innerHTML = combinedHtml;
+            clockClosureAlert.hidden = false;
+          }
+          if (itineraryClosureAlert) {
+            itineraryClosureAlert.innerHTML = combinedHtml;
+            itineraryClosureAlert.hidden = false;
+          }
+        } else {
+          if (clockClosureAlert) {
+            clockClosureAlert.hidden = true;
+            clockClosureAlert.textContent = "";
+          }
+          if (itineraryClosureAlert) {
+            itineraryClosureAlert.hidden = true;
+            itineraryClosureAlert.textContent = "";
+          }
+        }
+
+        updateRailFade();
       }
 
       function parseMinutesFromTimeText(text) {
@@ -4126,17 +4865,28 @@
         if (tripStartInput && tripStartInput.value !== stored) {
           tripStartInput.value = stored;
         }
+        if (itineraryStartInput && itineraryStartInput.value !== stored) {
+          itineraryStartInput.value = stored;
+        }
         if (clearStartBtn) {
           clearStartBtn.hidden = !stored;
         }
+        if (itineraryClearStartBtn) {
+          itineraryClearStartBtn.hidden = !stored;
+        }
+
+        renderDynamicDatesAndClosures(stored);
 
         if (!stored) {
           clearUpcomingHighlights();
           activeTripDayKey = "1";
-          if (tripDayBadge) tripDayBadge.textContent = "Local only";
-          if (tripLiveHeadline) tripLiveHeadline.textContent = "Optional start date";
+          if (tripDayBadge) {
+            tripDayBadge.textContent = "Local only";
+            tripDayBadge.className = "companion-badge";
+          }
+          if (tripLiveHeadline) tripLiveHeadline.textContent = "Pick your Day 1 date";
           if (tripLiveDetail) {
-            tripLiveDetail.textContent = "Pick a Day 1 date below (stored only on this device) to auto-focus today's leg and next slot.";
+            tripLiveDetail.textContent = "Stored strictly on this device. Choosing Day 1 infers exact weekdays everywhere and checks weekly museum and palace closures.";
           }
           if (jumpTodayBtn) jumpTodayBtn.textContent = "Open Day 1";
           return;
@@ -4147,13 +4897,17 @@
         const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
         const tripStart = new Date(parts[0], parts[1] - 1, parts[2]);
         const diffDays = Math.round((todayMidnight.getTime() - tripStart.getTime()) / 86400000);
+        const day1Info = getTripDayInfo(stored, 1);
 
         if (diffDays >= 0 && diffDays <= 4) {
           const dayNum = String(diffDays + 1);
           activeTripDayKey = dayNum;
           const nowMin = now.getHours() * 60 + now.getMinutes();
           const nextSlot = highlightUpcomingEvent(dayNum, nowMin);
-          if (tripDayBadge) tripDayBadge.textContent = "Day " + dayNum + " of 5";
+          if (tripDayBadge) {
+            tripDayBadge.textContent = "Day " + dayNum + " of 5";
+            tripDayBadge.className = "companion-badge";
+          }
           if (tripLiveHeadline) tripLiveHeadline.textContent = statusLabels[dayNum] || "Day " + dayNum;
           if (tripLiveDetail) {
             tripLiveDetail.textContent = nextSlot
@@ -4168,40 +4922,52 @@
           clearUpcomingHighlights();
           const daysLeft = Math.abs(diffDays);
           activeTripDayKey = "1";
-          if (tripDayBadge) tripDayBadge.textContent = daysLeft + (daysLeft === 1 ? " day left" : " days left");
-          if (tripLiveHeadline) tripLiveHeadline.textContent = "Starts " + stored;
+          if (tripDayBadge) {
+            tripDayBadge.textContent = daysLeft + (daysLeft === 1 ? " day left" : " days left");
+            tripDayBadge.className = "companion-badge";
+          }
+          if (tripLiveHeadline) {
+            tripLiveHeadline.textContent = day1Info
+              ? "Starts " + day1Info.shortDay + ", " + day1Info.longDate + " " + day1Info.year
+              : "Starts " + stored;
+          }
           if (tripLiveDetail) {
-            tripLiveDetail.textContent = "Auto-focuses the active day and next temple slot once your saved start date arrives.";
+            tripLiveDetail.textContent = "Exact weekdays and closure checks are now active across all five days.";
           }
           if (jumpTodayBtn) jumpTodayBtn.textContent = "Open Day 1";
         } else {
           clearUpcomingHighlights();
           activeTripDayKey = "all";
-          if (tripDayBadge) tripDayBadge.textContent = "Completed";
+          if (tripDayBadge) {
+            tripDayBadge.textContent = "Completed";
+            tripDayBadge.className = "companion-badge";
+          }
           if (tripLiveHeadline) tripLiveHeadline.textContent = "5-day loop finished";
           if (tripLiveDetail) {
-            tripLiveDetail.textContent = "All five trip days remain available below for reference.";
+            tripLiveDetail.textContent = "All five trip days remain available below with inferred weekdays.";
           }
           if (jumpTodayBtn) jumpTodayBtn.textContent = "View all 5 days";
         }
       }
 
+      function onStartDateUpdated(newVal) {
+        vibrateTap(12);
+        writeStoredStartDate(newVal);
+        syncLiveTripClock(true);
+      }
+
       if (tripStartInput) {
-        tripStartInput.addEventListener("change", () => {
-          vibrateTap(12);
-          writeStoredStartDate(tripStartInput.value);
-          syncLiveTripClock(true);
-        });
+        tripStartInput.addEventListener("change", () => onStartDateUpdated(tripStartInput.value));
       }
-
+      if (itineraryStartInput) {
+        itineraryStartInput.addEventListener("change", () => onStartDateUpdated(itineraryStartInput.value));
+      }
       if (clearStartBtn) {
-        clearStartBtn.addEventListener("click", () => {
-          vibrateTap(12);
-          writeStoredStartDate("");
-          syncLiveTripClock(false);
-        });
+        clearStartBtn.addEventListener("click", () => onStartDateUpdated(""));
       }
-
+      if (itineraryClearStartBtn) {
+        itineraryClearStartBtn.addEventListener("click", () => onStartDateUpdated(""));
+      }
       if (jumpTodayBtn) {
         jumpTodayBtn.addEventListener("click", () => {
           vibrateTap(12);
@@ -4319,62 +5085,64 @@
       syncMealTimer();
       window.setInterval(syncMealTimer, 15000);
 
-      // 3. OLED Night Drive Mode, Offline Detection, and Low-Battery Power Saver
+      // 3. Four South Indian Heritage Color Themes, Offline Detection, and Low-Battery Hint
       const themeStorageKey = "south-india-roadbook-theme";
       const themeMeta = document.querySelector('meta[name="theme-color"]');
-      const themeToggleBtn = document.getElementById("theme-toggle-btn");
+      const themeButtons = document.querySelectorAll(".theme-swatch-btn");
       const cabinModeReadout = document.getElementById("cabin-mode-readout");
       const signalBadge = document.getElementById("signal-badge");
       const deviceStatusNote = document.getElementById("device-status-note");
 
+      const THEME_CATALOG = {
+        banana: { label: "Banana Leaf", metaColor: "#0C2B1D" },
+        coconut: { label: "Coconut Grove", metaColor: "#082721" },
+        temple: { label: "Temple Stone", metaColor: "#102136" },
+        night: { label: "OLED Night Drive", metaColor: "#050D0A" }
+      };
+
+      let activeTheme = "banana";
       let userManualTheme = null;
       try {
         const storedTheme = localStorage.getItem(themeStorageKey);
-        if (storedTheme === "night" || storedTheme === "day") {
+        if (storedTheme === "day") {
+          userManualTheme = "banana";
+        } else if (storedTheme && THEME_CATALOG[storedTheme]) {
           userManualTheme = storedTheme;
         }
       } catch (e) {}
 
       function applyTheme(mode, persist) {
-        const isNight = mode === "night";
-        if (isNight) {
-          document.documentElement.setAttribute("data-theme", "night");
-        } else {
-          document.documentElement.removeAttribute("data-theme");
-        }
+        const key = THEME_CATALOG[mode] ? mode : "banana";
+        activeTheme = key;
+        const spec = THEME_CATALOG[key];
+        document.documentElement.setAttribute("data-theme", key);
         if (themeMeta) {
-          themeMeta.setAttribute("content", isNight ? "#061016" : "#0A2230");
+          themeMeta.setAttribute("content", spec.metaColor);
         }
         if (cabinModeReadout) {
-          cabinModeReadout.textContent = isNight ? "OLED Night drive" : "Daylight mode";
+          cabinModeReadout.textContent = spec.label;
         }
-        if (themeToggleBtn) {
-          themeToggleBtn.setAttribute("aria-pressed", isNight ? "true" : "false");
-          themeToggleBtn.textContent = isNight ? "Switch to Daylight" : "Switch to Night drive";
-        }
+        themeButtons.forEach((btn) => {
+          const isSelected = btn.dataset.themeChoice === key;
+          btn.classList.toggle("is-active", isSelected);
+          btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
+        });
         if (persist) {
-          userManualTheme = mode;
+          userManualTheme = key;
           try {
-            localStorage.setItem(themeStorageKey, mode);
+            localStorage.setItem(themeStorageKey, key);
           } catch (e) {}
         }
       }
 
-      if (userManualTheme) {
-        applyTheme(userManualTheme, false);
-      } else {
-        const hour = new Date().getHours();
-        const isDawnOrNight = hour < 6 || hour >= 20;
-        applyTheme(isDawnOrNight ? "night" : "day", false);
-      }
+      applyTheme(userManualTheme || "banana", false);
 
-      if (themeToggleBtn) {
-        themeToggleBtn.addEventListener("click", () => {
+      themeButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
           vibrateTap(12);
-          const currentlyNight = document.documentElement.getAttribute("data-theme") === "night";
-          applyTheme(currentlyNight ? "day" : "night", true);
+          applyTheme(btn.dataset.themeChoice, true);
         });
-      }
+      });
 
       let batteryNote = "";
 
@@ -4406,7 +5174,7 @@
           } else if (batteryNote) {
             deviceStatusNote.textContent = batteryNote;
           } else {
-            deviceStatusNote.textContent = "Switch to OLED Night drive for 5:15 AM starts or low cabin light.";
+            deviceStatusNote.textContent = "Choose a daylight South Indian heritage theme or OLED Night Drive for dawn departures.";
           }
         }
       }
@@ -4422,8 +5190,8 @@
           function checkBattery() {
             const pct = Math.round(battery.level * 100);
             if (battery.level <= 0.2 && !battery.charging) {
-              batteryNote = "Battery at " + pct + "%, OLED Night drive saves screen power.";
-              if (!userManualTheme) {
+              batteryNote = "Battery at " + pct + "%, OLED Night Drive saves screen power.";
+              if (!userManualTheme && activeTheme !== "night") {
                 applyTheme("night", false);
               }
             } else {
@@ -4437,6 +5205,239 @@
         }).catch(() => {});
       }
       syncNetworkAndBatteryNote();
+
+      // 4. Opt-in Live GPS Relief Map Pin, Haversine Stop Distances, and HTTPS Screen Wake Lock
+      const gpsToggleBtn = document.getElementById("gps-toggle-btn");
+      const wakeLockToggleBtn = document.getElementById("wakelock-toggle-btn");
+      const gpsReadoutBar = document.getElementById("gps-readout-bar");
+      const gpsUserPin = document.getElementById("gps-user-pin");
+      const gpsPinPulse = document.getElementById("gps-pin-pulse");
+      const gpsPinDot = document.getElementById("gps-pin-dot");
+      const gpsPinText = document.getElementById("gps-pin-text");
+
+      // Exact calibrated linear bounding box for images/south-india-relief-map.jpg (900x1200)
+      const MAP_BOUNDS = {
+        lonMin: 74.3452,
+        lonMax: 80.6444,
+        latMin: 7.3283,
+        latMax: 15.1194,
+        viewXMin: 25,
+        viewXMax: 845,
+        viewYMin: 220,
+        viewYMax: 1160
+      };
+
+      const PLANNED_STOPS = [
+        { name: "Bengaluru", lat: 12.9716, lon: 77.5946, day: 1 },
+        { name: "Adhiyaman Kottai, Dharmapuri", lat: 12.0672, lon: 78.1057, day: 1 },
+        { name: "Madurai", lat: 9.9195, lon: 78.1193, day: 1 },
+        { name: "Kanyakumari", lat: 8.0883, lon: 77.5385, day: 2 },
+        { name: "Thiruvananthapuram", lat: 8.4830, lon: 76.9436, day: 3 },
+        { name: "Varkala", lat: 8.7379, lon: 76.7163, day: 3 },
+        { name: "Alappuzha", lat: 9.4981, lon: 76.3388, day: 4 },
+        { name: "Coimbatore North", lat: 11.0800, lon: 76.9900, day: 4 },
+        { name: "Kallahalli, Mandya", lat: 12.6602, lon: 76.5063, day: 5 }
+      ];
+
+      function haversineKm(lat1, lon1, lat2, lon2) {
+        const toRad = (deg) => (deg * Math.PI) / 180;
+        const dLat = toRad(lat2 - lat1);
+        const dLon = toRad(lon2 - lon1);
+        const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+          Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) *
+          Math.sin(dLon / 2) * Math.sin(dLon / 2);
+        return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      }
+
+      function formatKm(km) {
+        return km < 10 ? km.toFixed(1) + " km" : Math.round(km).toLocaleString("en-IN") + " km";
+      }
+
+      function projectLatLonToSvg(lat, lon) {
+        const x = ((lon - MAP_BOUNDS.lonMin) / (MAP_BOUNDS.lonMax - MAP_BOUNDS.lonMin)) * 900;
+        const y = ((MAP_BOUNDS.latMax - lat) / (MAP_BOUNDS.latMax - MAP_BOUNDS.latMin)) * 1200;
+        return { x: x, y: y };
+      }
+
+      function showGpsReadout(html) {
+        if (!gpsReadoutBar) return;
+        gpsReadoutBar.innerHTML = html;
+        gpsReadoutBar.hidden = !html;
+      }
+
+      let gpsWatchId = null;
+
+      function stopGpsWatch(keepMessage) {
+        if (gpsWatchId !== null && navigator.geolocation && typeof navigator.geolocation.clearWatch === "function") {
+          try {
+            navigator.geolocation.clearWatch(gpsWatchId);
+          } catch (e) {}
+        }
+        gpsWatchId = null;
+        if (gpsUserPin) gpsUserPin.style.display = "none";
+        if (gpsToggleBtn) {
+          gpsToggleBtn.classList.remove("is-active");
+          gpsToggleBtn.setAttribute("aria-pressed", "false");
+          const labelSpan = gpsToggleBtn.querySelector("span");
+          if (labelSpan) labelSpan.textContent = "Locate me (GPS)";
+        }
+        if (!keepMessage) {
+          showGpsReadout("");
+        }
+      }
+
+      function handleGpsPosition(pos) {
+        if (!pos || !pos.coords) return;
+        const lat = pos.coords.latitude;
+        const lon = pos.coords.longitude;
+        const pt = projectLatLonToSvg(lat, lon);
+
+        let nearestIdx = 0;
+        let nearestDist = Infinity;
+        for (let i = 0; i < PLANNED_STOPS.length; i += 1) {
+          const d = haversineKm(lat, lon, PLANNED_STOPS[i].lat, PLANNED_STOPS[i].lon);
+          if (d < nearestDist) {
+            nearestDist = d;
+            nearestIdx = i;
+          }
+        }
+        const nearestStop = PLANNED_STOPS[nearestIdx];
+        const nextIdx = (nearestIdx + 1) % PLANNED_STOPS.length;
+        const nextStop = PLANNED_STOPS[nextIdx];
+        const nextDist = haversineKm(lat, lon, nextStop.lat, nextStop.lon);
+
+        const inBounds = pt.x >= MAP_BOUNDS.viewXMin && pt.x <= MAP_BOUNDS.viewXMax &&
+          pt.y >= MAP_BOUNDS.viewYMin && pt.y <= MAP_BOUNDS.viewYMax;
+
+        if (inBounds && gpsUserPin && gpsPinPulse && gpsPinDot && gpsPinText) {
+          const cx = pt.x.toFixed(1);
+          const cy = pt.y.toFixed(1);
+          gpsPinPulse.setAttribute("cx", cx);
+          gpsPinPulse.setAttribute("cy", cy);
+          gpsPinDot.setAttribute("cx", cx);
+          gpsPinDot.setAttribute("cy", cy);
+          if (pt.x > 620) {
+            gpsPinText.setAttribute("text-anchor", "end");
+            gpsPinText.setAttribute("x", (pt.x - 20).toFixed(1));
+          } else {
+            gpsPinText.setAttribute("text-anchor", "start");
+            gpsPinText.setAttribute("x", (pt.x + 20).toFixed(1));
+          }
+          gpsPinText.setAttribute("y", Math.max(MAP_BOUNDS.viewYMin + 28, pt.y - 18).toFixed(1));
+          gpsUserPin.style.display = "inline";
+          showGpsReadout(
+            "<strong>Live GPS.</strong> Nearest stop is " + nearestStop.name + " (" + formatKm(nearestDist) + "). Next upcoming stop along the loop is " + nextStop.name + " (" + formatKm(nextDist) + ")."
+          );
+        } else {
+          if (gpsUserPin) gpsUserPin.style.display = "none";
+          showGpsReadout(
+            "<strong>Outside Southern India map bounds.</strong> Nearest planned stop is " + nearestStop.name + " (" + formatKm(nearestDist) + "). Next along loop is " + nextStop.name + " (" + formatKm(nextDist) + ")."
+          );
+        }
+      }
+
+      function handleGpsError(err) {
+        let msg = "Location could not be determined right now.";
+        if (err && err.code === 1) {
+          msg = "Location permission was denied. Enable browser location access to plot your live position.";
+        } else if (err && err.code === 2) {
+          msg = "GPS signal is unavailable right now. Try again in open sky.";
+        } else if (err && err.code === 3) {
+          msg = "GPS request timed out. Tap Locate me (GPS) to retry.";
+        }
+        stopGpsWatch(true);
+        showGpsReadout("<strong>GPS status.</strong> " + msg);
+      }
+
+      if (gpsToggleBtn) {
+        gpsToggleBtn.addEventListener("click", () => {
+          vibrateTap(12);
+          if (gpsWatchId !== null) {
+            stopGpsWatch(false);
+            return;
+          }
+          if (!navigator.geolocation || typeof navigator.geolocation.watchPosition !== "function") {
+            showGpsReadout("<strong>GPS status.</strong> Geolocation is not supported in this browser.");
+            return;
+          }
+          gpsToggleBtn.classList.add("is-active");
+          gpsToggleBtn.setAttribute("aria-pressed", "true");
+          const labelSpan = gpsToggleBtn.querySelector("span");
+          if (labelSpan) labelSpan.textContent = "Stop GPS";
+          showGpsReadout("<strong>Live GPS.</strong> Requesting local device position (stays strictly inside your browser).");
+          try {
+            gpsWatchId = navigator.geolocation.watchPosition(handleGpsPosition, handleGpsError, {
+              enableHighAccuracy: true,
+              maximumAge: 10000,
+              timeout: 15000
+            });
+          } catch (e) {
+            handleGpsError(null);
+          }
+        });
+      }
+
+      // HTTPS Screen Wake Lock toggle with graceful fallback
+      let wakeLockSentinel = null;
+      let wakeLockDesired = false;
+
+      function syncWakeLockBtn(active) {
+        if (!wakeLockToggleBtn) return;
+        wakeLockToggleBtn.classList.toggle("is-active", active);
+        wakeLockToggleBtn.setAttribute("aria-pressed", active ? "true" : "false");
+        const labelSpan = wakeLockToggleBtn.querySelector("span");
+        if (labelSpan) {
+          labelSpan.textContent = active ? "Screen staying awake" : "Keep screen awake";
+        }
+      }
+
+      async function requestScreenWakeLock() {
+        if (!navigator.wakeLock || typeof navigator.wakeLock.request !== "function") {
+          wakeLockDesired = false;
+          syncWakeLockBtn(false);
+          showGpsReadout("<strong>Screen wake lock.</strong> Not supported in this browser (requires HTTPS on supported mobile browsers).");
+          return;
+        }
+        try {
+          wakeLockSentinel = await navigator.wakeLock.request("screen");
+          syncWakeLockBtn(true);
+          wakeLockSentinel.addEventListener("release", () => {
+            wakeLockSentinel = null;
+            if (!wakeLockDesired) {
+              syncWakeLockBtn(false);
+            }
+          });
+        } catch (e) {
+          wakeLockDesired = false;
+          syncWakeLockBtn(false);
+          showGpsReadout("<strong>Screen wake lock.</strong> Could not lock screen right now (requires HTTPS and an active tab).");
+        }
+      }
+
+      if (wakeLockToggleBtn) {
+        wakeLockToggleBtn.addEventListener("click", async () => {
+          vibrateTap(12);
+          if (wakeLockDesired) {
+            wakeLockDesired = false;
+            if (wakeLockSentinel) {
+              try {
+                await wakeLockSentinel.release();
+              } catch (e) {}
+              wakeLockSentinel = null;
+            }
+            syncWakeLockBtn(false);
+          } else {
+            wakeLockDesired = true;
+            await requestScreenWakeLock();
+          }
+        });
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (wakeLockDesired && document.visibilityState === "visible" && !wakeLockSentinel) {
+          requestScreenWakeLock();
+        }
+      });
     })();
   </script>
 </body>
