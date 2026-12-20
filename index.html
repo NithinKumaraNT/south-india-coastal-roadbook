@@ -2766,16 +2766,39 @@
       html[data-theme="coconut"],
       html[data-theme="temple"],
       html[data-theme="night"] {
+        color-scheme: light;
         --bg-ground: #FFFFFF;
         --bg-surface: #FFFFFF;
         --bg-recessed: #EDF2F4;
         --ink-primary: #111111;
         --ink-secondary: #333333;
         --brand-teal: #164A32;
+        --brand-teal-deep: #111111;
+        --brand-teal-soft: #EEF2F0;
         --accent-brass-ink: #111111;
+        --accent-brass-soft: #FAF5E8;
         --accent-leaf: #111111;
+        --accent-leaf-soft: #EEF2F0;
         --accent-laterite: #111111;
+        --accent-laterite-soft: #FCEEEB;
         --rule: #B8C4CC;
+        --rule-strong: #999999;
+        --booking-border: #CCCCCC;
+        --compare-slot-border: #CCCCCC;
+      }
+
+      html[data-theme="night"] thead th,
+      html[data-theme="night"] .expense-ledger-head {
+        background: #EDF2F4 !important;
+        color: #111111 !important;
+        border-bottom: 1.5px solid #164A32;
+      }
+
+      html[data-theme="night"] .map-frame,
+      html[data-theme="night"] .calc-panel {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        border: 1px solid #99ABB5;
       }
 
       .desktop-table-wrap {
@@ -5316,14 +5339,14 @@
           gpsPinPulse.setAttribute("cy", cy);
           gpsPinDot.setAttribute("cx", cx);
           gpsPinDot.setAttribute("cy", cy);
-          if (pt.x > 620) {
+          if (pt.x > 420) {
             gpsPinText.setAttribute("text-anchor", "end");
-            gpsPinText.setAttribute("x", (pt.x - 20).toFixed(1));
+            gpsPinText.setAttribute("x", (pt.x - 22).toFixed(1));
           } else {
             gpsPinText.setAttribute("text-anchor", "start");
-            gpsPinText.setAttribute("x", (pt.x + 20).toFixed(1));
+            gpsPinText.setAttribute("x", (pt.x + 22).toFixed(1));
           }
-          gpsPinText.setAttribute("y", Math.max(MAP_BOUNDS.viewYMin + 28, pt.y - 18).toFixed(1));
+          gpsPinText.setAttribute("y", Math.max(MAP_BOUNDS.viewYMin + 28, pt.y - 14).toFixed(1));
           gpsUserPin.style.display = "inline";
           showGpsReadout(
             "<strong>Live GPS.</strong> Nearest stop is " + nearestStop.name + " (" + formatKm(nearestDist) + "). Next upcoming stop along the loop is " + nextStop.name + " (" + formatKm(nextDist) + ")."
